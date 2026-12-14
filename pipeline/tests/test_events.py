@@ -127,6 +127,7 @@ CASES = [
      ("breach", "Michigan State")),
     # FALSE POSITIVE from the live news feed: a denial is not a breach
     ("Facebook and Instagram outage was not a cyber attack, Meta says", [], ("outage", "Meta")),
+    ("Instagram and Facebook went down. Meta says it was no cyberattack", [], ("outage", "Meta")),
     # an outlet is the reporter, not the victim (synthetic guard)
     ("New York Times reports data breach at Acme Corp", [], ("breach", "Acme Corp")),
     # FALSE POSITIVE from the first live build: a denial is not an outage
