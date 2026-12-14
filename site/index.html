@@ -52,6 +52,12 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
 .chips span{font-size:13px;border:1px solid currentColor;padding:3px 9px;opacity:.85}
 .small{font-size:13px;opacity:.7;margin-top:18px}
+.status{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.status span{font-family:var(--head);font-weight:700;font-size:15px;padding:6px 12px;border:2px solid currentColor}
+.status .pwned{background:#fff;color:#0b0b0b;border-color:#fff}
+.status .safe,.status .upnow{background:var(--mint);color:var(--onmint);border-color:var(--mint)}
+.status .downnow{background:#0b0b0b;color:#fff;border-color:#0b0b0b}
+.hr.pw .status .downnow{border-color:#fff}
 .pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;margin-top:14px}
 .pick button{all:unset;cursor:pointer;border:1.5px solid currentColor;padding:10px 14px;min-height:44px;display:flex;flex-direction:column;gap:2px}
 .pick button:hover,.pick button:focus-visible{background:var(--mint);color:var(--onmint)}
@@ -73,10 +79,10 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
       <div class="tries" id="tries"></div>
     </div>
     <div class="ticker">
-      <div><b>0</b>days since the last breach</div>
-      <div><b id="tO">-</b>days since the internet's last bad day on file</div>
-      <div><b id="tN">-</b>incidents in the catalog</div>
-      <div><b id="tR">-</b>reported records exposed</div>
+      <div><b id="tH">-</b>things never hacked</div>
+      <div><b id="tS">-</b><span id="tSn">longest uptime streak</span></div>
+      <div><b>0</b>cast-iron skillets breached</div>
+      <div><b id="tN">-</b>bad examples in the control group</div>
     </div>
   </section>
   <section class="hr un" id="v" aria-live="polite">
@@ -98,11 +104,21 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
 .bar small{color:var(--mute);margin-left:6px}
 @media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 5em}.bar span{grid-column:1/-1}.bar i{grid-column:1}}
 </style>
-<section class="band">
+<style>
+.hall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0;border-top:2px solid var(--ink);border-left:2px solid var(--ink)}
+.hall button{all:unset;cursor:pointer;padding:22px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);display:flex;flex-direction:column;gap:10px;min-height:180px}
+.hall button:hover,.hall button:focus-visible{background:var(--mint);color:var(--onmint)}
+.hall h3{font-size:24px}
+.hall p{margin:0;font-size:15px}
+.hall .as{margin-top:auto;font-family:var(--head);font-size:14px}
+.as i{display:inline-block;width:10px;height:10px;border:1.5px solid currentColor;margin-right:3px}
+.as i.on{background:currentColor}
+</style>
+<section class="band" id="hall-band">
   <div class="wrap">
-    <h2>A few billion of you, give or take</h2>
-    <p class="lede">The largest incidents in the catalog by reported records. Counts are public estimates, rounded, and often include duplicates and records about people who never signed up for anything. Tap one to see the verdict.</p>
-    <div class="bars" id="bars"></div>
+    <h2>Hall of the unpwned</h2>
+    <p class="lede">Things with a clean record, mostly because nobody plugged them in. Attack surface rated out of five.</p>
+    <div class="hall" id="hall"></div>
   </div>
 </section>
 
@@ -118,10 +134,15 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
 .up b{font-family:var(--head);font-size:22px}
 .up p{margin:6px 0 0;opacity:.85}
 </style>
+<style>
+.bar svg{display:block;width:100%;height:30px;overflow:visible}
+.spark{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
+.up svg{display:block;width:100%;height:30px;margin-top:10px;overflow:visible}
+</style>
 <section class="band upband">
   <div class="wrap">
-    <h2>What isn't down</h2>
-    <p class="lede">Longest streaks without a major outage on file, for services that have had at least one. A long bar means either rock-solid engineering or that the catalog stops in mid-2026. Tap one for its verdict.</p>
+    <h2>Updetector: what isn't down</h2>
+    <p class="lede">Each line is one service since <span id="upFrom">2021</span>. Flat is good. Every spike is a major outage on file, and the flat stretch at the end is the current streak. A service with no spike at all isn't listed, it just has no outage on file. Tap one for its verdict.</p>
     <div class="bars" id="upbars"></div>
   </div>
 </section>
@@ -138,11 +159,16 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
 .feed small{display:block;color:var(--mute)}
 @media(max-width:600px){.feed a{grid-template-columns:auto minmax(0,1fr)}.feed time{grid-column:2;grid-row:1}.feed span{grid-column:1/-1}}
 </style>
+<style>
+.feed a.more{display:none}.feed.open a.more{display:grid}
+.morebtn{margin-top:14px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font:inherit}
+</style>
 <section class="band" id="wire" hidden>
   <div class="wrap">
     <h2>Latest from the wire</h2>
     <p class="lede" id="wireLede">Breach and outage headlines pulled from the intel feeds.</p>
     <div class="feed" id="feed"></div>
+    <button class="morebtn" id="feedMore" type="button" hidden></button>
   </div>
 </section>
 
@@ -160,12 +186,28 @@ tbody tr{cursor:pointer}tbody tr:focus-visible{outline:3px solid var(--ink);outl
 tbody tr:hover{background:light-dark(#f4f4f4,#161616)}
 .src{font-size:13px;color:var(--mute);margin-top:12px}
 </style>
-<section class="band">
+<style>
+.pills{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.pills button{min-height:40px;padding:0 14px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font:inherit}
+.pills button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ctl h3{font-size:24px;margin:48px 0 8px}
+</style>
+<section class="band ctl">
   <div class="wrap">
-    <h2>The catalog of the pwned</h2>
-    <p class="lede">A hand-curated set of well-known incidents, not every breach ever. Absence from this list is a vibe, not an assurance.</p>
+    <h2>The control group (everyone else)</h2>
+    <p class="lede">For contrast: the pwned. A hand-curated set of well-known incidents plus what the wire brings in. Absence from this list is a vibe, not an assurance.</p>
+    <h3>A few billion of you, give or take</h3>
+    <p class="lede">The largest incidents by reported records. Counts are public estimates, rounded, and often include duplicates and records about people who never signed up for anything.</p>
+    <div class="bars" id="bars"></div>
+    <h3>The full catalog</h3>
+    <div class="pills" id="pills">
+      <button data-p="own" aria-pressed="true">Curated classics</button>
+      <button data-p="wire" aria-pressed="false">From the wire</button>
+      <button data-p="big" aria-pressed="false">Billion club</button>
+      <button data-p="all" aria-pressed="false">All</button>
+    </div>
     <div class="cat-top">
-      <input id="cq" placeholder="Filter by name, year or how it happened" aria-label="Filter catalog">
+      <input id="cq" placeholder="Search all incidents by name, year or how" aria-label="Search the catalog">
       <div class="sorts" id="sorts">
         <button data-s="r" aria-pressed="true">Most records</button>
         <button data-s="y" aria-pressed="false">Newest</button>
@@ -175,25 +217,8 @@ tbody tr:hover{background:light-dark(#f4f4f4,#161616)}
     <div class="scroll">
       <table class="stack"><thead><tr><th>Who</th><th>Year</th><th>How</th><th style="text-align:right">Records</th></tr></thead><tbody id="tb"></tbody></table>
     </div>
+    <button class="morebtn" id="tbMore" type="button" hidden></button>
     <p class="src" id="src"></p>
-  </div>
-</section>
-
-<style>
-.hall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0;border-top:2px solid var(--ink);border-left:2px solid var(--ink)}
-.hall button{all:unset;cursor:pointer;padding:22px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);display:flex;flex-direction:column;gap:10px;min-height:180px}
-.hall button:hover,.hall button:focus-visible{background:var(--mint);color:var(--onmint)}
-.hall h3{font-size:24px}
-.hall p{margin:0;font-size:15px}
-.hall .as{margin-top:auto;font-family:var(--head);font-size:14px}
-.as i{display:inline-block;width:10px;height:10px;border:1.5px solid currentColor;margin-right:3px}
-.as i.on{background:currentColor}
-</style>
-<section class="band">
-  <div class="wrap">
-    <h2>Hall of the unpwned</h2>
-    <p class="lede">Things with a clean record, mostly because nobody plugged them in. Attack surface rated out of five.</p>
-    <div class="hall" id="hall"></div>
   </div>
 </section>
 
@@ -201,11 +226,17 @@ tbody tr:hover{background:light-dark(#f4f4f4,#161616)}
 footer{padding:48px 0 64px;background:var(--blk);color:#fff}
 footer p{max-width:52em;opacity:.85;margin:0 0 12px}
 footer a{color:var(--mint)}
+.theme{display:flex;gap:6px;margin-top:20px}
+.theme button{min-height:40px;padding:0 14px;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer;font:inherit}
+.theme button[aria-pressed=true]{background:#fff;color:#0b0b0b}
 </style>
 <footer>
   <div class="wrap">
     <p><b>Fine print.</b> This is satire with real incidents in it. The catalog is curated from widely reported public breaches through mid-2026; figures are rounded public estimates. "Not pwned" here means "not in this list", which in security terms means approximately nothing. The outage catalog covers widely reported major outages, not every blip that lights up Downdetector, and "up" means "no major outage on file", not a live status check. Survival odds and time-to-pwn are made up, deterministically, from the name you type.</p>
     <p>Not affiliated with Have I Been Pwned or Downdetector. When hosted with its events file, it also merges breach and outage headlines from <a href="https://intel.6b74.dev">TONK INTEL</a>'s feeds and service status pages, plus recent entries from the <a href="https://haveibeenpwned.com/PwnedWebsites">HIBP breach catalog</a> (CC BY 4.0, Troy Hunt).</p>
+    <div class="theme" id="theme" role="group" aria-label="Theme">
+      <button data-t="" aria-pressed="true">Auto</button><button data-t="light" aria-pressed="false">Light</button><button data-t="dark" aria-pressed="false">Dark</button>
+    </div>
   </div>
 </footer>
 
@@ -361,9 +392,18 @@ function outBlock(q){
   const hs=match(k,OUT).sort((a,b)=>b.dt-a.dt);
   if(!hs.length)return `<div class="up"><div class="tag">Down status</div><b>Up. Probably.</b><p>No major outage on file. Downdetector would like a word.</p></div>`;
   const o=hs[0];
-  return `<div class="up"><div class="tag">Down status</div><b>Up, for now. ${since(o.dt).toLocaleString()} days since it went down.</b><p>Last major outage ${fdate(o.dt)}${o.t?', '+esc(o.t):''}: ${esc(o.c)}${/[.!?]$/.test(o.c)?'':'.'}${hs.length>1?` ${hs.length} major outages on file.`:''}${o.u?` <a href="${esc(o.u)}" style="color:inherit">${esc(o.s||'Source')}</a>`:''}</p></div>`;
+  return `<div class="up"><div class="tag">Down status</div><b>${since(o.dt)<=1?'Went down '+(since(o.dt)?'yesterday':'today')+'. Spike still warm.':`Up, for now. ${since(o.dt).toLocaleString()} days since it went down.`}</b>${spark(o.n)}<p>Last major outage ${fdate(o.dt)}${o.t?', '+esc(o.t):''}: ${esc(o.c)}${/[.!?]$/.test(o.c)?'':'.'}${hs.length>1?` ${hs.length} major outages on file.`:''}${o.u?` <a href="${esc(o.u)}" style="color:inherit">${esc(o.s||'Source')}</a>`:''}</p></div>`;
 }
-function render(q){const r=render0(q);if(r&&r.pick)return;const ob=outBlock(q);if(ob)$('#v').insertAdjacentHTML('beforeend',ob)}
+function render(q){
+  const r=render0(q);if(!r||r.pick)return;
+  const ob=outBlock(q);if(ob)$('#v').insertAdjacentHTML('beforeend',ob);
+  // Two badges up top so the breach half and the outage half read at a glance.
+  const k=key(q),hall=hallOf(k),os=hall?[]:match(k,OUT).sort((a,b)=>b.dt-a.dt);
+  const d=os.length?since(os[0].dt):null;
+  const left=r.hits?'<span class="pwned">PWNED</span>':'<span class="safe">NOT PWNED</span>';
+  const right=hall?'<span class="upnow">UP SINCE FOREVER</span>':d===null?'<span class="upnow">UP, NO OUTAGE ON FILE</span>':d<=1?'<span class="downnow">DOWN RECENTLY</span>':`<span class="upnow">UP ${d.toLocaleString()}D</span>`;
+  $('#v').insertAdjacentHTML('afterbegin',`<div class="status">${left}${right}</div>`);
+}
 
 function find(q){
   const k=key(q);if(!k)return null;
@@ -407,7 +447,7 @@ function render0(q){
     const[n,s,t]=r.hall;
     v.className='hr un';
     v.innerHTML=`<div class="tag">Hall of the unpwned</div><div class="big">Not pwned.</div><h3 style="font-size:28px;margin-bottom:8px">${esc(n)}</h3><p class="quip">${esc(t)}</p><div class="facts"><div><span>Attack surface</span><b>${s} / 5</b></div><div><span>Known incidents</span><b>0</b></div></div>`;
-    return;
+    return r;
   }
   if(r.hits){
     const hs=[...r.hits].sort((a,b)=>b.y-a.y),f=hs[0],oldest=Math.min(...hs.map(h=>h.y));
@@ -443,29 +483,45 @@ $('#tries').addEventListener('click',e=>{const b=e.target.closest('button');if(b
 $('#f').addEventListener('submit',e=>{e.preventDefault();render($('#q').value)});
 $('#v').addEventListener('click',e=>{const b=e.target.closest('.pick button');if(b)check(b.dataset.q)});
 
+// Updetector line: flat from the first outage on file to today, one spike per major outage.
+function spark(name){
+  const t0=Math.min(...OUT.map(o=>+o.dt)),t1=+today(),w=t1-t0||1,k=name.toLowerCase();
+  const xs=OUT.filter(o=>o.n.toLowerCase()===k).map(o=>(o.dt-t0)/w*1000).sort((a,b)=>a-b);
+  let d='M0 26';for(const x of xs)d+=` L${Math.max(0,x-7).toFixed(1)} 26 L${x.toFixed(1)} 3 L${Math.min(1000,x+7).toFixed(1)} 26`;
+  return `<svg viewBox="0 0 1000 30" preserveAspectRatio="none" aria-hidden="true"><path class="spark" d="${d} L1000 26"/></svg>`;
+}
 function stats(){
   $('#tN').textContent=DB.length.toLocaleString();
-  $('#tR').textContent=fmt(DB.reduce((s,b)=>s+(b.r||0),0));
+  $('#tH').textContent=HALL.length.toLocaleString();
   const top=[...DB].filter(b=>b.r).sort((a,b)=>b.r-a.r).slice(0,12),mx=top[0].r;
   $('#bars').innerHTML=top.map(b=>`<button class="bar" data-q="${esc(b.n)}"><span><strong>${esc(b.n)}</strong><small>${b.y}</small></span><i style="width:${Math.max(1,b.r/mx*100)}%"></i><em>${fmt(b.r)}</em></button>`).join('');
   const last=new Map();for(const o of OUT){const k=o.n.toLowerCase(),p=last.get(k);if(!p||o.dt>p.dt)last.set(k,o)}
   const ups=[...last.values()].sort((a,b)=>a.dt-b.dt),umx=since(ups[0].dt);
-  $('#upbars').innerHTML=ups.map(o=>`<button class="bar" data-q="${esc(o.n)}"><span><strong>${esc(o.n)}</strong><small>last down ${fdate(o.dt)}</small></span><i style="width:${Math.max(1,since(o.dt)/umx*100)}%"></i><em>${since(o.dt).toLocaleString()}d</em></button>`).join('');
-  $('#tO').textContent=since(Math.max(...OUT.map(o=>+o.dt))).toLocaleString();
+  $('#upbars').innerHTML=ups.map(o=>`<button class="bar" data-q="${esc(o.n)}"><span><strong>${esc(o.n)}</strong><small>last down ${fdate(o.dt)}</small></span>${spark(o.n)}<em>${since(o.dt).toLocaleString()}d</em></button>`).join('');
+  $('#upFrom').textContent=new Date(Math.min(...OUT.map(o=>+o.dt))).getFullYear();
+  $('#tS').textContent=umx.toLocaleString()+'d';
+  $('#tSn').textContent=`longest uptime streak (${ups[0].n})`;
   table();
   $('#src').textContent=srcLabel+', '+DB.length+' incidents.';
 }
 $('#upbars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b){check(b.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
 $('#bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b){check(b.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
 
-let sortBy='r';
+let sortBy='r',pill='own',showAll=false;
+const PILL={own:b=>b.own,wire:b=>!b.own,big:b=>(b.r||0)>=1e9,all:()=>true};
 function table(){
   const f=$('#cq').value.toLowerCase().trim();
-  let rows=DB.filter(b=>!f||(b.a+' '+b.y+' '+b.h+' '+b.d).toLowerCase().includes(f));
+  // Typing searches every incident; the pills only shape the default view.
+  let rows=DB.filter(b=>f?(b.a+' '+b.y+' '+b.h+' '+b.d).toLowerCase().includes(f):PILL[pill](b));
   rows.sort(sortBy==='r'?(a,b)=>(b.r||0)-(a.r||0)||b.y-a.y:sortBy==='y'?(a,b)=>b.y-a.y||(b.r||0)-(a.r||0):(a,b)=>a.n.localeCompare(b.n));
-  $('#tb').innerHTML=rows.map(b=>`<tr data-q="${esc(b.n)}" tabindex="0"><td><b>${esc(b.n)}</b></td><td>${b.y}</td><td>${esc(b.h)}</td><td class="n">${fmt(b.r)}</td></tr>`).join('')||'<tr><td colspan="4">Nothing matches. Congratulations, probably.</td></tr>';
+  const total=rows.length,cap=20;
+  if(!showAll)rows=rows.slice(0,cap);
+  $('#tb').innerHTML=rows.map(b=>`<tr data-q="${esc(b.n)}" tabindex="0"><td><b>${esc(b.n)}</b></td><td>${b.y}</td><td>${esc(b.h)}</td><td class="n">${b.r?fmt(b.r):''}</td></tr>`).join('')||'<tr><td colspan="4">Nothing matches. Congratulations, probably.</td></tr>';
+  const mb=$('#tbMore');mb.hidden=total<=cap;mb.textContent=showAll?'Show fewer':`Show all ${total.toLocaleString()}${f?' matches':' incidents'}`;
 }
-$('#cq').addEventListener('input',table);
+$('#tbMore').addEventListener('click',()=>{showAll=!showAll;table()});
+$('#pills').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pill=b.dataset.p;showAll=false;for(const x of $('#pills').children)x.setAttribute('aria-pressed',x===b);table()});
+$('#cq').addEventListener('input',()=>{showAll=false;table()});
 $('#sorts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;for(const x of $('#sorts').children)x.setAttribute('aria-pressed',x===b);table()});
 $('#tb').addEventListener('click',e=>{const t=e.target.closest('tr[data-q]');if(t){check(t.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
 $('#tb').addEventListener('keydown',e=>{const t=e.target.closest('tr[data-q]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();check(t.dataset.q);scrollTo({top:0,behavior:'smooth'});$('#q').focus()}});
@@ -474,6 +530,13 @@ $('#hall').innerHTML=HALL.map(([n,s,t])=>`<button data-q="${esc(n)}"><h3>${esc(n
 $('#hall').addEventListener('click',e=>{const b=e.target.closest('button');if(b){check(b.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
 
 stats();
+{
+  const set=t=>{if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;
+    for(const b of $('#theme').children)b.setAttribute('aria-pressed',b.dataset.t===t)};
+  let saved='';try{saved=localStorage.getItem('unpwned-theme')||''}catch(e){}
+  if(saved)set(saved);
+  $('#theme').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.t);try{localStorage.setItem('unpwned-theme',b.dataset.t)}catch(e){}});
+}
 
 // Live events from tonk-intel (scraper/unpwned_events.py writes data/events.json next to this page)
 const EVENTS_URL='data/events.json';
@@ -502,7 +565,10 @@ const okUrl=u=>typeof u==='string'&&/^https?:\/\//.test(u);
     const up=String(j.updated||'').slice(0,16).replace('T',' ');
     const hl=Array.isArray(j.health)?j.health.filter(h=>h&&h.state!=='paused'):[],hok=hl.filter(h=>h.state==='ok').length;
     $('#wireLede').textContent=`Breach and outage headlines pulled from TONK INTEL's feeds and service status pages${up?', updated '+up+' UTC':''}${hl.length?`, ${hok} of ${hl.length} sources reporting`:''}. Tap a row to read the story.`;
-    $('#feed').innerHTML=ev.slice(0,15).filter(e=>okUrl(e.url)).map(e=>`<a href="${esc(e.url)}"><span class="k ${e.type==='breach'?'breach':'outage'}">${e.type==='breach'?'Pwned':'Down'}</span><time>${esc(String(e.date).slice(0,10))}</time><span><b>${esc(e.org)}</b><small>${esc(e.title)} · ${esc(e.source||'')}${e.sources>1?` · ${+e.sources} sources`:''}</small></span></a>`).join('');
+    const fe=ev.filter(e=>okUrl(e.url)).slice(0,30),SHOW=6;
+    $('#feed').innerHTML=fe.map((e,i)=>`<a href="${esc(e.url)}"${i>=SHOW?' class="more"':''}><span class="k ${e.type==='breach'?'breach':'outage'}">${e.type==='breach'?'Pwned':'Down'}</span><time>${esc(String(e.date).slice(0,10))}</time><span><b>${esc(e.org)}</b><small>${esc(e.title)} · ${esc(e.source||'')}${e.sources>1?` · ${+e.sources} sources`:''}</small></span></a>`).join('');
+    const fm=$('#feedMore');fm.hidden=fe.length<=SHOW;fm.textContent=`Show ${fe.length-SHOW} more`;
+    fm.onclick=()=>{const open=$('#feed').classList.toggle('open');fm.textContent=open?'Show fewer':`Show ${fe.length-SHOW} more`};
     $('#wire').hidden=false;
     if($('#q').value)render($('#q').value);
   }catch(e){}
