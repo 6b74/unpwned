@@ -18,10 +18,12 @@ HIBP breach catalog ────────────┘
 - **pipeline/events.py** reads the TONK INTEL brief and pulls breach and outage headlines out of it,
   names the victim from the headline, and never takes an actor the brief already matched as the
   victim. It adds critical incidents from the status pages in `pipeline/status_pages.json` and
-  recent HIBP additions. One event per type, org and ISO week, kept for a year. Stdlib only.
+  recent HIBP additions. One event per type, org and ISO week, kept five years. `sources` counts distinct outlets (their
+  ids are saved with the event, so the count stays exact across runs); a bare "Is X down?" headline
+  or a backfill hit needs 2 outlets. Stdlib only.
 - **pipeline/news_feeds.json** holds Google News searches and tech outlet feeds. Downdetector has
   no public API, but its spikes turn into "Is X down?" stories within the hour, so news is the
-  stand-in. Outages count for watchlist services, and for any other org once 3 distinct articles
+  stand-in. Outages count for watchlist services, and for any other org once 3 distinct outlets
   report it in the same week (a nationwide ground stop qualifies, one local story does not).
   Ground stops count as outages; power, weather, staffing and security-threat ones are dropped.
 - **pipeline/watchlist.json** maps aliases onto one display name ("Microsoft 365", "Outlook" ->

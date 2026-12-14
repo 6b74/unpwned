@@ -152,7 +152,7 @@ table{width:100%;border-collapse:collapse}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-family:var(--head);font-weight:500;font-size:14px;color:var(--mute)}
 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-tbody tr{cursor:pointer}
+tbody tr{cursor:pointer}tbody tr:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
 tbody tr:hover{background:light-dark(#f4f4f4,#161616)}
 .src{font-size:13px;color:var(--mute);margin-top:12px}
 </style>
@@ -272,8 +272,8 @@ const RAW=[
 ["Mailchimp",2022,"Social engineering of staff",0,"mailchimp intuit","customer audience data"],
 ["MGM Resorts",2023,"Help desk vishing, then ransomware",0,"mgm resorts","customer data, slot floors"],
 ["Caesars Entertainment",2023,"Social engineering of IT vendor",0,"caesars","loyalty database"],
-["Microsoft",2023,"Storm-0558 forged auth tokens from a stolen key",0,"microsoft msft outlook storm-0558","government email"],
-["Microsoft",2024,"Midnight Blizzard password spray on a legacy tenant",0,"microsoft msft midnight blizzard","executive email, source code"],
+["Microsoft",2023,"Storm-0558 forged auth tokens from a stolen key",0,"microsoft msft outlook azure storm-0558","government email"],
+["Microsoft",2024,"Midnight Blizzard password spray on a legacy tenant",0,"microsoft msft outlook azure midnight blizzard","executive email, source code"],
 ["Snowflake customers",2024,"Infostealer creds without MFA",0,"snowflake","~165 orgs' data warehouses"],
 ["CDK Global",2024,"Ransomware",0,"cdk global","dealership systems"],
 ["British Library",2023,"Rhysida ransomware",0,"british library","staff and user data"],
@@ -289,28 +289,28 @@ const RAW=[
 ["F5",2025,"State-backed theft of BIG-IP source and vuln info",0,"f5 big-ip bigip","source code, undisclosed vulns"],
 ["Red Hat",2025,"Consulting GitLab instance breach",0,"red hat redhat","customer engagement reports"],
 ["Oracle E-Business Suite victims",2025,"Cl0p mass exploitation",0,"oracle ebs","varies by org"],
-["Amazon",2023,"Employee data via a vendor's MOVEit",2.8e6,"amazon aws","employee contact info"],
+["Amazon",2023,"Employee data via a vendor's MOVEit",2.8e6,"amazon aws amazon web services","employee contact info"],
 ["Patreon",2015,"Debug server exposed",2.3e6,"patreon","emails, source code"],
 ["Steam",2011,"Forum and database intrusion",0,"steam valve","forum data, encrypted cards"]
 ];
 const HALL=[
-["A paper notebook",0,"No IP address, no SSO, no vendor. Pwned only by whoever sits next to you.","notebook paper journal","Up since you bought it"],
-["Cast iron skillet",0,"Firmware has not been updated since 1890 and does not need it.","cast iron skillet pan","Up since the 1890s"],
+["A paper notebook",0,"No IP address, no SSO, no vendor. Pwned only by whoever sits next to you.","notebook, paper notebook, journal, paper journal","Up since you bought it"],
+["Cast iron skillet",0,"Firmware has not been updated since 1890 and does not need it.","cast iron, skillet, cast iron pan","Up since the 1890s"],
 ["The Voyager probes",1,"23 billion km of air gap. Patching requires the Deep Space Network and a lot of patience.","voyager","Up since 1977, mostly"],
-["Your 2004 Nokia",1,"Snake has no known CVEs. The contacts are still in there.","nokia 3310 flip phone","Battery still at two bars"],
-["A sourdough starter",0,"Exfiltration happens, but only by consent, in a jar.","sourdough starter bread","Up, if you fed it"],
-["The air-gapped PLC",3,"Clean, right up until someone brings a USB stick to the plant.","plc air gap airgap ics scada","Up since 1998. Nobody is allowed to reboot it"],
-["A sticky note under the keyboard",5,"Technically never breached. Read by everyone who walks by.","sticky note post-it password","Up until the adhesive fails"],
-["Your smart toaster",4,"Not pwned. It is, however, on Shodan.","toaster smart fridge iot","Up, and part of a botnet"],
-["A rock",0,"Zero attack surface, zero features. The ideal secure system.","rock stone pebble","Up for roughly 4 billion years"],
-["Your grandmother's recipe box",0,"Protected by handwriting nobody can read.","recipe box grandma","Up since 1962"]
+["Your 2004 Nokia",1,"Snake has no known CVEs. The contacts are still in there.","nokia, nokia 3310, flip phone","Battery still at two bars"],
+["A sourdough starter",0,"Exfiltration happens, but only by consent, in a jar.","sourdough, sourdough starter","Up, if you fed it"],
+["The air-gapped PLC",3,"Clean, right up until someone brings a USB stick to the plant.","plc, air gap, airgap, air-gapped, scada","Up since 1998. Nobody is allowed to reboot it"],
+["A sticky note under the keyboard",5,"Technically never breached. Read by everyone who walks by.","sticky note, post-it, post-it note","Up until the adhesive fails"],
+["Your smart toaster",4,"Not pwned. It is, however, on Shodan.","toaster, smart toaster, smart fridge","Up, and part of a botnet"],
+["A rock",0,"Zero attack surface, zero features. The ideal secure system.","rock, stone, pebble","Up for roughly 4 billion years"],
+["Your grandmother's recipe box",0,"Protected by handwriting nobody can read.","recipe box, recipe card","Up since 1962"]
 ];
 // [service, date, duration, cause, aliases]
 const OUT=[
-["AWS us-east-1","2025-10-20","~15 hours","DNS race condition in DynamoDB automation took half the internet with it","aws amazon dynamodb us-east-1 amazon web services"],
+["AWS","2025-10-20","~15 hours","in us-east-1, a DNS race condition in DynamoDB automation took half the internet with it","aws amazon dynamodb us-east-1 amazon web services"],
 ["Cloudflare","2025-11-18","~6 hours","an oversized bot management feature file crashed the proxy","cloudflare"],
 ["Cloudflare","2025-06-12","~2.5 hours","Workers KV leaned on the Google Cloud outage the same day","cloudflare"],
-["Azure Front Door","2025-10-29","~8 hours","a bad configuration change","azure microsoft front door afd microsoft 365 xbox msft"],
+["Microsoft","2025-10-29","~8 hours","a bad configuration change in Azure Front Door","azure microsoft front door afd microsoft 365 xbox msft outlook"],
 ["Google Cloud","2025-06-12","~3 hours","a null pointer in Service Control after a policy change","google cloud gcp google"],
 ["CrowdStrike","2024-07-19","hours to days","a faulty Falcon channel file bluescreened about 8.5 million Windows hosts","crowdstrike falcon windows"],
 ["Meta","2021-10-04","~6 hours","a BGP change withdrew its own DNS from the internet","facebook meta instagram whatsapp fb"],
@@ -318,7 +318,7 @@ const OUT=[
 ["Roblox","2021-10-28","~73 hours","Consul contention","roblox"],
 ["Atlassian","2022-04-05","up to 2 weeks","a maintenance script deleted customer sites","atlassian jira confluence trello"],
 ["Rogers","2022-07-08","~19 hours","a core routing config change","rogers"],
-["AT&T Wireless","2024-02-22","~11 hours","a network expansion config error","at&t att"],
+["AT&T","2024-02-22","~11 hours","a wireless network expansion config error","at&t att wireless"],
 ["Optus","2023-11-08","~12 hours","routing floods after a software upgrade","optus"],
 ["PlayStation Network","2025-02-08","~24 hours","an operational issue","psn playstation sony"],
 ["X","2025-03-10","hours, in waves","repeated failures, blamed on a DDoS","twitter x x.com"],
@@ -328,7 +328,7 @@ const OUT=[
 ["Zoom","2025-04-16","~2 hours","its own domain got blocked at the registry","zoom zoom.us"],
 ["Starlink","2025-07-24","~2.5 hours","an internal software failure","starlink spacex"],
 ["Heroku","2025-06-10","~a day","a platform-wide failure","heroku salesforce"]
-].map(([n,d,t,c,a])=>{const[y,m,dd]=d.split('-').map(Number);return{n,dt:new Date(y,m-1,dd),t,c,a:(n+' '+a).toLowerCase()}});
+].map(([n,d,t,c,a])=>{const[y,m,dd]=d.split('-').map(Number);return{n,dt:new Date(y,m-1,dd),t,c,a:(n+' '+a).toLowerCase(),own:1}});
 const DAY=864e5,today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
 const since=d=>Math.max(0,Math.round((today()-d)/DAY));
 const fdate=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
@@ -338,12 +338,15 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>!n?'n/a':n>=1e9?(n/1e9).toFixed(n%1e9?1:0)+'B':n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+'M':n>=1e3?Math.round(n/1e3)+'K':String(n);
 const norm=s=>s.toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/\/.*$/,'').replace(/\s+/g,' ').trim();
-let DB=RAW.map(([n,y,h,r,a,d])=>({n,y,h,r,a:(n+' '+a).toLowerCase(),d}));
+let DB=RAW.map(([n,y,h,r,a,d])=>({n,y,h,r,a:(n+' '+a).toLowerCase(),d,own:1}));
 let srcLabel='Built-in catalog';
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 
-const hallOf=k=>{const w=k.split(/\s+/);return HALL.find(h=>h[3].split(' ').some(x=>w.includes(x)))};
-const match=(k,list)=>{const base=k.replace(/\.(com|net|org|io|co|gov|us)$/,'');return list.filter(b=>{const t=b.a.split(/\s+/);return t.includes(k)||t.includes(base)||(base.length>3&&b.a.includes(base))})};
+// Whole words only: "air canada" is not the air-gapped PLC and "work" is not Fireworks AI.
+const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const hasPhrase=(text,p)=>new RegExp(`(?:^|\\s)${escRe(p)}(?:\\s|$)`).test(text);
+const hallOf=k=>HALL.find(h=>h[3].split(/,\s*/).some(p=>hasPhrase(k,p)));
+const match=(k,list)=>{const base=k.replace(/\.(com|net|org|io|co|gov|us)$/,'');return list.filter(b=>hasPhrase(b.a,k)||(base!==k&&hasPhrase(b.a,base)))};
 function outBlock(q){
   const k=norm(q);if(!k)return '';
   const h=hallOf(k);
@@ -405,7 +408,7 @@ function stats(){
   $('#tR').textContent=fmt(DB.reduce((s,b)=>s+(b.r||0),0));
   const top=[...DB].filter(b=>b.r).sort((a,b)=>b.r-a.r).slice(0,12),mx=top[0].r;
   $('#bars').innerHTML=top.map(b=>`<button class="bar" data-q="${esc(b.n)}"><span><strong>${esc(b.n)}</strong><small>${b.y}</small></span><i style="width:${Math.max(1,b.r/mx*100)}%"></i><em>${fmt(b.r)}</em></button>`).join('');
-  const last=new Map();for(const o of OUT){const p=last.get(o.n);if(!p||o.dt>p.dt)last.set(o.n,o)}
+  const last=new Map();for(const o of OUT){const k=o.n.toLowerCase(),p=last.get(k);if(!p||o.dt>p.dt)last.set(k,o)}
   const ups=[...last.values()].sort((a,b)=>a.dt-b.dt),umx=since(ups[0].dt);
   $('#upbars').innerHTML=ups.map(o=>`<button class="bar" data-q="${esc(o.n)}"><span><strong>${esc(o.n)}</strong><small>last down ${fdate(o.dt)}</small></span><i style="width:${Math.max(1,since(o.dt)/umx*100)}%"></i><em>${since(o.dt).toLocaleString()}d</em></button>`).join('');
   $('#tO').textContent=since(Math.max(...OUT.map(o=>+o.dt))).toLocaleString();
@@ -420,11 +423,12 @@ function table(){
   const f=$('#cq').value.toLowerCase().trim();
   let rows=DB.filter(b=>!f||(b.a+' '+b.y+' '+b.h+' '+b.d).toLowerCase().includes(f));
   rows.sort(sortBy==='r'?(a,b)=>(b.r||0)-(a.r||0)||b.y-a.y:sortBy==='y'?(a,b)=>b.y-a.y||(b.r||0)-(a.r||0):(a,b)=>a.n.localeCompare(b.n));
-  $('#tb').innerHTML=rows.map(b=>`<tr data-q="${esc(b.n)}"><td><b>${esc(b.n)}</b></td><td>${b.y}</td><td>${esc(b.h)}</td><td class="n">${fmt(b.r)}</td></tr>`).join('')||'<tr><td colspan="4">Nothing matches. Congratulations, probably.</td></tr>';
+  $('#tb').innerHTML=rows.map(b=>`<tr data-q="${esc(b.n)}" tabindex="0"><td><b>${esc(b.n)}</b></td><td>${b.y}</td><td>${esc(b.h)}</td><td class="n">${fmt(b.r)}</td></tr>`).join('')||'<tr><td colspan="4">Nothing matches. Congratulations, probably.</td></tr>';
 }
 $('#cq').addEventListener('input',table);
 $('#sorts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sortBy=b.dataset.s;for(const x of $('#sorts').children)x.setAttribute('aria-pressed',x===b);table()});
 $('#tb').addEventListener('click',e=>{const t=e.target.closest('tr[data-q]');if(t){check(t.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
+$('#tb').addEventListener('keydown',e=>{const t=e.target.closest('tr[data-q]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();check(t.dataset.q);scrollTo({top:0,behavior:'smooth'});$('#q').focus()}});
 
 $('#hall').innerHTML=HALL.map(([n,s,t])=>`<button data-q="${esc(n)}"><h3>${esc(n)}</h3><p>${esc(t)}</p><div class="as">Attack surface ${[0,1,2,3,4].map(i=>`<i class="${i<s?'on':''}"></i>`).join('')}</div></button>`).join('');
 $('#hall').addEventListener('click',e=>{const b=e.target.closest('button');if(b){check(b.dataset.q);scrollTo({top:0,behavior:'smooth'})}});
@@ -446,8 +450,11 @@ const okUrl=u=>typeof u==='string'&&/^https?:\/\//.test(u);
       if(!n||!m)continue;
       const u=okUrl(e.url)?e.url:'',t=String(e.title||'').slice(0,240),s=String(e.source||'').slice(0,60);
       const al=Array.isArray(e.aliases)?e.aliases.map(x=>String(x).toLowerCase().slice(0,40)).join(' '):'',a=(n+' '+al).toLowerCase();
-      if(e.type==='breach'){DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a,d:'',u,s});nb++}
-      else if(e.type==='outage'){OUT.push({n,dt:new Date(+m[1],m[2]-1,+m[3]),t:'',c:t||'Reported outage',a,u,s});no++}
+      // Skip what the built-in catalog already has: the same org in the same year for a
+      // breach, within a week for an outage, so CrowdStrike 2024 isn't on file twice.
+      const same=b=>b.own&&(b.n.toLowerCase()===n.toLowerCase()||hasPhrase(b.a,n.toLowerCase()));
+      if(e.type==='breach'){if(DB.some(b=>same(b)&&b.y===+m[1]))continue;DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a,d:'',u,s});nb++}
+      else if(e.type==='outage'){const dt=new Date(+m[1],m[2]-1,+m[3]);if(OUT.some(o=>same(o)&&Math.abs(o.dt-dt)<=7*DAY))continue;OUT.push({n,dt,t:'',c:t||'Reported outage',a,u,s});no++}
     }
     srcLabel=`Built-in catalog plus ${nb} breach and ${no} outage events from the wire`;
     stats();
