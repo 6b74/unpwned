@@ -21,8 +21,9 @@ HIBP breach catalog ────────────┘
   recent HIBP additions. One event per type, org and ISO week, kept for a year. Stdlib only.
 - **pipeline/news_feeds.json** holds Google News searches and tech outlet feeds. Downdetector has
   no public API, but its spikes turn into "Is X down?" stories within the hour, so news is the
-  stand-in. Outages from these count only for watchlist services; power and weather outages are
-  dropped.
+  stand-in. Outages count for watchlist services, and for any other org once 3 distinct articles
+  report it in the same week (a nationwide ground stop qualifies, one local story does not).
+  Ground stops count as outages; power, weather, staffing and security-threat ones are dropped.
 - **pipeline/watchlist.json** maps aliases onto one display name ("Microsoft 365", "Outlook" ->
   Microsoft). A watchlist name only counts when it is the headline's subject.
 - **.github/workflows/events.yml** runs every 6 hours, 30 minutes after TONK INTEL's build,

@@ -43,10 +43,16 @@ BREACH = re.compile(
 OUTAGE = re.compile(
     r"\b(outages?|(?:is|are|was|were|went|goes|still|appears? to be)(?: currently| now)? down|down\?|"
     r"service disruption|not working|down for (?:hours|users|millions|thousands|many|some)|"
-    r"back online after|global disruption)(?!\w)", re.I)
-# The electricity kind: utilities, weather and the grid are not what this site tracks.
+    r"back online after|global disruption|ground[- ]stops?|system(?:s|wide)? (?:failure|meltdown|issue)|"
+    r"technical (?:problem|issue|glitch|failure)|communications? (?:issue|failure|breakdown)|"
+    r"equipment failure)(?!\w)", re.I)
+# The electricity and weather kind: utilities, storms and the grid are not what this site
+# tracks, and neither are ground stops for snow, staffing or a security threat.
 OFFLINE_WORLD = re.compile(r"\b(power outages?|without power|electricity|blackouts?|storms?|"
-                           r"hurricane|wildfire|heat ?wave|the grid|water main|gas leak)\b", re.I)
+                           r"hurricane|wildfire|heat ?wave|the grid|water main|gas leak|weather|"
+                           r"snow\w*|ice|icy|fog|thunderstorms?|wind|tornado\w*|staffing|"
+                           r"short[- ]staffed|bomb threat|security threat|drone sighting|"
+                           r"volcan\w*)\b", re.I)
 # Not an incident at a named victim: explainers, digests, denials, stopped attacks,
 # vulnerability write-ups and law enforcement stories.
 NOISE = re.compile(
@@ -54,7 +60,7 @@ NOISE = re.compile(
     r"sponsored|explained|what is|rules? out|no evidence of|denies|stopped|thwart\w*|foil\w*|"
     r"blocked|zero-click|vulnerabilit\w*|CVE-\d{4}|proof[- ]of[- ]concept|"
     r"arrest\w*|extradit\w*|sentenc\w*|indict\w*|charged|pleads?|sanction\w*|takedown|"
-    r"seiz\w*|dismantl\w*)\b", re.I)
+    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely)\b", re.I)
 
 def classify(title):
     """-> 'breach' | 'outage' | None"""
@@ -75,17 +81,21 @@ VERBS = (r"(?i:confirms|confirmed|discloses|disclosed|says|admits|reports|notifi
          r"restores|restored|blames|links|sued|puts|detects|uncovers|restricts|patches|patched|"
          r"is experiencing|are experiencing|data breach|security breach|breach|cyberattack|"
          r"outage|outages|is down|goes down|went down|was down|were down|are down|"
-         r"appears? to be down|still down|(?:is|are|was|were) (?:currently|now) down|down)")
+         r"appears? to be down|still down|(?:is|are|was|were) (?:currently|now) down|down|"
+         r"orders|issues|lifts|imposes|requests|ground stop)")
 # Words that end a name, in any case, so Title Case headlines ("SAP Confirms Cyberattack",
 # "Osaic Wealth Data Breach") don't swallow the verb into the name.
 STOPWORD = (r"(?i:confirm\w*|disclos\w*|says|admits|reports?|notif\w*|warns|investigat\w*|"
             r"probes?|suffer\w*|hit|hacked|breach\w*|recover\w*|restor\w*|blames|links|sued|"
             r"puts|detects|uncovers|restricts|patch\w*|data|security|cyber\w*|outages?|hack|"
             r"ransomware|amid|after|following|is|are|was|were|impacts?|affects?|exposes?|"
-            r"leaks?|down|appears?|still|apps?|experienc\w*|users)(?![\w-])")
+            r"leaks?|down|appears?|still|apps?|experienc\w*|users|lifts?|orders?|issues|imposes|"
+            r"requests?|nationwide|national|systemwide|ground)(?![\w-])")
 WORD = rf"(?!{STOPWORD})(?:[A-Z0-9]|[a-z]+[A-Z])[\w&.'’-]*"   # Acme, 1Password, easyDNS
 NAME = rf"{WORD}(?: (?:{WORD}|of|and|&)){{0,4}}"
 PATTERNS = [
+    # "after nationwide FAA ground stop", "American Airlines ground stop issued by FAA"
+    re.compile(rf"(?:^|\b(?:after|amid|during|nationwide|national|full|systemwide) )(?P<o>{NAME}) (?i:ground[- ]stop)"),
     # "Is X down? Thousands of users report issues", "Are Instagram and Facebook still down?"
     re.compile(rf"^(?i:is|are) (?:the )?(?P<o>{NAME})(?: (?i:still))? (?i:down)\b"),
     # "Meta apps experience global outage"
@@ -136,6 +146,10 @@ DEMONYM = re.compile(
     r"Ukrainian|Vietnamese)\b\s*")
 
 
+DEMONYM_NOUN = {"airlines", "airways", "air", "express", "bank", "post", "rail", "railways",
+                "telecom", "energy", "water", "eagle"}
+
+
 def clean_org(o, actors):
     o = o.strip(" '\".,:;’“”")
     o = re.sub(r"(?:'s|’s)$", "", o)
@@ -146,7 +160,9 @@ def clean_org(o, actors):
     rest = DEMONYM.sub("", o).strip()
     # "Spanish LaLiga" -> LaLiga. "Czech Interior Ministry" keeps its nationality (it is part
     # of the name), and a bare "French" leaves nothing.
-    if rest != o and len(rest.split()) <= 1:
+    # "American Airlines", "American Express", "Swiss Post": a nationality before a generic
+    # noun is the name itself.
+    if rest != o and len(rest.split()) <= 1 and rest.lower() not in DEMONYM_NOUN:
         o = rest
     if not o or o.lower() in NOT_ORG or o.isdigit() or (len(o) < 2 and not o.isupper()):
         return None                                     # one capital letter is fine: X
@@ -357,10 +373,10 @@ def from_hibp(cutoff):
                     "source": "Have I Been Pwned", "records": int(b.get("PwnCount") or 0)})
     return out
 
-def from_headlines(items, watch, cutoff, outage_watch_only=True, only_org=None, only_type=None):
+def from_headlines(items, watch, cutoff, only_org=None, only_type=None):
     """Turn feed items into events. Broad news covers every kind of outage (a hospital's
-    phones, a city's 911 line), so outages from these sources count only for watchlist
-    services. Breaches keep any named org."""
+    phones, a city's 911 line), so an outage at an org outside the watchlist is marked
+    _unwatched and only survives corroborate(). Breaches keep any named org."""
     names = {n for n, _ in watch}
     out = []
     for it in items:
@@ -371,14 +387,30 @@ def from_headlines(items, watch, cutoff, outage_watch_only=True, only_org=None, 
         org = org_of(title, watch)
         if not org or (only_org and org != only_org):
             continue
-        if kind == "outage" and outage_watch_only and org not in names:
-            continue
         url = str(it.get("url") or "")
         d = it.get("date") or NOW
         if not url.startswith(("https://", "http://")) or d.date().isoformat() < cutoff:
             continue
-        out.append({"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
-                    "url": url, "source": it.get("source") or ""})
+        e = {"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
+             "url": url, "source": it.get("source") or ""}
+        if kind == "outage" and org not in names:
+            e["_unwatched"] = True
+        out.append(e)
+    return out
+
+
+CORROBORATE = 3
+
+def corroborate(events, need=CORROBORATE):
+    """An outage at an org outside the watchlist stays only when at least `need` distinct
+    articles reported it in the same week: the FAA ground stop makes it on its own, one
+    local story about a clinic's phones does not. Survivors lose the mark, so the next run
+    keeps them like any other event."""
+    out = []
+    for e in events:
+        if e.pop("_unwatched", False) and int(e.get("sources") or 1) < need:
+            continue
+        out.append(e)
     return out
 
 
@@ -434,7 +466,8 @@ def backfill(watch, since, cutoff, pause=1.5, get=None):
     out, fails, queries = [], [], 0
     for name, _ in watch:
         for year in range(start, NOW.year + 1):
-            q = f'"{name}" (outage OR "is down" OR "went down") after:{year}-01-01 before:{year + 1}-01-01'
+            q = (f'"{name}" (outage OR "is down" OR "went down" OR "ground stop") '
+                 f'after:{year}-01-01 before:{year + 1}-01-01')
             queries += 1
             try:
                 out += from_headlines(parse_feed(get(GNEWS + urllib.parse.quote(q))), watch, cutoff,
@@ -570,6 +603,7 @@ def main(argv=None):
         events = merge(old, [], cutoff)
     else:
         events = merge(old, new, cutoff)
+    events = corroborate(events)
     for e in events:
         al = aliases_of(e["org"], watch)
         if al:
