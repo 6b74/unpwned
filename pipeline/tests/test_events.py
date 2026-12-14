@@ -57,6 +57,24 @@ CASES = [
     ("Romania says it stopped Russian cyberattack targeting government emails", [], None),
     ("Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure", [], None),
     ("How to protect yourself after a data breach", [], None),
+    # Downdetector-driven outage news (headlines from Google News, Engadget, TechCrunch)
+    ("Is X down? Thousands of users report issues with social media platform", [], ("outage", "X")),
+    ("Is X down? Over 26k reports of outages on Wednesday", [], ("outage", "X")),
+    ("X outage takes down social media platform", [], ("outage", "X")),
+    ("Facebook and Instagram Were Down for Nearly Three Hours Today", [], ("outage", "Meta")),
+    ("Instagram and Facebook are down", [], ("outage", "Meta")),
+    ("Facebook and Instagram appear to be down", [], ("outage", "Meta")),
+    ("Are Instagram and Facebook still down? See if worldwide outages impacted you", [], ("outage", "Meta")),
+    ("Meta down: Facebook, Instagram, WhatsApp, Messenger and Threads not working in major outage", [],
+     ("outage", "Meta")),
+    ("Meta apps experience global outage", [], ("outage", "Meta")),
+    ("PSA: Instagram and Facebook are currently down for many people", [], ("outage", "Meta")),
+    ("YouTube was down for thousands of users in the US", [], ("outage", "YouTube")),
+    ("YouTube Down? Thousands Report Issues As Users Flood Google, X", [], ("outage", "YouTube")),
+    # FALSE POSITIVES: the electricity kind of outage
+    ("Midtown Atlanta power outage leaves thousands without electricity", [], None),
+    ("San Francisco power outage Thursday morning affects thousands", [], None),
+    ("Colorado power outages: Thousands without power amid heavy snow", [], None),
 ]
 
 
@@ -103,7 +121,62 @@ def run():
     if any(not e["url"].startswith(("https://", "/")) for e in out) or out[0]["date"] != "2026-12-10":
         fails += 1
         print(f"FAIL status page links/dates: {out}")
-    print(f"{len(CASES) + 4 - fails}/{len(CASES) + 4} ok")
+    extra = 4
+    # news feeds: RSS (Google News, outlet suffix split off) and Atom; outages only for
+    # watchlist services, breaches for any org, power outages dropped, dead feed reported
+    fdir = os.path.join(os.path.dirname(__file__), "fixtures")
+    got, health = E.from_news(
+        [{"name": "gn", "url": os.path.join(fdir, "gnews.xml")},
+         {"name": "atom", "url": os.path.join(fdir, "atom.xml"), "outlet": "Engadget"},
+         {"name": "dead", "url": "/nonexistent/feed.xml"}], WATCH, "2026-01-01")
+    pairs = sorted((e["type"], e["org"], e["source"]) for e in got)
+    want = sorted([("outage", "Meta", "PetaPixel"), ("outage", "X", "KTVU"),
+                   ("breach", "Deloitte", "BleepingComputer"),
+                   ("breach", "Queens Public Library", "The Record"),
+                   ("outage", "YouTube", "Engadget")])
+    extra += 1
+    if pairs != want or [h["state"] for h in health] != ["ok", "ok", "fail"]:
+        fails += 1
+        print(f"FAIL news feeds: {pairs} {[h['state'] for h in health]}")
+    extra += 1
+    if any(e["title"].endswith(" - PetaPixel") for e in got):
+        fails += 1
+        print("FAIL news: outlet suffix left on title")
+    # Google Cloud: high severity only, links stay on status.cloud.google.com
+    g = E.from_gcp("2026-01-01", src=os.path.join(fdir, "gcp.json"))
+    extra += 1
+    if len(g) != 2 or not all(e["url"].startswith("https://status.cloud.google.com/") for e in g) \
+            or g[0]["date"] != "2026-06-12" or g[0]["org"] != "Google Cloud":
+        fails += 1
+        print(f"FAIL gcp: {g}")
+    # backfill: only outages naming the queried service; bad start rejected; failures counted
+    raw = open(os.path.join(fdir, "gnews.xml"), "rb").read()
+    small = [w for w in WATCH if w[0] in ("Meta", "X")]
+    out, h = E.backfill(small, "2026", "2020-01-01", pause=0, get=lambda u: raw)
+    extra += 1
+    if sorted((e["org"], e["type"]) for e in out) != [("Meta", "outage"), ("X", "outage")] or h[0]["state"] != "ok":
+        fails += 1
+        print(f"FAIL backfill: {out} {h}")
+    def boom(u):
+        raise OSError("nope")
+    out, h = E.backfill(small, "2026", "2020-01-01", pause=0, get=boom)
+    extra += 1
+    if out or h[0]["state"] != "fail" or "2 of 2" not in h[0].get("why", ""):
+        fails += 1
+        print(f"FAIL backfill failure report: {h}")
+    extra += 1
+    try:
+        E.backfill(small, "2026; rm -rf /", "2020-01-01", pause=0, get=lambda u: raw)
+        fails += 1
+        print("FAIL backfill accepted a bad start")
+    except ValueError:
+        pass
+    # aliases ride along so the page finds Meta events from "instagram"
+    extra += 1
+    if "instagram" not in E.aliases_of("Meta", WATCH) or E.aliases_of("Deloitte", WATCH):
+        fails += 1
+        print("FAIL aliases_of")
+    print(f"{len(CASES) + extra - fails}/{len(CASES) + extra} ok")
     return fails
 
 

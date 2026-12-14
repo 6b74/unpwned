@@ -7,7 +7,8 @@ whether it has been pwned or gone down, or, rarely, neither yet. Satire with rea
 
 ```
 intel.6b74.dev/data/brief.json ─┐
-status pages (Statuspage API) ──┼─> pipeline/events.py ─> site/data/events.json ─> site/index.html
+news feeds (Google News, RSS) ──┤
+status pages, Google Cloud ─────┼─> pipeline/events.py ─> site/data/events.json ─> site/index.html
 HIBP breach catalog ────────────┘
 ```
 
@@ -18,6 +19,10 @@ HIBP breach catalog ────────────┘
   names the victim from the headline, and never takes an actor the brief already matched as the
   victim. It adds critical incidents from the status pages in `pipeline/status_pages.json` and
   recent HIBP additions. One event per type, org and ISO week, kept for a year. Stdlib only.
+- **pipeline/news_feeds.json** holds Google News searches and tech outlet feeds. Downdetector has
+  no public API, but its spikes turn into "Is X down?" stories within the hour, so news is the
+  stand-in. Outages from these count only for watchlist services; power and weather outages are
+  dropped.
 - **pipeline/watchlist.json** maps aliases onto one display name ("Microsoft 365", "Outlook" ->
   Microsoft). A watchlist name only counts when it is the headline's subject.
 - **.github/workflows/events.yml** runs every 6 hours, 30 minutes after TONK INTEL's build,
@@ -40,6 +45,9 @@ python3 -m http.server -d site 8000                   # the page fetches data/ev
 1. Settings > Pages > Source: GitHub Actions.
 2. Optional custom domain: add a `site/CNAME` file and the DNS record.
 3. Actions > events > Run workflow, then check the `health` block in `site/data/events.json`.
+4. Once, for outage history: Run workflow with `backfill_since` set to a year (for example 2022).
+   It searches news per watchlist service per year, takes a few minutes, and the results are kept
+   by every later run.
 
 ## Data notes
 

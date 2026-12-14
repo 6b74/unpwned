@@ -8,15 +8,21 @@ Sources (each fails soft and is reported in the health block, never breaks the b
     as the victim.
   - Status pages (pipeline/status_pages.json): critical incidents from Statuspage-hosted
     status pages, for outages the security feeds don't cover.
-  - Have I Been Pwned breach catalog (optional, --hibp): breaches added in the last year.
+  - News feeds (pipeline/news_feeds.json): Google News searches and tech outlets' RSS/Atom.
+    Downdetector spikes become "Is X down?" stories, so this is the stand-in for Downdetector,
+    which has no public API. Outages count only for watchlist services.
+  - Google Cloud status: high-severity incidents.
+  - Have I Been Pwned breach catalog (optional, --hibp): recent additions.
+  - Backfill (optional, --backfill-since YYYY): one-time outage history per watchlist service.
 
-Events are merged with the existing file: one event per (type, org, ISO week), kept for a year.
+Events are merged with the existing file: one event per (type, org, ISO week), kept five years.
 
 Stdlib only.
   python3 pipeline/events.py                                  # live sources
   python3 pipeline/events.py --brief path/to/brief.json --no-status --out /tmp/events.json
 """
-import argparse, json, re, sys, unicodedata, urllib.request
+import argparse, json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -24,8 +30,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; unpwned/1.0; +https://intel.6b74.dev)"
 BRIEF_URL = "https://intel.6b74.dev/data/brief.json"
-KEEP_DAYS = 365
+KEEP_DAYS = 5 * 365 + 1          # long enough that a backfill survives
 NOW = datetime.now(timezone.utc)
+GNEWS = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
 
 # ---------------------------------------------------------------- classification
 BREACH = re.compile(
@@ -34,8 +41,12 @@ BREACH = re.compile(
     r"(?:data|records|details|info\w*) (?:stolen|exposed|leaked)|"
     r"exposed (?:data|records|database)|extortion|compromised (?:accounts|systems|network))\b", re.I)
 OUTAGE = re.compile(
-    r"\b(outages?|is down|was down|went down|goes down|service disruption|"
-    r"down for (?:hours|users|millions)|back online after|global disruption)\b", re.I)
+    r"\b(outages?|(?:is|are|was|were|went|goes|still|appears? to be)(?: currently| now)? down|down\?|"
+    r"service disruption|not working|down for (?:hours|users|millions|thousands|many|some)|"
+    r"back online after|global disruption)(?!\w)", re.I)
+# The electricity kind: utilities, weather and the grid are not what this site tracks.
+OFFLINE_WORLD = re.compile(r"\b(power outages?|without power|electricity|blackouts?|storms?|"
+                           r"hurricane|wildfire|heat ?wave|the grid|water main|gas leak)\b", re.I)
 # Not an incident at a named victim: explainers, digests, denials, stopped attacks,
 # vulnerability write-ups and law enforcement stories.
 NOISE = re.compile(
@@ -50,6 +61,8 @@ def classify(title):
     if NOISE.search(title):
         return None
     b, o = BREACH.search(title), OUTAGE.search(title)
+    if o and not b and OFFLINE_WORLD.search(title):
+        return None
     if b:
         return "breach"   # "breach led to outage": the breach is the news
     if o:
@@ -61,17 +74,23 @@ VERBS = (r"(?i:confirms|confirmed|discloses|disclosed|says|admits|reports|notifi
          r"investigates|investigating|probes|suffers|suffered|hit by|hacked|breached|recovers|"
          r"restores|restored|blames|links|sued|puts|detects|uncovers|restricts|patches|patched|"
          r"is experiencing|are experiencing|data breach|security breach|breach|cyberattack|"
-         r"outage|outages|is down|goes down|went down|was down)")
+         r"outage|outages|is down|goes down|went down|was down|were down|are down|"
+         r"appears? to be down|still down|(?:is|are|was|were) (?:currently|now) down|down)")
 # Words that end a name, in any case, so Title Case headlines ("SAP Confirms Cyberattack",
 # "Osaic Wealth Data Breach") don't swallow the verb into the name.
 STOPWORD = (r"(?i:confirm\w*|disclos\w*|says|admits|reports?|notif\w*|warns|investigat\w*|"
             r"probes?|suffer\w*|hit|hacked|breach\w*|recover\w*|restor\w*|blames|links|sued|"
             r"puts|detects|uncovers|restricts|patch\w*|data|security|cyber\w*|outages?|hack|"
             r"ransomware|amid|after|following|is|are|was|were|impacts?|affects?|exposes?|"
-            r"leaks?)(?![\w-])")
+            r"leaks?|down|appears?|still|apps?|experienc\w*|users)(?![\w-])")
 WORD = rf"(?!{STOPWORD})(?:[A-Z0-9]|[a-z]+[A-Z])[\w&.'’-]*"   # Acme, 1Password, easyDNS
 NAME = rf"{WORD}(?: (?:{WORD}|of|and|&)){{0,4}}"
 PATTERNS = [
+    # "Is X down? Thousands of users report issues", "Are Instagram and Facebook still down?"
+    re.compile(rf"^(?i:is|are) (?:the )?(?P<o>{NAME})(?: (?i:still))? (?i:down)\b"),
+    # "Meta apps experience global outage"
+    re.compile(rf"^(?P<o>{NAME}) (?i:apps?|services?|users) (?i:experienc\w*|suffer\w*|hit by|fac\w*|"
+               rf"report\w*) (?:\w+ ){{0,3}}?(?i:outages?|disruption|issues|problems)\b"),
     # "Acme confirms data breach", "Acme's outage ..."
     re.compile(rf"^(?P<o>{NAME})(?:'s|’s)? (?:{VERBS})\b"),
     # "1Password customer data stolen after ..."
@@ -129,8 +148,8 @@ def clean_org(o, actors):
     # of the name), and a bare "French" leaves nothing.
     if rest != o and len(rest.split()) <= 1:
         o = rest
-    if not o or o.lower() in NOT_ORG or o.isdigit() or len(o) < 2:
-        return None
+    if not o or o.lower() in NOT_ORG or o.isdigit() or (len(o) < 2 and not o.isupper()):
+        return None                                     # one capital letter is fine: X
     if not re.match(r"[A-Z0-9]|[a-z]+[A-Z]", o):      # "bank BRED" after a demonym
         return None
     if GENERIC_TAIL.search(o) or QUANTITY.match(o):   # "US Government Servers", "Over 3 Million People"
@@ -146,8 +165,11 @@ def clean_org(o, actors):
     return o
 
 
+LEAD_TAG = re.compile(r"^(?:PSA|UPDATE|UPDATED|LIVE|BREAKING|WATCH|EXCLUSIVE)\s*:\s*", re.I)
+
 def org_of(title, watch, actors=()):
     actors = [a.lower() for a in actors]
+    title = LEAD_TAG.sub("", title)
     for p in PATTERNS:
         m = p.search(title)
         if not m:
@@ -174,20 +196,64 @@ def org_of(title, watch, actors=()):
 
 def canon(o, watch):
     """Map an extracted name onto the watchlist's display name when it is just an alias,
-    so "Microsoft 365" and "Microsoft" land on one row."""
+    so "Microsoft 365" and "Microsoft" land on one row, and "Facebook and Instagram" on Meta."""
     low = o.lower()
     for name, aliases in watch:
         if low in aliases or any(low.startswith(a + " ") and len(a) > 3 for a in aliases):
             return name
     return o
 
+
+def aliases_of(org, watch):
+    """Watchlist aliases for an org, so the page finds a Meta event when someone types
+    instagram. Empty for orgs the watchlist doesn't know."""
+    for name, aliases in watch:
+        if name == org:
+            return [a for a in aliases if a != name.lower()]
+    return []
+
 # ---------------------------------------------------------------- helpers
-def fetch_json(src, timeout=30):
+def fetch_bytes(src, timeout=30, accept="*/*"):
     if re.match(r"https?://", src):
-        req = urllib.request.Request(src, headers={"User-Agent": UA, "Accept": "application/json"})
+        req = urllib.request.Request(src, headers={"User-Agent": UA, "Accept": accept})
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return json.load(r)
-    return json.loads(Path(src).read_text(encoding="utf-8"))
+            return r.read()
+    return Path(src).read_bytes()
+
+
+def fetch_json(src, timeout=30):
+    return json.loads(fetch_bytes(src, timeout, "application/json").decode("utf-8"))
+
+
+def local(tag):
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def parse_feed(raw):
+    """RSS 2.0 or Atom -> [{title, url, date, source}]. Google News items carry the outlet in
+    <source> and append " - Outlet" to the title; both are split off."""
+    root = ET.fromstring(raw)
+    out = []
+    for el in root.iter():
+        if local(el.tag) not in ("item", "entry"):
+            continue
+        f = {local(c.tag): c for c in el}
+        title = clean_title(f["title"].text if "title" in f else "")
+        link = ""
+        if "link" in f:
+            link = (f["link"].text or "").strip() or f["link"].get("href", "")
+        date = None
+        for k in ("pubdate", "published", "updated", "date"):
+            if k in f and f[k].text:
+                date = parse_date(f[k].text)
+                if date:
+                    break
+        src = (f["source"].text or "").strip() if "source" in f else ""
+        if src and title.endswith(" - " + src):
+            title = title[: -len(" - " + src)].rstrip()
+        if title and link:
+            out.append({"title": title, "url": link, "date": date, "source": src})
+    return out
 
 
 def parse_date(s):
@@ -291,6 +357,99 @@ def from_hibp(cutoff):
                     "source": "Have I Been Pwned", "records": int(b.get("PwnCount") or 0)})
     return out
 
+def from_headlines(items, watch, cutoff, outage_watch_only=True, only_org=None, only_type=None):
+    """Turn feed items into events. Broad news covers every kind of outage (a hospital's
+    phones, a city's 911 line), so outages from these sources count only for watchlist
+    services. Breaches keep any named org."""
+    names = {n for n, _ in watch}
+    out = []
+    for it in items:
+        title = it["title"]
+        kind = classify(title)
+        if not kind or (only_type and kind != only_type):
+            continue
+        org = org_of(title, watch)
+        if not org or (only_org and org != only_org):
+            continue
+        if kind == "outage" and outage_watch_only and org not in names:
+            continue
+        url = str(it.get("url") or "")
+        d = it.get("date") or NOW
+        if not url.startswith(("https://", "http://")) or d.date().isoformat() < cutoff:
+            continue
+        out.append({"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
+                    "url": url, "source": it.get("source") or ""})
+    return out
+
+
+def news_url(f):
+    return GNEWS + urllib.parse.quote(f["search"]) if "search" in f else f["url"]
+
+
+def from_news(feeds, watch, cutoff):
+    out, health = [], []
+    for f in feeds:
+        if f.get("paused"):
+            health.append({"name": f["name"], "state": "paused", "why": f["paused"]})
+            continue
+        try:
+            items = parse_feed(fetch_bytes(news_url(f), accept="application/rss+xml, application/atom+xml, */*;q=0.5"))
+            for it in items:
+                it["source"] = it["source"] or f.get("outlet") or f["name"]
+            got = from_headlines(items, watch, cutoff)
+            out += got
+            health.append({"name": f["name"], "state": "ok", "count": len(got)})
+        except Exception as e:
+            health.append({"name": f["name"], "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+            print(f"NEWS FAIL {f['name']}: {e}", file=sys.stderr)
+    return out, health
+
+
+GCP_STATUS = "https://status.cloud.google.com/"
+
+def from_gcp(cutoff, src=GCP_STATUS + "incidents.json"):
+    """Google Cloud's public incident history: high-severity incidents only."""
+    out = []
+    for inc in fetch_json(src):
+        if str(inc.get("severity", "")).lower() != "high":
+            continue
+        d = parse_date(inc.get("begin") or inc.get("created"))
+        if not d or d.date().isoformat() < cutoff:
+            continue
+        uri = str(inc.get("uri") or "")
+        url = uri if uri.startswith("https://") else GCP_STATUS + uri.lstrip("/")
+        desc = clean_title(inc.get("external_desc") or inc.get("service_name") or "High-severity incident")
+        out.append({"type": "outage", "org": "Google Cloud", "date": d.date().isoformat(),
+                    "title": desc[:200], "url": url, "source": "Google Cloud status"})
+    return out
+
+
+def backfill(watch, since, cutoff, pause=1.5, get=None):
+    """One-time history: for each watchlist service and each year since `since`, search
+    Google News for its outages. Only outages whose headline names that service count."""
+    get = get or (lambda u: fetch_bytes(u, accept="application/rss+xml, */*;q=0.5"))
+    if not re.fullmatch(r"\d{4}(?:-\d{2}-\d{2})?", since or ""):
+        raise ValueError(f"backfill start must be YYYY or YYYY-MM-DD, got {since!r}")
+    start = int(since[:4])
+    out, fails, queries = [], [], 0
+    for name, _ in watch:
+        for year in range(start, NOW.year + 1):
+            q = f'"{name}" (outage OR "is down" OR "went down") after:{year}-01-01 before:{year + 1}-01-01'
+            queries += 1
+            try:
+                out += from_headlines(parse_feed(get(GNEWS + urllib.parse.quote(q))), watch, cutoff,
+                                      only_org=name, only_type="outage")
+            except Exception as e:
+                fails.append(f"{name} {year}: {type(e).__name__}")
+                print(f"BACKFILL FAIL {name} {year}: {e}", file=sys.stderr)
+            if pause:
+                time.sleep(pause)
+    h = {"name": f"backfill since {start}", "state": "fail" if len(fails) == queries else "ok",
+         "count": len(out)}
+    if fails:
+        h["why"] = f"{len(fails)} of {queries} searches failed, first: {fails[0]}"[:160]
+    return out, [h]
+
 # ---------------------------------------------------------------- merge
 def fold(s):
     """Merge key for names: case and accents ignored, so Nestle and Nestl\u00e9 are one org."""
@@ -335,6 +494,10 @@ def main(argv=None):
     ap.add_argument("--status", default=str(ROOT / "pipeline" / "status_pages.json"))
     ap.add_argument("--no-status", action="store_true")
     ap.add_argument("--hibp", action="store_true")
+    ap.add_argument("--news", default=str(ROOT / "pipeline" / "news_feeds.json"))
+    ap.add_argument("--no-news", action="store_true")
+    ap.add_argument("--no-gcp", action="store_true")
+    ap.add_argument("--backfill-since", metavar="YYYY", help="one-time outage history from news")
     ap.add_argument("--watch", default=str(ROOT / "pipeline" / "watchlist.json"))
     ap.add_argument("--out", default=str(ROOT / "site" / "data" / "events.json"))
     a = ap.parse_args(argv)
@@ -360,6 +523,32 @@ def main(argv=None):
         except Exception as e:
             health.append({"name": "status pages", "state": "fail", "why": str(e)[:160]})
 
+    if not a.no_news:
+        try:
+            feeds = json.loads(Path(a.news).read_text(encoding="utf-8"))["feeds"]
+            got, h = from_news(feeds, watch, cutoff)
+            new += got
+            health += h
+        except Exception as e:
+            health.append({"name": "news feeds", "state": "fail", "why": str(e)[:160]})
+
+    if not a.no_gcp:
+        try:
+            got = from_gcp(cutoff)
+            new += got
+            health.append({"name": "Google Cloud status", "state": "ok", "count": len(got)})
+        except Exception as e:
+            health.append({"name": "Google Cloud status", "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+            print(f"SOURCE FAIL gcp: {e}", file=sys.stderr)
+
+    if a.backfill_since:
+        try:
+            got, h = backfill(watch, a.backfill_since, cutoff)
+            new += got
+            health += h
+        except Exception as e:
+            health.append({"name": "backfill", "state": "fail", "why": str(e)[:160]})
+
     if a.hibp:
         try:
             got = from_hibp(cutoff)
@@ -381,6 +570,12 @@ def main(argv=None):
         events = merge(old, [], cutoff)
     else:
         events = merge(old, new, cutoff)
+    for e in events:
+        al = aliases_of(e["org"], watch)
+        if al:
+            e["aliases"] = al
+        else:
+            e.pop("aliases", None)
 
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"_v": 1, "updated": NOW.isoformat(timespec="seconds"),

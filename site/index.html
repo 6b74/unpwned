@@ -376,7 +376,7 @@ function render0(q){
     const hs=[...r.hits].sort((a,b)=>b.y-a.y),f=hs[0],oldest=Math.min(...hs.map(h=>h.y));
     const tot=hs.reduce((s,h)=>s+(h.r||0),0);
     const yrs=new Date().getFullYear()-oldest;
-    const data=[...new Set(hs.flatMap(h=>h.d.split(/,\s*/)))].slice(0,8);
+    const data=[...new Set(hs.flatMap(h=>h.d.split(/,\s*/)).filter(Boolean))].slice(0,8);
     v.className='hr pw';
     v.innerHTML=`<div class="tag">${esc(f.n)}</div><div class="big">Pwned.</div>
       <div class="facts"><div><span>Incidents on file</span><b>${hs.length}</b></div><div><span>Latest</span><b>${f.y}</b></div><div><span>Reported records</span><b>${fmt(tot)}</b></div><div><span>Years since the first</span><b>${yrs}</b></div></div>
@@ -445,8 +445,9 @@ const okUrl=u=>typeof u==='string'&&/^https?:\/\//.test(u);
       const n=String(e.org||'').slice(0,80),m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(e.date||''));
       if(!n||!m)continue;
       const u=okUrl(e.url)?e.url:'',t=String(e.title||'').slice(0,240),s=String(e.source||'').slice(0,60);
-      if(e.type==='breach'){DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a:n.toLowerCase(),d:'',u,s});nb++}
-      else if(e.type==='outage'){OUT.push({n,dt:new Date(+m[1],m[2]-1,+m[3]),t:'',c:t||'Reported outage',a:n.toLowerCase(),u,s});no++}
+      const al=Array.isArray(e.aliases)?e.aliases.map(x=>String(x).toLowerCase().slice(0,40)).join(' '):'',a=(n+' '+al).toLowerCase();
+      if(e.type==='breach'){DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a,d:'',u,s});nb++}
+      else if(e.type==='outage'){OUT.push({n,dt:new Date(+m[1],m[2]-1,+m[3]),t:'',c:t||'Reported outage',a,u,s});no++}
     }
     srcLabel=`Built-in catalog plus ${nb} breach and ${no} outage events from the wire`;
     stats();
