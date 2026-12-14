@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:27:33+00:00",
+ "updated": "2026-12-14T23:28:47+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -55,7 +55,7 @@
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 52
+   "count": 53
   },
   {
    "name": "The Verge",
@@ -374,6 +374,7 @@
    "curated": true,
    "scope": "nearly 80 government agencies",
    "src": [
+    "1b3cdd6e",
     "23bf97e9",
     "7ab26f7f",
     "be3f2477",
@@ -381,7 +382,7 @@
     "c27f601d",
     "d696a697"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "outage",
@@ -390,7 +391,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 41,
+   "sources": 42,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -417,6 +418,7 @@
     "c861d37b",
     "d611c844",
     "db1b5e77",
+    "dbeebd0e",
     "f669d6bb",
     "f7cab5c3",
     "fb772310"
@@ -434,8 +436,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -474,8 +476,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -3625,8 +3627,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
