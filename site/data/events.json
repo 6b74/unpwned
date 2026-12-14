@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:28:47+00:00",
+ "updated": "2026-12-14T23:33:43+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 52
+   "count": 51
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 53
+   "count": 52
   },
   {
    "name": "The Verge",
@@ -350,11 +350,12 @@
    "title": "Nasa hit by AI-powered cyberattack",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1IxM0g2Q2p6T013SGczejZEM0dxTERidWdua1phMmFyYzR2UDJab2xxZ3FuMEtYeUcyUXBxN2NoTkxoY1FJX0gyMGN0MmNZaE0taEJoVTk3NGJ4WHFnYUJ0eFZyRkpsb1piWUItSEF2X0w1b3RydE9uTmNTYWFfVFVTb1BNUjJ6UVE?oc=5",
    "source": "The Telegraph",
-   "sources": 5,
+   "sources": 6,
    "src": [
     "159148d2",
     "46e438d0",
     "67fa3933",
+    "a2d32088",
     "be3f2477",
     "f7ce3474"
    ],
@@ -431,11 +432,11 @@
    "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
    "source": "Reuters",
-   "sources": 33,
+   "sources": 34,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -454,6 +455,7 @@
     "b4120823",
     "c861d37b",
     "d2e237d7",
+    "db1b5e77",
     "e35e6702",
     "e50fd78d",
     "e9e09552",
@@ -464,18 +466,17 @@
    "type": "breach",
    "org": "Meta",
    "date": "2026-12-14",
-   "title": "Instagram and Facebook went down. Meta says it was no cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW9SUVhSczVNekN3MHAxMFU0TjFYMVFWaVBjckpPYmdoVDdFQ3NfNmRpbUI1S2hmVGdoVkk0TUxCYkNCd29KdFB2VHVMbElfUmpYMGs0NW9oc3RrWHE1RnlfNmxETENzdURrLUFYVjhXeU5qSDhHTFktQS1fUWMwVHM2aXBmRzdYTk84QWxSQXg0RWdLOF9iSDhQa2F3TkxFRnNKWG1IX3l3c1BGbkpmdXdQZ0pkdw?oc=5",
-   "source": "USA Today",
+   "title": "Meta says global outage was not 'cyberattack' as services recover",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDRyRmVpenNqbHZyb2s0aUVPRzBMSWg2MFFWWENGdEs4ZUt0UGkwV01sZlE4dkxkMU12S1k3NHgyX0RkNUlidklWemx0U1BPMWEyUXBaV3dJanZnYjBWeGpMZUFxbm1SVjF2dEI2X2YxQVdIdHc1aTZ3a3RHUHhvVUZYYWtqOUlhTU9adm5aUG1jN1d3LVcyaXlOaDZTV2c?oc=5",
+   "source": "Anadolu Ajansı",
    "src": [
-    "7db941c8",
     "a000c5b2"
    ],
-   "sources": 2,
+   "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -766,10 +767,11 @@
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
    "source": "SecurityWeek",
-   "sources": 10,
+   "sources": 11,
    "src": [
     "510c89b1",
     "8382174c",
+    "c27f601d",
     "dc060432",
     "eefa1f74"
    ]
@@ -3625,8 +3627,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
