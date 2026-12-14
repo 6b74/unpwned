@@ -103,6 +103,10 @@ CASES = [
     # Applebee's). Synthetic guard cases, not from a feed.
     ("Applebee's suffers data breach", [], ("breach", "Applebee")),
     ("Apple warns of zero-day", [], None),
+    # review round 2 (synthetic guard cases, each from a reviewer's example)
+    ("Teams hit by ransomware attack", [], None),
+    ("Visa application system down for thousands", [], None),
+    ("Downdetector reports Instagram is down", [], ("outage", "Meta")),
     # FALSE POSITIVE from the first live build: a denial is not an outage
     ("Cloudflare says outage rumors had ‘zero merit’ as shares fall 19.4%", [], None),
 ]
@@ -201,22 +205,70 @@ def run():
         print("FAIL backfill accepted a bad start")
     except ValueError:
         pass
-    # corroboration: an outage outside the watchlist needs 3 distinct articles that week
+    # corroboration counts distinct OUTLETS: 3 articles from one site are one source
+    def ev(org, n, outlets, **kw):
+        return [{"type": "outage", "org": org, "date": "2026-12-10", "title": "t",
+                 "url": f"https://{org}/{i}", "source": outlets[i % len(outlets)], **kw} for i in range(n)]
     extra += 1
-    t = "Acme Hospital phone outage"
-    loc = [{"type": "outage", "org": "Acme Hospital", "date": "2026-12-10", "title": t,
-            "url": f"https://n/{i}", "source": "S", "_unwatched": True} for i in range(2)]
-    big = [{"type": "outage", "org": "Globex Rail", "date": "2026-12-10", "title": t,
-            "url": f"https://m/{i}", "source": "S", "_unwatched": True} for i in range(3)]
-    kept = E.corroborate(E.merge([], loc + big, "2000-01-01"))
-    if [e["org"] for e in kept] != ["Globex Rail"] or "_unwatched" in kept[0]:
+    kept = E.corroborate(E.merge([], ev("Acme Hospital", 3, ["Local"], _need=3)
+                                 + ev("Globex Rail", 3, ["AP", "Reuters", "KTVU"], _need=3), "2000-01-01"))
+    if [e["org"] for e in kept] != ["Globex Rail"] or "_need" in kept[0]:
         fails += 1
-        print(f"FAIL corroborate: {kept}")
+        print(f"FAIL corroborate by outlet: {kept}")
     # a survivor is kept by later runs even when the new run brings fewer articles
     extra += 1
-    if E.corroborate(E.merge(kept, big[:1], "2000-01-01")) != kept:
+    if E.corroborate(E.merge(kept, ev("Globex Rail", 1, ["AP"], _need=3), "2000-01-01")) != kept:
         fails += 1
         print("FAIL corroborate rerun")
+    # review: a news item first, then the brief for the same org/week. The brief needs no
+    # corroboration, so the event stays (the flag used to stick from whichever came first)
+    extra += 1
+    mix = ev("Globex", 1, ["KTVU"], _need=3) + [{"type": "outage", "org": "Globex", "date": "2026-12-10",
+          "title": "t", "url": "https://brief/1", "source": "The Record"}]
+    if len(E.corroborate(E.merge([], mix, "2000-01-01"))) != 1:
+        fails += 1
+        print("FAIL brief-verified event dropped")
+    # review: sources stay exact across runs (2 outlets, then a 3rd next run = 3, not 2)
+    extra += 1
+    r1 = E.merge([], ev("Initech", 2, ["O1", "O2"]), "2000-01-01")
+    r2 = E.merge(r1, [{"type": "outage", "org": "Initech", "date": "2026-12-10", "title": "t",
+                       "url": "https://x/3", "source": "O3"}], "2000-01-01")
+    r3 = E.merge(r2, ev("Initech", 2, ["O1", "O2"]), "2000-01-01")   # refetch: no double count
+    if r2[0]["sources"] != 3 or r3[0]["sources"] != 3:
+        fails += 1
+        print(f"FAIL exact sources: {r2[0]['sources']} {r3[0]['sources']}")
+    # review: the same Verge story via Google News and via The Verge's feed is one source
+    extra += 1
+    v = [{"type": "outage", "org": "Cloudflare", "date": "2026-12-10", "title": "t", "source": "The Verge",
+          "url": u} for u in ("https://news.google.com/rss/articles/abc", "https://www.theverge.com/x")]
+    if E.merge([], v, "2000-01-01")[0]["sources"] != 1:
+        fails += 1
+        print("FAIL same outlet counted twice")
+    # review: a single backfill hit needs a second outlet
+    extra += 1
+    one = b"<rss><channel><item><title>Is Zoom down?</title><link>https://seo.example/zoom</link><pubDate>Mon, 06 Mar 2023 10:00:00 GMT</pubDate></item></channel></rss>"
+    bo, _ = E.backfill([w for w in WATCH if w[0] == "Zoom"], "2023", "2020-01-01", pause=0, get=lambda u: one)
+    if not bo or E.corroborate(E.merge([], bo, "2000-01-01")):
+        fails += 1
+        print(f"FAIL backfill floor: {bo}")
+    # review: canon collisions. Exact alias first; prefix only before a product word
+    extra += 1
+    want_c = {"Google Cloud": "Google Cloud", "Apple Bank": "Apple Bank", "Steam Packet Company": "Steam Packet Company",
+              "Chase Elliott": "Chase Elliott", "Square Enix": "Square Enix", "Spectrum Health": "Spectrum Health",
+              "Microsoft 365": "Microsoft", "Facebook and Instagram": "Meta", "Cloudflare Workers": "Cloudflare",
+              "Google Cloud Platform": "Google Cloud"}
+    got_c = {k: E.canon(k, WATCH) for k in want_c}
+    if got_c != want_c:
+        fails += 1
+        print(f"FAIL canon: {[(k, got_c[k]) for k in want_c if got_c[k] != want_c[k]]}")
+    # review: Atom entries with an enclosure link keep the article link
+    extra += 1
+    atom = (b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>X is down</title>'
+            b'<link rel="alternate" href="https://v/a"/><link rel="enclosure" href="https://v/img.jpg"/>'
+            b'<published>2026-12-10T00:00:00Z</published></entry></feed>')
+    if E.parse_feed(atom)[0]["url"] != "https://v/a":
+        fails += 1
+        print("FAIL atom link")
     # aliases ride along so the page finds Meta events from "instagram"
     extra += 1
     if "instagram" not in E.aliases_of("Meta", WATCH) or E.aliases_of("Deloitte", WATCH):

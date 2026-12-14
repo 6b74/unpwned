@@ -21,7 +21,7 @@ Stdlib only.
   python3 pipeline/events.py                                  # live sources
   python3 pipeline/events.py --brief path/to/brief.json --no-status --out /tmp/events.json
 """
-import argparse, json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import argparse, hashlib, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -134,7 +134,7 @@ NOT_ORG = {"hackers", "hacker", "ransomware", "threat", "threats", "data", "glob
            "fbi", "cisa", "nsa", "ncsc", "why", "how", "what", "after", "inside", "watch",
            "live", "vendor", "provider", "it", "firm", "company", "bank", "attackers", "attack",
            "cyberattack", "ai", "government", "ios", "android", "windows", "linux", "macos",
-           "leader", "minister", "president", "official", "officials", "us", "u.s.", "uk", "eu",
+           "downdetector", "down detector", "teams", "leader", "minister", "president", "official", "officials", "us", "u.s.", "uk", "eu",
            "second", "third", "state", "federal"}
 ATTACKER_WORD = re.compile(r"\b(?:group|gang|crew|hackers?|actors?|operators?|affiliates?|"
                            r"extortion|ransomware)\b", re.I)
@@ -191,7 +191,14 @@ def clean_org(o, actors):
     return o
 
 
-LEAD_TAG = re.compile(r"^(?:PSA|UPDATE|UPDATED|LIVE|BREAKING|WATCH|EXCLUSIVE)\s*:\s*", re.I)
+# Prefixes that aren't the subject: "PSA:", and the tracker itself ("Downdetector reports
+# Instagram is down" is about Instagram).
+LEAD_TAG = re.compile(r"^(?:(?:PSA|UPDATE|UPDATED|LIVE|BREAKING|WATCH|EXCLUSIVE)\s*:\s*|"
+                      r"(?:Downdetector|Down ?Detector)(?: data)?\s+(?:reports?|says|shows|suggests)"
+                      r"\s+(?:that\s+)?)", re.I)
+# A watchlist word that names something else: visa application portals are not Visa Inc.
+NOT_THE_SERVICE = re.compile(r"(?i)(?:applications?|appointments?|portal|processing|interviews?|"
+                             r"office|cent(?:er|re)s?|bulletin|requirements?)\b")
 
 def org_of(title, watch, actors=()):
     actors = [a.lower() for a in actors]
@@ -219,20 +226,36 @@ def org_of(title, watch, actors=()):
         for a in aliases:
             if re.match(rf"(?:the )?{re.escape(a)}(?![\w-])", low):
                 rest = title[len(re.match(rf"(?i)(?:the )?{re.escape(a)}", title).group(0)):]
-                if ATTACKER_WORD.match(rest.lstrip()):
+                if ATTACKER_WORD.match(rest.lstrip()) or NOT_THE_SERVICE.match(rest.lstrip()):
                     return None
                 return name
     return None
 
 
+PRODUCT_WORD = {"365", "cloud", "workers", "services", "service", "apps", "app", "online", "web",
+                "network", "pay", "tv", "music", "mail", "drive", "search", "store", "platform",
+                "api", "apis", "dashboard", "console", "business", "enterprise", "workspace",
+                "live", "plus", "prime", "video", "maps", "photos", "id", "account", "accounts",
+                "and", "&", "copilot", "ads", "messenger", "internet", "wireless", "mobile"}
+
 def canon(o, watch):
-    """Map an extracted name onto the watchlist's display name when it is just an alias,
-    so "Microsoft 365" and "Microsoft" land on one row, and "Facebook and Instagram" on Meta."""
+    """Map an extracted name onto the watchlist's display name. An exact alias wins first
+    ("google cloud" is Google Cloud, not Google). Otherwise a name that starts with an alias
+    maps only when the next word is a product or a list ("Microsoft 365", "Cloudflare
+    Workers", "Facebook and Instagram"), so "Apple Bank", "Spectrum Health", "Square Enix"
+    and "Chase Elliott" stay themselves. The longest matching alias wins."""
     low = o.lower()
     for name, aliases in watch:
-        if low in aliases or any(low.startswith(a + " ") and len(a) > 3 for a in aliases):
+        if low in aliases:
             return name
-    return o
+    best, blen = o, 0
+    for name, aliases in watch:
+        for a in aliases:
+            if len(a) > 3 and low.startswith(a + " ") and len(a) > blen:
+                nxt = low[len(a) + 1:].split()
+                if nxt and (nxt[0].strip(",") in PRODUCT_WORD or low[len(a) + 1:].startswith(",")):
+                    best, blen = name, len(a)
+    return best
 
 
 def aliases_of(org, watch):
@@ -271,8 +294,11 @@ def parse_feed(raw):
         f = {local(c.tag): c for c in el}
         title = clean_title(f["title"].text if "title" in f else "")
         link = ""
-        if "link" in f:
-            link = (f["link"].text or "").strip() or f["link"].get("href", "")
+        for c in el:   # Atom can carry several <link>s; the article is rel=alternate (or none)
+            if local(c.tag) == "link" and c.get("rel") in (None, "alternate"):
+                link = (c.text or "").strip() or c.get("href", "")
+                if link:
+                    break
         date = None
         for k in ("pubdate", "published", "updated", "date"):
             if k in f and f[k].text:
@@ -408,22 +434,30 @@ def from_headlines(items, watch, cutoff, only_org=None, only_type=None):
             continue
         e = {"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
              "url": url, "source": it.get("source") or ""}
-        if kind == "outage" and org not in names:
-            e["_unwatched"] = True
+        if kind == "outage":
+            if org not in names:
+                e["_need"] = CORROBORATE
+            elif re.search(r"(?i)\bdown\?", title):
+                e["_need"] = QUESTION_FLOOR
         out.append(e)
     return out
 
 
 CORROBORATE = 3
 
-def corroborate(events, need=CORROBORATE):
-    """An outage at an org outside the watchlist stays only when at least `need` distinct
-    articles reported it in the same week: the FAA ground stop makes it on its own, one
-    local story about a clinic's phones does not. Survivors lose the mark, so the next run
-    keeps them like any other event."""
+QUESTION_FLOOR = 2   # "Is Zoom down?" on one SEO page is not an outage
+BACKFILL_FLOOR = 2   # nor is one old article the backfill turned up
+
+def corroborate(events):
+    """Drop events whose distinct-outlet count is below what their sources required
+    (_need): an org outside the watchlist needs CORROBORATE outlets that week, a bare
+    "Is X down?" headline or a backfill hit needs 2. The FAA ground stop clears any floor;
+    one local story about a clinic's phones does not. Survivors lose the mark, so later
+    runs keep them like any other event."""
     out = []
     for e in events:
-        if e.pop("_unwatched", False) and int(e.get("sources") or 1) < need:
+        need = int(e.pop("_need", 0) or 0)
+        if int(e.get("sources") or 1) < need:
             continue
         out.append(e)
     return out
@@ -487,6 +521,8 @@ def backfill(watch, since, cutoff, pause=1.5, get=None):
             try:
                 out += from_headlines(parse_feed(get(GNEWS + urllib.parse.quote(q))), watch, cutoff,
                                       only_org=name, only_type="outage")
+                for e in out:
+                    e["_need"] = max(int(e.get("_need") or 0), BACKFILL_FLOOR)
             except Exception as e:
                 fails.append(f"{name} {year}: {type(e).__name__}")
                 print(f"BACKFILL FAIL {name} {year}: {e}", file=sys.stderr)
@@ -509,30 +545,47 @@ def iso_week(d):
     return f"{y}-W{w:02d}"
 
 
+def outlet_id(e):
+    """Short id for the outlet that reported an event. Corroboration counts outlets, not
+    URLs: the same Verge story reached through Google News and through The Verge's own feed
+    is one source, and three articles from one site are one source."""
+    who = e.get("source") or re.sub(r"^https?://(?:www\.)?([^/]+).*", r"\1", str(e.get("url", "")))
+    return hashlib.sha1(fold(who).encode("utf-8")).hexdigest()[:8]
+
+
 def merge(old, new, cutoff):
-    """One event per (type, org, ISO week). Keeps the earliest headline and counts distinct
-    source URLs, so the same story from three outlets is one event with sources: 3."""
+    """One event per (type, org, ISO week). Keeps the earliest headline. `sources` counts
+    distinct outlets, and their ids are saved with the event (src) so the count stays exact
+    across runs. `_need` (corroboration still required) takes the weakest requirement of any
+    contributor, so an outage TONK INTEL's brief or a status page reported is never dropped
+    for want of news coverage."""
     seen = {}
     for e in old + new:
         if not e.get("org") or str(e.get("date", "")) < cutoff:
             continue
         k = (e["type"], fold(e["org"]), iso_week(e["date"]))
+        ids = set(e.get("src") or []) | {outlet_id(e)}
+        need = int(e.get("_need") or (CORROBORATE if e.get("_unwatched") else 0))
         cur = seen.get(k)
         if cur is None:
-            cur = seen[k] = {**e, "_urls": set(e.get("_urls") or []) | {e["url"]}}
-            cur["sources"] = max(int(e.get("sources") or 1), len(cur["_urls"]))
+            cur = seen[k] = {**e, "src": ids, "_need": need}
+            # events saved before src existed carry only a count: trust it once
+            cur["sources"] = max(int(e.get("sources") or 1), len(ids))
             continue
-        before = len(cur["_urls"])
-        cur["_urls"].add(e["url"])
-        if len(cur["_urls"]) > before:
-            cur["sources"] = max(cur["sources"], len(cur["_urls"]))
+        added = ids - cur["src"]
+        cur["src"] |= added
+        cur["sources"] += len(added)
+        cur["_need"] = min(cur["_need"], need)
         if e["date"] < cur["date"]:
             cur.update(date=e["date"], title=e["title"], url=e["url"], source=e["source"])
         if e.get("records") and not cur.get("records"):
             cur["records"] = e["records"]
     events = sorted(seen.values(), key=lambda e: (e["date"], e["org"].lower()), reverse=True)
     for e in events:
-        e.pop("_urls", None)
+        e["src"] = sorted(e["src"])[:50]
+        e.pop("_unwatched", None)
+        if not e["_need"]:
+            e.pop("_need")
     return events
 
 # ---------------------------------------------------------------- main

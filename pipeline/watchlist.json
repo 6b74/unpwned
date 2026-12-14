@@ -1,5 +1,5 @@
 {
- "_comment": "Services the outage side tracks by name. Key = display name, list = other names headlines use; the key counts as a name too, so keep keys unambiguous (Delta Air Lines, not Delta). A name only counts when it is the headline's subject. Orgs not listed here still count once 3 distinct articles report the same outage in a week.",
+ "_comment": "Services the outage side tracks by name. Key = display name, list = other names headlines use; the key counts as a name too, so keep keys unambiguous (Delta Air Lines, not Delta). A name only counts when it is the headline's subject. Orgs not listed here still count once 3 distinct outlets report the same outage in a week.",
  "AWS": [
   "amazon web services",
   "aws",
@@ -11,7 +11,6 @@
   "microsoft 365",
   "office 365",
   "outlook",
-  "teams",
   "microsoft teams"
  ],
  "Google": [
