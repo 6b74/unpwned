@@ -1,0 +1,2055 @@
+{
+ "_v": 1,
+ "updated": "2026-12-14T22:22:48+00:00",
+ "health": [
+  {
+   "name": "TONK INTEL brief",
+   "state": "ok",
+   "count": 122
+  },
+  {
+   "name": "GitHub",
+   "state": "ok",
+   "count": 11
+  },
+  {
+   "name": "Cloudflare",
+   "state": "ok",
+   "count": 0
+  },
+  {
+   "name": "Discord",
+   "state": "ok",
+   "count": 3
+  },
+  {
+   "name": "Reddit",
+   "state": "ok",
+   "count": 0
+  },
+  {
+   "name": "DigitalOcean",
+   "state": "ok",
+   "count": 2
+  },
+  {
+   "name": "Twilio",
+   "state": "ok",
+   "count": 0
+  },
+  {
+   "name": "Zoom",
+   "state": "ok",
+   "count": 0
+  },
+  {
+   "name": "Atlassian",
+   "state": "ok",
+   "count": 0
+  },
+  {
+   "name": "Have I Been Pwned",
+   "state": "ok",
+   "count": 133
+  }
+ ],
+ "events": [
+  {
+   "type": "breach",
+   "org": "MedCom Solutions",
+   "date": "2026-12-14",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Deloitte",
+   "date": "2026-12-14",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "source": "SecurityWeek",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "EVE Online",
+   "date": "2026-12-12",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ryanair",
+   "date": "2026-12-11",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "GitHub",
+   "date": "2026-12-11",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Fnatic",
+   "date": "2026-12-11",
+   "title": "Added to Have I Been Pwned: 269,727 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Fnatic",
+   "source": "Have I Been Pwned",
+   "records": 269727,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Czech Interior Ministry",
+   "date": "2026-12-11",
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Avant",
+   "date": "2026-12-11",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "ChatGPT",
+   "date": "2026-12-10",
+   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "International Bank of Commerce",
+   "date": "2026-12-09",
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Nestlé",
+   "date": "2026-12-08",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "source": "BleepingComputer",
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "HashiCorp",
+   "date": "2026-12-08",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "DoorDash",
+   "date": "2026-12-08",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia Post",
+   "date": "2026-12-08",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "AGCO",
+   "date": "2026-12-08",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "UN Refugee Agency",
+   "date": "2026-12-07",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NRG Energy",
+   "date": "2026-12-07",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "LG Energy Solution",
+   "date": "2026-12-07",
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "HashiCorp GitHub",
+   "date": "2026-12-07",
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-12-07",
+   "title": "Disruption with GitHub Actions",
+   "url": "https://stspg.io/cnznxb68y8n8",
+   "source": "GitHub status",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Monash IVF",
+   "date": "2026-12-06",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Liberty Mutual",
+   "date": "2026-12-06",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Mixpanel",
+   "date": "2026-12-05",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "GL.iNet",
+   "date": "2026-12-05",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Woolworths",
+   "date": "2026-12-04",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Texas",
+   "date": "2026-12-04",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DoorDash",
+   "date": "2026-12-04",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Acquia",
+   "date": "2026-12-04",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Port of Rotterdam Authority",
+   "date": "2026-12-03",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BreachForums (breached.st)",
+   "date": "2026-12-03",
+   "title": "Added to Have I Been Pwned: 330,428 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsBreachedSt",
+   "source": "Have I Been Pwned",
+   "records": 330428,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Osaic Wealth",
+   "date": "2026-12-02",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-12-02",
+   "title": "Incident with Webhooks and Actions",
+   "url": "https://stspg.io/1vhl5mtky7g3",
+   "source": "GitHub status",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Foxconn",
+   "date": "2026-12-02",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "LifeStance",
+   "date": "2026-12-01",
+   "title": "Added to Have I Been Pwned: 1,683,676 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#LifeStance",
+   "source": "Have I Been Pwned",
+   "records": 1683676,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Canada",
+   "date": "2026-12-01",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "BreachForums (2026)",
+   "date": "2026-12-01",
+   "title": "Added to Have I Been Pwned: 711,462 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
+   "source": "Have I Been Pwned",
+   "records": 711462,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "UK’s Biggest-Spending Government Department",
+   "date": "2026-11-30",
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Turnitin",
+   "date": "2026-11-30",
+   "title": "Turnitin confirms student data exposed in education platform breach",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "easyDNS",
+   "date": "2026-11-30",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "College Board",
+   "date": "2026-11-30",
+   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Boston Scientific",
+   "date": "2026-11-30",
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Balance Japan",
+   "date": "2026-11-29",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "College Board",
+   "date": "2026-11-28",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SAP",
+   "date": "2026-11-27",
+   "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Hex Package Manager",
+   "date": "2026-11-27",
+   "title": "Hex Package Manager Warns of Potential Data Breach",
+   "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Boston Scientific",
+   "date": "2026-11-27",
+   "title": "New Boston Scientific data breach exposes personal, medical info",
+   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "FIFA",
+   "date": "2026-11-26",
+   "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
+   "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-11-25",
+   "title": "Investigating degraded experiences across GitHub products",
+   "url": "https://stspg.io/5qj9j0p5g4cr",
+   "source": "GitHub status",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "1Password",
+   "date": "2026-11-25",
+   "title": "1Password customer data stolen after employee GitHub account breach",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Turnitin",
+   "date": "2026-11-24",
+   "title": "Turnitin discloses cyberattack affecting customer-facing systems",
+   "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Radware",
+   "date": "2026-11-24",
+   "title": "Radware discloses breach exposing customer cloud access keys",
+   "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "McDonald's Japan",
+   "date": "2026-11-24",
+   "title": "McDonald's Japan data breach exposes customer location information",
+   "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KEPCO",
+   "date": "2026-11-24",
+   "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
+   "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "European Commission",
+   "date": "2026-11-24",
+   "title": "European Commission confirms data theft in EU Academy breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Colorado",
+   "date": "2026-11-24",
+   "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
+   "url": "https://therecord.media/mycolorado-app-down-data-breach",
+   "source": "The Record",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Austrian Foreign Ministry",
+   "date": "2026-11-24",
+   "title": "Hackers breach Austrian Foreign Ministry website, access diplomats' contact details",
+   "url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "N-able",
+   "date": "2026-11-23",
+   "title": "N-able Patches Critical Flaw Disclosed After Mail Assure Cyberattack",
+   "url": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "LaLiga",
+   "date": "2026-11-23",
+   "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
+   "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Decathlon",
+   "date": "2026-11-22",
+   "title": "Added to Have I Been Pwned: 137,535 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Decathlon",
+   "source": "Have I Been Pwned",
+   "records": 137535,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Cleverbridge",
+   "date": "2026-11-22",
+   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rackspace Spot",
+   "date": "2026-11-21",
+   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+   "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "N-able",
+   "date": "2026-11-20",
+   "title": "N-able says recent security breach led to major service outage",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Container Store",
+   "date": "2026-11-20",
+   "title": "Container Store restores systems after cyberattack",
+   "url": "https://therecord.media/container-store-restores-systems-cyberattack",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bell Canada",
+   "date": "2026-11-20",
+   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
+   "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NVIDIA",
+   "date": "2026-11-19",
+   "title": "NVIDIA investigating Gentlemen ransomware breach claims",
+   "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "European Commission",
+   "date": "2026-11-19",
+   "title": "European Commission confirms cyberattack, says hackers used AI tool",
+   "url": "https://therecord.media/european-commission-confirms-cyberattack-using-ai",
+   "source": "The Record",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Ipsos",
+   "date": "2026-11-17",
+   "title": "Market Research Giant Ipsos Investigating Breach of Internal System",
+   "url": "https://www.securityweek.com/market-research-giant-ipsos-investigating-breach-of-internal-system/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Apple",
+   "date": "2026-11-17",
+   "title": "Apple reports outages affecting iCloud Mail, AppleCare and more",
+   "url": "https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Access Dental Management",
+   "date": "2026-11-17",
+   "title": "Access Dental Management Data Breach Impacts Over 340,000",
+   "url": "https://www.securityweek.com/access-dental-management-data-breach-impacts-over-340000/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Uber",
+   "date": "2026-11-16",
+   "title": "Uber Data Breach Impacts 150,000 People",
+   "url": "https://www.securityweek.com/uber-data-breach-impacts-150000-people/",
+   "source": "SecurityWeek",
+   "sources": 3
+  },
+  {
+   "type": "outage",
+   "org": "Microsoft",
+   "date": "2026-11-16",
+   "title": "Microsoft says months-old bug caused global Microsoft 365 outage",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fandango",
+   "date": "2026-11-16",
+   "title": "Fandango says hackers stole payment card details from checkout pages",
+   "url": "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Barracuda",
+   "date": "2026-11-16",
+   "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Cursor",
+   "date": "2026-11-14",
+   "title": "Cursor confirms security breach led to malicious Claude Code extension",
+   "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Careers360",
+   "date": "2026-11-14",
+   "title": "Added to Have I Been Pwned: 3,609,421 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Careers360",
+   "source": "Have I Been Pwned",
+   "records": 3609421,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "TSMC",
+   "date": "2026-11-13",
+   "title": "TSMC confirms employee data breach tied to cloud service provider",
+   "url": "https://therecord.media/tsmc-confirms-employee-data-breach-cloud-provider",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "City of Osaka",
+   "date": "2026-11-13",
+   "title": "City of Osaka warns of data breach impacting 1 million as Japan reels from dozens of cyber incidents",
+   "url": "https://therecord.media/city-of-osaka-japan-email-data-breach",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Apify",
+   "date": "2026-11-13",
+   "title": "Apify Confirms Customer Data Accessed in Cyberattack",
+   "url": "https://www.securityweek.com/apify-confirms-customer-data-accessed-in-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Microsoft",
+   "date": "2026-11-12",
+   "title": "Microsoft 365 Outage Disrupts Outlook, Exchange Online and Teams",
+   "url": "https://www.securityweek.com/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams/",
+   "source": "SecurityWeek",
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "ConnectWise",
+   "date": "2026-11-12",
+   "title": "ConnectWise investigates ScreenConnect breaches after reports of incidents at nearly 50 organizations",
+   "url": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CastleRAT",
+   "date": "2026-11-12",
+   "title": "Added to Have I Been Pwned: 430,557 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CastleRAT",
+   "source": "Have I Been Pwned",
+   "records": 430557,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Notion",
+   "date": "2026-11-11",
+   "title": "Notion says Fireworks breach exposed customer AI chat transcripts",
+   "url": "https://www.bleepingcomputer.com/news/security/notion-says-fireworks-breach-exposed-customer-ai-chat-transcripts/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Maersk",
+   "date": "2026-11-11",
+   "title": "Maersk confirms data breach as WhiteArmor ransomware demands $5 million",
+   "url": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Baker Tilly",
+   "date": "2026-11-11",
+   "title": "Baker Tilly notifies clients of data breach at third-party provider",
+   "url": "https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ARTE",
+   "date": "2026-11-11",
+   "title": "Added to Have I Been Pwned: 576,724 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ARTE",
+   "source": "Have I Been Pwned",
+   "records": 576724,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Railway",
+   "date": "2026-11-10",
+   "title": "Railway breach leads to $740,000 in fraudulent AI charges",
+   "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fireworks AI",
+   "date": "2026-11-10",
+   "title": "Fireworks AI discloses new breach after cloud provider hack",
+   "url": "https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "York University",
+   "date": "2026-11-09",
+   "title": "York University breach exposed personal information dating to 2007",
+   "url": "https://www.bleepingcomputer.com/news/security/york-university-breach-exposed-personal-information-dating-to-2007/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Revolve",
+   "date": "2026-11-09",
+   "title": "Revolve Puts Data Breach Victim Count at 1.5 Million",
+   "url": "https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Iris Plaza",
+   "date": "2026-11-09",
+   "title": "Iris Plaza Breach May Have Exposed Data of 7.7 Million Customers",
+   "url": "https://www.securityweek.com/iris-plaza-breach-may-have-exposed-data-of-7-7-million-customers/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-11-09",
+   "title": "Incident with Actions and Checks API",
+   "url": "https://stspg.io/7yw63xl9ztrv",
+   "source": "GitHub status",
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Frontline Education",
+   "date": "2026-11-09",
+   "title": "Over 3 Million People Hit by Frontline Education Data Breach",
+   "url": "https://www.securityweek.com/3-million-people-hit-by-frontline-education-data-breach/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Amplifon Americas",
+   "date": "2026-11-09",
+   "title": "Amplifon Americas Data Breach Impacts 1.3 Million",
+   "url": "https://www.securityweek.com/amplifon-americas-data-breach-impacts-1-3-million/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Queens Public Library",
+   "date": "2026-11-05",
+   "title": "Queens Public Library says ransomware attack disrupted Wi-Fi, on-site computers",
+   "url": "https://therecord.media/queens-library-ransomware-causes-disruptions",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DigiCert",
+   "date": "2026-11-05",
+   "title": "DigiCert data breach exposes customer information, identity documents",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
+   "source": "BleepingComputer",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "DreamHost",
+   "date": "2026-11-04",
+   "title": "DreamHost confirms data breach exposed FTP logins and webmail sessions",
+   "url": "https://www.bleepingcomputer.com/news/security/dreamhost-confirms-data-breach-exposed-ftp-logins-and-webmail-sessions/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "WorkOS",
+   "date": "2026-11-03",
+   "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
+   "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Harvard University",
+   "date": "2026-11-03",
+   "title": "Harvard University data breach exposed info of 851,000 accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Frontline Education",
+   "date": "2026-11-03",
+   "title": "Frontline Education Data Breach Impacts Over 1.3 Million",
+   "url": "https://www.securityweek.com/frontline-education-data-breach-impacts-over-1-3-million/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Too Lost",
+   "date": "2026-11-02",
+   "title": "Added to Have I Been Pwned: 724,323 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#TooLost",
+   "source": "Have I Been Pwned",
+   "records": 724323,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Revolve",
+   "date": "2026-11-02",
+   "title": "Revolve Data Breach Impacts at Least 180,000 People",
+   "url": "https://www.securityweek.com/revolve-data-breach-impacts-at-least-180000-people/",
+   "source": "SecurityWeek",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Chainalysis",
+   "date": "2026-11-02",
+   "title": "Chainalysis Discloses Data Breach Following AI-Driven Cyberattack",
+   "url": "https://www.securityweek.com/chainalysis-discloses-data-breach-following-ai-driven-cyberattack/",
+   "source": "SecurityWeek",
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Northflank",
+   "date": "2026-10-31",
+   "title": "Northflank security breach leads to abuse of customers' AI API keys",
+   "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Chainalysis",
+   "date": "2026-10-31",
+   "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
+   "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Polymarket",
+   "date": "2026-10-30",
+   "title": "Polymarket confirms cyberattack on third-party provider after outages",
+   "url": "https://therecord.media/polymarket-confirms-cyberattack-third-party",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Florida",
+   "date": "2026-10-30",
+   "title": "Florida warns that 4.9 million people had Social Security numbers leaked in financial aid site breach",
+   "url": "https://therecord.media/florida-warns-5-million-affected-financial-aid-site-breach",
+   "source": "The Record",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Japan Airlines",
+   "date": "2026-10-29",
+   "title": "Japan Airlines suffers third-party data breach exposing passenger info",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/",
+   "source": "BleepingComputer",
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-10-28",
+   "title": "Disruption with some Copilot services",
+   "url": "https://stspg.io/bwcyq078jzms",
+   "source": "GitHub status",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "DoorDash (2026)",
+   "date": "2026-10-22",
+   "title": "Added to Have I Been Pwned: 273,905,108 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+   "source": "Have I Been Pwned",
+   "records": 273905108,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Double Counter",
+   "date": "2026-10-04",
+   "title": "Added to Have I Been Pwned: 274,922 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DoubleCounter",
+   "source": "Have I Been Pwned",
+   "records": 274922,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "AfD",
+   "date": "2026-09-09",
+   "title": "Added to Have I Been Pwned: 345,439 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#AfD",
+   "source": "Have I Been Pwned",
+   "records": 345439,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Medela",
+   "date": "2026-09-07",
+   "title": "Added to Have I Been Pwned: 423,947 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Medela",
+   "source": "Have I Been Pwned",
+   "records": 423947,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bromcom",
+   "date": "2026-09-06",
+   "title": "Added to Have I Been Pwned: 355,051 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Bromcom",
+   "source": "Have I Been Pwned",
+   "records": 355051,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Neogen",
+   "date": "2026-08-29",
+   "title": "Added to Have I Been Pwned: 435,963 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Neogen",
+   "source": "Have I Been Pwned",
+   "records": 435963,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Manchester Airports Group",
+   "date": "2026-08-27",
+   "title": "Added to Have I Been Pwned: 8,849,657 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ManchesterAirportsGroup",
+   "source": "Have I Been Pwned",
+   "records": 8849657,
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "DigitalOcean",
+   "date": "2026-08-24",
+   "title": "Cloud Control Panel and API",
+   "url": "https://stspg.io/8l5c24cxh3hr",
+   "source": "DigitalOcean status",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "McKesson",
+   "date": "2026-08-21",
+   "title": "Added to Have I Been Pwned: 6,404,340 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#McKesson",
+   "source": "Have I Been Pwned",
+   "records": 6404340,
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "DigitalOcean",
+   "date": "2026-08-19",
+   "title": "Major Service Interruption in MKC1",
+   "url": "https://stspg.io/gdzqj0v18x0r",
+   "source": "DigitalOcean status",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Oz Hair and Beauty",
+   "date": "2026-08-15",
+   "title": "Added to Have I Been Pwned: 1,988,331 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#OzHairAndBeauty",
+   "source": "Have I Been Pwned",
+   "records": 1988331,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Carhartt",
+   "date": "2026-08-13",
+   "title": "Added to Have I Been Pwned: 12,933,413 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Carhartt",
+   "source": "Have I Been Pwned",
+   "records": 12933413,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sharecare",
+   "date": "2026-08-12",
+   "title": "Added to Have I Been Pwned: 318,185 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Sharecare",
+   "source": "Have I Been Pwned",
+   "records": 318185,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fanlore",
+   "date": "2026-08-06",
+   "title": "Added to Have I Been Pwned: 144,520 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Fanlore",
+   "source": "Have I Been Pwned",
+   "records": 144520,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CyrusOne",
+   "date": "2026-08-05",
+   "title": "Added to Have I Been Pwned: 373,460 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CyrusOne",
+   "source": "Have I Been Pwned",
+   "records": 373460,
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Discord",
+   "date": "2026-08-04",
+   "title": "Messaging failures",
+   "url": "https://stspg.io/wlryy8d8r7wf",
+   "source": "Discord status",
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Chess.com (2026)",
+   "date": "2026-08-03",
+   "title": "Added to Have I Been Pwned: 4,653,212 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Chess2026",
+   "source": "Have I Been Pwned",
+   "records": 4653212,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Questel",
+   "date": "2026-08-01",
+   "title": "Added to Have I Been Pwned: 1,226,209 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Questel",
+   "source": "Have I Been Pwned",
+   "records": 1226209,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Alcon",
+   "date": "2026-08-01",
+   "title": "Added to Have I Been Pwned: 218,395 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Alcon",
+   "source": "Have I Been Pwned",
+   "records": 218395,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "RingCentral",
+   "date": "2026-07-27",
+   "title": "Added to Have I Been Pwned: 1,596,490 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#RingCentral",
+   "source": "Have I Been Pwned",
+   "records": 1596490,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SplitVPN",
+   "date": "2026-07-21",
+   "title": "Added to Have I Been Pwned: 865,336 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#SplitVPN",
+   "source": "Have I Been Pwned",
+   "records": 865336,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Exact Sciences",
+   "date": "2026-07-15",
+   "title": "Added to Have I Been Pwned: 10,869,543 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ExactSciences",
+   "source": "Have I Been Pwned",
+   "records": 10869543,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Brinks Home",
+   "date": "2026-07-13",
+   "title": "Added to Have I Been Pwned: 732,162 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BrinksHome",
+   "source": "Have I Been Pwned",
+   "records": 732162,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fluke",
+   "date": "2026-07-01",
+   "title": "Added to Have I Been Pwned: 821,100 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Fluke",
+   "source": "Have I Been Pwned",
+   "records": 821100,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Operation Endgame 4.0",
+   "date": "2026-06-18",
+   "title": "Added to Have I Been Pwned: 4,348,526 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#OperationEndgame4",
+   "source": "Have I Been Pwned",
+   "records": 4348526,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Inter-Con Security",
+   "date": "2026-06-18",
+   "title": "Added to Have I Been Pwned: 276,114 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#InterConSecurity",
+   "source": "Have I Been Pwned",
+   "records": 276114,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Houston City College",
+   "date": "2026-06-16",
+   "title": "Added to Have I Been Pwned: 831,642 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#HoustonCityCollege",
+   "source": "Have I Been Pwned",
+   "records": 831642,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sysco",
+   "date": "2026-06-15",
+   "title": "Added to Have I Been Pwned: 2,691,852 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Sysco",
+   "source": "Have I Been Pwned",
+   "records": 2691852,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Moody Bible Institute",
+   "date": "2026-06-15",
+   "title": "Added to Have I Been Pwned: 2,303,416 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#MoodyBibleInstitute",
+   "source": "Have I Been Pwned",
+   "records": 2303416,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "June 2026 Stealer Logs",
+   "date": "2026-06-15",
+   "title": "Added to Have I Been Pwned: 56,278,397 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#June2026StealerLogs",
+   "source": "Have I Been Pwned",
+   "records": 56278397,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Glendale Community College",
+   "date": "2026-06-15",
+   "title": "Added to Have I Been Pwned: 793,925 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#GlendaleCommunityCollege",
+   "source": "Have I Been Pwned",
+   "records": 793925,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "JCPenney",
+   "date": "2026-06-12",
+   "title": "Added to Have I Been Pwned: 368,418 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#JCPenney",
+   "source": "Have I Been Pwned",
+   "records": 368418,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "American Tower",
+   "date": "2026-06-12",
+   "title": "Added to Have I Been Pwned: 216,601 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#AmericanTower",
+   "source": "Have I Been Pwned",
+   "records": 216601,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ralph Lauren",
+   "date": "2026-06-11",
+   "title": "Added to Have I Been Pwned: 139,903 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#RalphLauren",
+   "source": "Have I Been Pwned",
+   "records": 139903,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "University of Nottingham",
+   "date": "2026-06-09",
+   "title": "Added to Have I Been Pwned: 454,635 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#UniversityOfNottingham",
+   "source": "Have I Been Pwned",
+   "records": 454635,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Goose Creek",
+   "date": "2026-06-09",
+   "title": "Added to Have I Been Pwned: 6,574,121 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#GooseCreek",
+   "source": "Have I Been Pwned",
+   "records": 6574121,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Madison Square Garden Sports",
+   "date": "2026-06-05",
+   "title": "Added to Have I Been Pwned: 9,796,738 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#MadisonSquareGardenSports",
+   "source": "Have I Been Pwned",
+   "records": 9796738,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Atlas Menu",
+   "date": "2026-05-30",
+   "title": "Added to Have I Been Pwned: 63,926 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#AtlasMenu",
+   "source": "Have I Been Pwned",
+   "records": 63926,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BCD Travel",
+   "date": "2026-05-29",
+   "title": "Added to Have I Been Pwned: 396,313 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BCDTravel",
+   "source": "Have I Been Pwned",
+   "records": 396313,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DentaQuest",
+   "date": "2026-05-23",
+   "title": "Added to Have I Been Pwned: 2,553,599 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DentaQuest",
+   "source": "Have I Been Pwned",
+   "records": 2553599,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Charter",
+   "date": "2026-05-23",
+   "title": "Added to Have I Been Pwned: 4,851,517 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Charter",
+   "source": "Have I Been Pwned",
+   "records": 4851517,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Baker Distributing",
+   "date": "2026-05-23",
+   "title": "Added to Have I Been Pwned: 102,935 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BakerDistributing",
+   "source": "Have I Been Pwned",
+   "records": 102935,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Gîtes de France",
+   "date": "2026-05-16",
+   "title": "Added to Have I Been Pwned: 117,574 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#GitesDeFrance",
+   "source": "Have I Been Pwned",
+   "records": 117574,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Golf Canada",
+   "date": "2026-05-14",
+   "title": "Added to Have I Been Pwned: 568,972 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#GolfCanada",
+   "source": "Have I Been Pwned",
+   "records": 568972,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Cushman & Wakefield",
+   "date": "2026-05-05",
+   "title": "Added to Have I Been Pwned: 310,431 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CushmanWakefield",
+   "source": "Have I Been Pwned",
+   "records": 310431,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Reborn Gaming",
+   "date": "2026-04-30",
+   "title": "Added to Have I Been Pwned: 126 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#RebornGaming",
+   "source": "Have I Been Pwned",
+   "records": 126,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vimeo",
+   "date": "2026-04-28",
+   "title": "Added to Have I Been Pwned: 119,167 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Vimeo",
+   "source": "Have I Been Pwned",
+   "records": 119167,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CTT",
+   "date": "2026-04-26",
+   "title": "Added to Have I Been Pwned: 468,124 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CTT",
+   "source": "Have I Been Pwned",
+   "records": 468124,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Udemy",
+   "date": "2026-04-24",
+   "title": "Added to Have I Been Pwned: 1,401,259 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Udemy",
+   "source": "Have I Been Pwned",
+   "records": 1401259,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Pitney Bowes",
+   "date": "2026-04-20",
+   "title": "Added to Have I Been Pwned: 8,243,989 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#PitneyBowes",
+   "source": "Have I Been Pwned",
+   "records": 8243989,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Canada Life",
+   "date": "2026-04-20",
+   "title": "Added to Have I Been Pwned: 237,810 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CanadaLife",
+   "source": "Have I Been Pwned",
+   "records": 237810,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Aman",
+   "date": "2026-04-20",
+   "title": "Added to Have I Been Pwned: 215,563 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Aman",
+   "source": "Have I Been Pwned",
+   "records": 215563,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ADT",
+   "date": "2026-04-20",
+   "title": "Added to Have I Been Pwned: 5,488,888 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ADT",
+   "source": "Have I Been Pwned",
+   "records": 5488888,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Carnival",
+   "date": "2026-04-18",
+   "title": "Added to Have I Been Pwned: 7,531,359 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Carnival",
+   "source": "Have I Been Pwned",
+   "records": 7531359,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Zara",
+   "date": "2026-04-15",
+   "title": "Added to Have I Been Pwned: 197,376 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Zara",
+   "source": "Have I Been Pwned",
+   "records": 197376,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Kemper",
+   "date": "2026-04-15",
+   "title": "Added to Have I Been Pwned: 269,299 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Kemper",
+   "source": "Have I Been Pwned",
+   "records": 269299,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Abrigo",
+   "date": "2026-04-14",
+   "title": "Added to Have I Been Pwned: 711,099 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Abrigo",
+   "source": "Have I Been Pwned",
+   "records": 711099,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Mytheresa",
+   "date": "2026-04-12",
+   "title": "Added to Have I Been Pwned: 84,108 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Mytheresa",
+   "source": "Have I Been Pwned",
+   "records": 84108,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Marcus & Millichap",
+   "date": "2026-04-12",
+   "title": "Added to Have I Been Pwned: 1,837,078 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#MarcusMillichap",
+   "source": "Have I Been Pwned",
+   "records": 1837078,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "McGraw Hill",
+   "date": "2026-04-10",
+   "title": "Added to Have I Been Pwned: 13,500,136 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#McGrawHill",
+   "source": "Have I Been Pwned",
+   "records": 13500136,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "7-Eleven",
+   "date": "2026-04-08",
+   "title": "Added to Have I Been Pwned: 185,256 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#7-Eleven",
+   "source": "Have I Been Pwned",
+   "records": 185256,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "My Lovely AI",
+   "date": "2026-04-07",
+   "title": "Added to Have I Been Pwned: 106,271 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#MyLovelyAI",
+   "source": "Have I Been Pwned",
+   "records": 106271,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "LegionProxy",
+   "date": "2026-04-06",
+   "title": "Added to Have I Been Pwned: 10,144 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#LegionProxy",
+   "source": "Have I Been Pwned",
+   "records": 10144,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Amtrak",
+   "date": "2026-04-03",
+   "title": "Added to Have I Been Pwned: 2,147,679 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Amtrak",
+   "source": "Have I Been Pwned",
+   "records": 2147679,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SongTrivia2",
+   "date": "2026-04-02",
+   "title": "Added to Have I Been Pwned: 291,739 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#SongTrivia2",
+   "source": "Have I Been Pwned",
+   "records": 291739,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Hallmark",
+   "date": "2026-03-31",
+   "title": "Added to Have I Been Pwned: 1,736,520 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Hallmark",
+   "source": "Have I Been Pwned",
+   "records": 1736520,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Paidwork",
+   "date": "2026-03-29",
+   "title": "Added to Have I Been Pwned: 23,272,765 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Paidwork",
+   "source": "Have I Been Pwned",
+   "records": 23272765,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ZenBusiness",
+   "date": "2026-03-27",
+   "title": "Added to Have I Been Pwned: 5,118,184 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ZenBusiness",
+   "source": "Have I Been Pwned",
+   "records": 5118184,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BreachForums Version 5",
+   "date": "2026-03-26",
+   "title": "Added to Have I Been Pwned: 339,778 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForumsV5",
+   "source": "Have I Been Pwned",
+   "records": 339778,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sound Radix",
+   "date": "2026-03-25",
+   "title": "Added to Have I Been Pwned: 292,993 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#SoundRadix",
+   "source": "Have I Been Pwned",
+   "records": 292993,
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Discord",
+   "date": "2026-03-25",
+   "title": "Issues connecting to Discord",
+   "url": "https://stspg.io/61fw0d5ddysp",
+   "source": "Discord status",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Addi",
+   "date": "2026-03-25",
+   "title": "Added to Have I Been Pwned: 34,532,941 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ADDI",
+   "source": "Have I Been Pwned",
+   "records": 34532941,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Berkadia",
+   "date": "2026-03-19",
+   "title": "Added to Have I Been Pwned: 305,216 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Berkadia",
+   "source": "Have I Been Pwned",
+   "records": 305216,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Infinite Campus",
+   "date": "2026-03-18",
+   "title": "Added to Have I Been Pwned: 137,123 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#InfiniteCampus",
+   "source": "Have I Been Pwned",
+   "records": 137123,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Divine Skins",
+   "date": "2026-03-13",
+   "title": "Added to Have I Been Pwned: 105,814 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DivineSkins",
+   "source": "Have I Been Pwned",
+   "records": 105814,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Crunchyroll",
+   "date": "2026-03-12",
+   "title": "Added to Have I Been Pwned: 1,195,684 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Crunchyroll",
+   "source": "Have I Been Pwned",
+   "records": 1195684,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Baydöner",
+   "date": "2026-03-08",
+   "title": "Added to Have I Been Pwned: 1,266,822 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Baydoner",
+   "source": "Have I Been Pwned",
+   "records": 1266822,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CFGI",
+   "date": "2026-03-06",
+   "title": "Added to Have I Been Pwned: 248,235 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CFGI",
+   "source": "Have I Been Pwned",
+   "records": 248235,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Aura",
+   "date": "2026-03-06",
+   "title": "Added to Have I Been Pwned: 903,080 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Aura",
+   "source": "Have I Been Pwned",
+   "records": 903080,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Woflow",
+   "date": "2026-03-04",
+   "title": "Added to Have I Been Pwned: 447,593 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Woflow",
+   "source": "Have I Been Pwned",
+   "records": 447593,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SUCCESS",
+   "date": "2026-03-04",
+   "title": "Added to Have I Been Pwned: 253,510 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#SUCCESS",
+   "source": "Have I Been Pwned",
+   "records": 253510,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ameriprise",
+   "date": "2026-03-02",
+   "title": "Added to Have I Been Pwned: 502,597 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Ameriprise",
+   "source": "Have I Been Pwned",
+   "records": 502597,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Lovora",
+   "date": "2026-02-25",
+   "title": "Added to Have I Been Pwned: 495,556 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Lovora",
+   "source": "Have I Been Pwned",
+   "records": 495556,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KomikoAI",
+   "date": "2026-02-25",
+   "title": "Added to Have I Been Pwned: 1,060,191 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#KomikoAI",
+   "source": "Have I Been Pwned",
+   "records": 1060191,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Quitbro",
+   "date": "2026-02-17",
+   "title": "Added to Have I Been Pwned: 22,874 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Quitbro",
+   "source": "Have I Been Pwned",
+   "records": 22874,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CarGurus",
+   "date": "2026-02-14",
+   "title": "Added to Have I Been Pwned: 12,461,887 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CarGurus",
+   "source": "Have I Been Pwned",
+   "records": 12461887,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Odido",
+   "date": "2026-02-12",
+   "title": "Added to Have I Been Pwned: 6,077,025 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Odido",
+   "source": "Have I Been Pwned",
+   "records": 6077025,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Toy Battles",
+   "date": "2026-02-06",
+   "title": "Added to Have I Been Pwned: 1,017 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ToyBattles",
+   "source": "Have I Been Pwned",
+   "records": 1017,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Provecho",
+   "date": "2026-01-30",
+   "title": "Added to Have I Been Pwned: 712,904 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Provecho",
+   "source": "Have I Been Pwned",
+   "records": 712904,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Association Nationale des Premiers Secours",
+   "date": "2026-01-30",
+   "title": "Added to Have I Been Pwned: 5,600 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#ANPS",
+   "source": "Have I Been Pwned",
+   "records": 5600,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Figure",
+   "date": "2026-01-28",
+   "title": "Added to Have I Been Pwned: 967,178 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Figure",
+   "source": "Have I Been Pwned",
+   "records": 967178,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Edmunds",
+   "date": "2026-01-24",
+   "title": "Added to Have I Been Pwned: 177,860 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Edmunds",
+   "source": "Have I Been Pwned",
+   "records": 177860,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CarMax",
+   "date": "2026-01-24",
+   "title": "Added to Have I Been Pwned: 431,371 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CarMax",
+   "source": "Have I Been Pwned",
+   "records": 431371,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Crunchbase",
+   "date": "2026-01-22",
+   "title": "Added to Have I Been Pwned: 559,908 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Crunchbase",
+   "source": "Have I Been Pwned",
+   "records": 559908,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Betterment",
+   "date": "2026-01-09",
+   "title": "Added to Have I Been Pwned: 1,435,174 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Betterment",
+   "source": "Have I Been Pwned",
+   "records": 1435174,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Panera Bread",
+   "date": "2026-01-07",
+   "title": "Added to Have I Been Pwned: 5,112,502 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#PaneraBread",
+   "source": "Have I Been Pwned",
+   "records": 5112502,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Instagram",
+   "date": "2026-01-07",
+   "title": "Added to Have I Been Pwned: 6,215,150 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Instagram",
+   "source": "Have I Been Pwned",
+   "records": 6215150,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "WhiteDate",
+   "date": "2025-12-29",
+   "title": "Added to Have I Been Pwned: 20,363 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#WhiteDate",
+   "source": "Have I Been Pwned",
+   "records": 20363,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Pass'Sport",
+   "date": "2025-12-17",
+   "title": "Added to Have I Been Pwned: 6,366,133 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#PassSport",
+   "source": "Have I Been Pwned",
+   "records": 6366133,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "APOIA.se",
+   "date": "2025-12-16",
+   "title": "Added to Have I Been Pwned: 450,764 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#APOIAse",
+   "source": "Have I Been Pwned",
+   "records": 450764,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SoundCloud",
+   "date": "2025-12-15",
+   "title": "Added to Have I Been Pwned: 29,815,722 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#SoundCloud",
+   "source": "Have I Been Pwned",
+   "records": 29815722,
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Raaga",
+   "date": "2025-12-15",
+   "title": "Added to Have I Been Pwned: 10,225,145 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Raaga",
+   "source": "Have I Been Pwned",
+   "records": 10225145,
+   "sources": 1
+  }
+ ]
+}
