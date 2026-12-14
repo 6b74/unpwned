@@ -1,5 +1,5 @@
 {
- "_comment": "Services the outage side tracks. Key = display name, list = other names headlines use. A name only counts when it is the headline's subject. Outages from broad news feeds and the backfill count only for these.",
+ "_comment": "Services the outage side tracks by name. Key = display name, list = other names headlines use; the key counts as a name too, so keep keys unambiguous (Delta Air Lines, not Delta). A name only counts when it is the headline's subject. Orgs not listed here still count once 3 distinct articles report the same outage in a week.",
  "AWS": [
   "amazon web services",
   "aws",
@@ -156,5 +156,136 @@
  ],
  "Palo Alto Networks": [
   "palo alto networks"
+ ],
+ "FAA": [
+  "faa",
+  "federal aviation administration",
+  "air traffic control",
+  "notam"
+ ],
+ "American Airlines": [
+  "american airlines"
+ ],
+ "Delta Air Lines": [
+  "delta air lines",
+  "delta airlines"
+ ],
+ "United Airlines": [
+  "united airlines"
+ ],
+ "Southwest Airlines": [
+  "southwest airlines"
+ ],
+ "JetBlue": [
+  "jetblue"
+ ],
+ "Alaska Airlines": [
+  "alaska airlines",
+  "hawaiian airlines"
+ ],
+ "Spirit Airlines": [
+  "spirit airlines"
+ ],
+ "Frontier Airlines": [
+  "frontier airlines"
+ ],
+ "Amtrak": [
+  "amtrak"
+ ],
+ "Visa": [
+  "visa"
+ ],
+ "Mastercard": [
+  "mastercard"
+ ],
+ "Stripe": [
+  "stripe"
+ ],
+ "Chase": [
+  "jpmorgan chase",
+  "chase",
+  "chase bank"
+ ],
+ "Bank of America": [
+  "bank of america"
+ ],
+ "Wells Fargo": [
+  "wells fargo"
+ ],
+ "Capital One": [
+  "capital one"
+ ],
+ "Citi": [
+  "citibank",
+  "citigroup",
+  "citi"
+ ],
+ "Fidelity": [
+  "fidelity",
+  "fidelity investments"
+ ],
+ "Schwab": [
+  "charles schwab",
+  "schwab"
+ ],
+ "Robinhood": [
+  "robinhood"
+ ],
+ "Coinbase": [
+  "coinbase"
+ ],
+ "IRS": [
+  "irs",
+  "internal revenue service"
+ ],
+ "Social Security": [
+  "social security administration",
+  "ssa",
+  "social security"
+ ],
+ "Login.gov": [
+  "login.gov"
+ ],
+ "CDK Global": [
+  "cdk global",
+  "cdk"
+ ],
+ "Epic Systems": [
+  "epic systems",
+  "mychart"
+ ],
+ "Starbucks": [
+  "starbucks"
+ ],
+ "Shopify": [
+  "shopify"
+ ],
+ "Amazon": [
+  "amazon",
+  "amazon.com",
+  "alexa",
+  "prime video"
+ ],
+ "Disney+": [
+  "disney+",
+  "disney plus",
+  "hulu",
+  "espn"
+ ],
+ "HBO Max": [
+  "hbo max"
+ ],
+ "Peacock": [
+  "peacock"
+ ],
+ "DoorDash": [
+  "doordash"
+ ],
+ "Uber": [
+  "uber",
+  "uber eats"
+ ],
+ "Lyft": [
+  "lyft"
  ]
 }

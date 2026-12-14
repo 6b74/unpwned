@@ -1,10 +1,25 @@
 {
-  "_comment": "Headline sources for outages and breaches outside the security press (TONK INTEL covers that). \"search\" is a Google News query (served as RSS); \"url\" is any RSS or Atom feed. Outage headlines from these count only for services in watchlist.json, so a local 911 or hospital phone outage never lands on the page. A dead feed shows as FAIL in the health block and never breaks the build. Add \"paused\": \"<reason>\" to switch one off.",
+  "_comment": "Headline sources for outages and breaches outside the security press (TONK INTEL covers that). \"search\" is a Google News query (served as RSS); \"url\" is any RSS or Atom feed. Outage headlines from these count for services in watchlist.json, and for anyone else only once 3 distinct articles report it in the same week, so a nationwide ground stop lands and one local story about a clinic's phones does not. A dead feed shows as FAIL in the health block and never breaks the build. Add \"paused\": \"<reason>\" to switch one off.",
   "feeds": [
-    {"name": "Google News: outages", "search": "outage OR \"is down\" OR \"are down\" OR \"went down\" when:2d"},
-    {"name": "Google News: data breaches", "search": "\"data breach\" OR \"confirms breach\" OR \"cyberattack\" when:2d"},
-    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
-    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
-    {"name": "Engadget", "url": "https://www.engadget.com/rss.xml"}
+    {
+      "name": "Google News: outages",
+      "search": "outage OR \"is down\" OR \"are down\" OR \"went down\" OR \"ground stop\" OR \"IT outage\" when:2d"
+    },
+    {
+      "name": "Google News: data breaches",
+      "search": "\"data breach\" OR \"confirms breach\" OR \"cyberattack\" when:2d"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/rss.xml"
+    }
   ]
 }

@@ -75,6 +75,20 @@ CASES = [
     ("Midtown Atlanta power outage leaves thousands without electricity", [], None),
     ("San Francisco power outage Thursday morning affects thousands", [], None),
     ("Colorado power outages: Thousands without power amid heavy snow", [], None),
+    # ground stops are outages (FAA Nov 13 2026, American Jul 28, JetBlue Mar 10)
+    ("What to know after nationwide FAA ground stop", [], ("outage", "FAA")),
+    ("FAA Lifts Nationwide Ground Stop For Popular Airline", [], ("outage", "FAA")),
+    ("American Airlines ground stop issued by FAA; systems coming back online, American says", [],
+     ("outage", "American Airlines")),
+    ("JetBlue flights to resume after request for ground stop, FAA says", [], ("outage", "JetBlue")),
+    # a nationality before a generic noun is the name, not a modifier to strip
+    ("Spanish LaLiga confirms hackers stole soccer fans’ personal data", [], ("breach", "LaLiga")),
+    # FALSE POSITIVES: weather ground stops
+    ("Nashville airport: FAA orders ground stop amid weather delays, cancellations", [], None),
+    ("Snow, ice lead to ground stop at Chicago's O'Hare International Airport", [], None),
+    ("O'Hare Airport Issues Ground Stop As Snow Storm Snarls Holiday Travel", [], None),
+    # FALSE POSITIVE from the first live build: a denial is not an outage
+    ("Cloudflare says outage rumors had ‘zero merit’ as shares fall 19.4%", [], None),
 ]
 
 
@@ -171,6 +185,22 @@ def run():
         print("FAIL backfill accepted a bad start")
     except ValueError:
         pass
+    # corroboration: an outage outside the watchlist needs 3 distinct articles that week
+    extra += 1
+    t = "Acme Hospital phone outage"
+    loc = [{"type": "outage", "org": "Acme Hospital", "date": "2026-12-10", "title": t,
+            "url": f"https://n/{i}", "source": "S", "_unwatched": True} for i in range(2)]
+    big = [{"type": "outage", "org": "Globex Rail", "date": "2026-12-10", "title": t,
+            "url": f"https://m/{i}", "source": "S", "_unwatched": True} for i in range(3)]
+    kept = E.corroborate(E.merge([], loc + big, "2000-01-01"))
+    if [e["org"] for e in kept] != ["Globex Rail"] or "_unwatched" in kept[0]:
+        fails += 1
+        print(f"FAIL corroborate: {kept}")
+    # a survivor is kept by later runs even when the new run brings fewer articles
+    extra += 1
+    if E.corroborate(E.merge(kept, big[:1], "2000-01-01")) != kept:
+        fails += 1
+        print("FAIL corroborate rerun")
     # aliases ride along so the page finds Meta events from "instagram"
     extra += 1
     if "instagram" not in E.aliases_of("Meta", WATCH) or E.aliases_of("Deloitte", WATCH):
