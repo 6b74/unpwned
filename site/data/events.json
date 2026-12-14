@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T22:36:34+00:00",
+ "updated": "2026-12-14T22:42:01+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 48
+   "count": 52
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 45
+   "count": 44
   },
   {
    "name": "The Verge",
@@ -172,7 +172,7 @@
    "title": "Nestlé Employee Sues Over Data Breach of One Million Records",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTZhUzEybTN0MWNIV0JmeDdMRVJHOVhUM2Q2eDl1cURCYlh5WWpvLWpva0ZHQ3RFRGJCbTBSc3pQNUt0ZHNWbzZLcG1KZTE0TkhNQml0cFctVFl2TUdXREt2aF9INGM1Z29xTkluM3lSSU5BMW1lRkRfTl9pZW8zSXltV2JPSlYzYUtiTGFHenpkekYyZXhlOVF4VW1IZFNzdjBldw?oc=5",
    "source": "Bloomberg Law News",
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -208,7 +208,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 18,
+   "sources": 21,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -225,13 +225,13 @@
    "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
    "source": "Reuters",
-   "sources": 15,
+   "sources": 17,
    "aliases": [
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -247,8 +247,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -439,7 +439,7 @@
    "title": "Cendyn Data Breach Lawsuit Investigation",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jbTFBRm9JVlZLY3JrYkxKZ1J3U3NaTGNheUFyS0NJSko4ekpqSTVkU20ySC1zU3hGYlNPbTRCQkFSRVZ4V1FwNEpGTXJCQmstSXlxSW53eUhFZkxQdzZOV2pGYTNfcDR5S3FxdHBKSDlvLUk?oc=5",
    "source": "Claim Depot",
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -484,7 +484,7 @@
    "title": "NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaVZyNmxsQ2RvUFpBUGhLczJ6ajhmVnVfdmdaYmc5ZzRBUXpKbGdFMm40cjRKeC1NeWxYSlNFT0Q4SHd5Y2RlTjhXQTRHLVptUGZ0Qm9lNU5BbUFfY3BkSkxPUC05SkhsYUQ4OVJ1a0FtMHZQWHdEcVhoSjBaUnJtdmtQdkVGZWZDa1Zr?oc=5",
    "source": "WMUR",
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
