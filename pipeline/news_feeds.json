@@ -7,7 +7,7 @@
     },
     {
       "name": "Google News: data breaches",
-      "search": "(\"data breach\" OR \"confirms breach\" OR \"cyberattack\") when:2d"
+      "search": "(\"data breach\" OR \"confirms breach\" OR cyberattack OR \"cyber incident\" OR \"hacks hit\" OR \"attacks hit\") when:2d"
     },
     {
       "name": "The Verge",

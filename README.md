@@ -26,6 +26,17 @@ HIBP breach catalog ────────────┘
   stand-in. Outages count for watchlist services, and for any other org once 3 distinct outlets
   report it in the same week (a nationwide ground stop qualifies, one local story does not).
   Ground stops count as outages; power, weather, staffing and security-threat ones are dropped.
+- **pipeline/gazetteer.json** lists US states and federal agencies. Campaign stories name their
+  victims in the text ("The Texas Workforce Commission has confirmed a cyber incident"), so the
+  pipeline reads headline and snippet for these names, as victims only (never the agency running
+  the probe, a regulator a company filed with, or a state's own department mistaken for a federal
+  one). A headline list ("Texas, Maryland confirm ...") becomes one event per victim, and the scale
+  a story reports ("at least 17 states") rides along on each.
+- **pipeline/curated.json** holds victims a source names only in its article body, which feeds
+  never see. Every entry needs a type, org, date, an https link and the source; only add names the
+  linked article prints.
+- Saved events are re-checked every run: names are re-normalized, and an event read off a
+  headline is dropped when today's rules no longer classify it that way.
 - **pipeline/watchlist.json** maps aliases onto one display name ("Microsoft 365", "Outlook" ->
   Microsoft). A watchlist name only counts when it is the headline's subject.
 - **.github/workflows/events.yml** runs every 6 hours, 30 minutes after TONK INTEL's build,
@@ -33,6 +44,13 @@ HIBP breach catalog ────────────┘
 
 Every source fails soft: a dead one shows as `fail` in the `health` block of `events.json` and
 never breaks the build. If every source fails, the existing events are kept.
+
+## Searching
+
+- A search matching several different names ("american") asks which one.
+- An exact name shows that org, with longer names containing the word as related links.
+- No match by name falls back to incidents whose headline mentions it ("unemployment").
+- Two-letter US state codes expand ("MD" searches Maryland).
 
 ## Run it
 

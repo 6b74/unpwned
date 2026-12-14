@@ -1,0 +1,86 @@
+{
+ "_comment": "Hand-kept incidents for victims a source names only in its article body, which the feeds never see. Every entry needs type (breach or outage), org, date (YYYY-MM-DD, the article's date when the incident date isn't given), title, an https url and source. Entries missing any of those are skipped and counted in the health block. Only add names the linked source prints.",
+ "incidents": [
+  {
+   "type": "breach",
+   "org": "NASA",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "Department of Energy",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "USPTO",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "National Park Service",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "Nevada National Security Site",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "Oak Ridge National Laboratory",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "Kentucky",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "Mississippi Department of Health",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  },
+  {
+   "type": "breach",
+   "org": "New Mexico Environment Department",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "scope": "nearly 80 government agencies"
+  }
+ ]
+}
