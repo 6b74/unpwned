@@ -87,6 +87,22 @@ CASES = [
     ("Nashville airport: FAA orders ground stop amid weather delays, cancellations", [], None),
     ("Snow, ice lead to ground stop at Chicago's O'Hare International Airport", [], None),
     ("O'Hare Airport Issues Ground Stop As Snow Storm Snarls Holiday Travel", [], None),
+    # a named tech cause outranks weather and power words (review: filter precedence)
+    ("Data center power outage hits Cloudflare services", [], ("outage", "Cloudflare")),
+    ("Microsoft Blames \"Severe Weather\" for Azure Cloud Outage", [], ("outage", "Microsoft")),
+    ("Severe weather takes down Microsoft’s Azure cloud services in Texas", [], ("outage", "Microsoft")),
+    # REGRESSIONS caught diffing the live brief while fixing the two above
+    ("McDonald's Japan data breach exposes customer location information", [], ("breach", "McDonald's Japan")),
+    ("Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen", [],
+     ("breach", "Colorado")),
+    # "takes down" from law enforcement is a takedown, not an outage. Synthetic guard case.
+    ("FBI takes down Qakbot botnet infrastructure", [], None),
+    ("AWS outage: Datacentre power cut knocks ‘hundreds’ of internet services offline", [],
+     ("outage", "AWS")),
+    # word boundaries: a watchlist name never matches inside a longer word (review: Apple vs
+    # Applebee's). Synthetic guard cases, not from a feed.
+    ("Applebee's suffers data breach", [], ("breach", "Applebee")),
+    ("Apple warns of zero-day", [], None),
     # FALSE POSITIVE from the first live build: a denial is not an outage
     ("Cloudflare says outage rumors had ‘zero merit’ as shares fall 19.4%", [], None),
 ]

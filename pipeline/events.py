@@ -45,7 +45,8 @@ OUTAGE = re.compile(
     r"service disruption|not working|down for (?:hours|users|millions|thousands|many|some)|"
     r"back online after|global disruption|ground[- ]stops?|system(?:s|wide)? (?:failure|meltdown|issue)|"
     r"technical (?:problem|issue|glitch|failure)|communications? (?:issue|failure|breakdown)|"
-    r"equipment failure)(?!\w)", re.I)
+    r"equipment failure|(?:takes|took|knocks|knocked|brings|brought) (?:down|out|offline)|"
+    r"knocks? \w+ offline)(?!\w)", re.I)
 # The electricity and weather kind: utilities, storms and the grid are not what this site
 # tracks, and neither are ground stops for snow, staffing or a security threat.
 OFFLINE_WORLD = re.compile(r"\b(power outages?|without power|electricity|blackouts?|storms?|"
@@ -53,6 +54,8 @@ OFFLINE_WORLD = re.compile(r"\b(power outages?|without power|electricity|blackou
                            r"snow\w*|ice|icy|fog|thunderstorms?|wind|tornado\w*|staffing|"
                            r"short[- ]staffed|bomb threat|security threat|drone sighting|"
                            r"volcan\w*)\b", re.I)
+TECH_CAUSE = re.compile(r"\b((?-i:IT)|data ?cent(?:er|re)s?|cloud|servers?|software|systems?|"
+                        r"technical|network|communications?|equipment|cyber\w*|computer\w*)\b", re.I)
 # Not an incident at a named victim: explainers, digests, denials, stopped attacks,
 # vulnerability write-ups and law enforcement stories.
 NOISE = re.compile(
@@ -60,14 +63,18 @@ NOISE = re.compile(
     r"sponsored|explained|what is|rules? out|no evidence of|denies|stopped|thwart\w*|foil\w*|"
     r"blocked|zero-click|vulnerabilit\w*|CVE-\d{4}|proof[- ]of[- ]concept|"
     r"arrest\w*|extradit\w*|sentenc\w*|indict\w*|charged|pleads?|sanction\w*|takedown|"
-    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely)\b", re.I)
+    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|"
+    r"(?-i:FBI|DOJ) takes?|Europol|law enforcement|police (?:take|took))\b", re.I)
 
 def classify(title):
     """-> 'breach' | 'outage' | None"""
     if NOISE.search(title):
         return None
     b, o = BREACH.search(title), OUTAGE.search(title)
-    if o and not b and OFFLINE_WORLD.search(title):
+    # A named tech cause outranks weather and power words: "Data center power outage hits
+    # Cloudflare services" and "... Severe Weather for Azure Cloud Outage" are ours, a snow
+    # ground stop is not.
+    if o and not b and OFFLINE_WORLD.search(title) and not TECH_CAUSE.search(title):
         return None
     if b:
         return "breach"   # "breach led to outage": the breach is the news
@@ -116,6 +123,9 @@ PATTERNS = [
     # "Acme data breach exposes ...", "Acme Microsoft 365 Outage Disrupts ..."
     re.compile(rf"^(?P<o>{NAME}) (?i:data breach|security breach|breach|cyberattack|hack|"
                rf"ransomware attack|outage|outages)\b"),
+    # Last, so a named subject wins: "Severe weather takes down Microsoft's Azure cloud
+    # services", but "Colorado says cyberattack took down myColorado app" stays Colorado.
+    re.compile(rf"\b(?i:takes|took|knocks|knocked|brings|brought) (?i:down|out|offline) (?P<o>{NAME})"),
 ]
 LEAD_DROP = {"the", "a", "an", "new", "breaking", "exclusive", "update", "report", "more",
              "another", "alleged", "suspected", "massive", "major"}
@@ -196,6 +206,11 @@ def org_of(title, watch, actors=()):
         # an attacker label right after the name: "Salesforce Extortion Group leaks ..."
         if ATTACKER_WORD.match(title[m.end("o"):].lstrip()):
             continue
+        # "Microsoft's Azure" -> Microsoft, but only when what's before the possessive is a
+        # watchlist service; "McDonald's Japan" stays whole.
+        head = re.split(r"(?:'s|’s)\s", o)[0]
+        if head != o and canon(head, watch) in {n for n, _ in watch}:
+            return canon(head, watch)
         return canon(o, watch)
     # Watchlist only when the service is the headline's subject, so "HashiCorp GitHub breach"
     # never files under GitHub.
