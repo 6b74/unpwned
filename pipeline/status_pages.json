@@ -1,0 +1,13 @@
+{
+  "_comment": "Statuspage-hosted status pages. The pipeline reads <url>/api/v2/incidents.json and keeps incidents at or above min_impact (none, minor, major, critical). A dead URL shows as FAIL in the health block and never breaks the build. Add \"paused\": \"<reason>\" to switch one off. These URLs were not reachable from the build session, so the first scheduled run is their real test: check the health block in site/data/events.json.",
+  "pages": [
+    {"name": "GitHub", "url": "https://www.githubstatus.com", "min_impact": "critical"},
+    {"name": "Cloudflare", "url": "https://www.cloudflarestatus.com", "min_impact": "critical"},
+    {"name": "Discord", "url": "https://discordstatus.com", "min_impact": "critical"},
+    {"name": "Reddit", "url": "https://www.redditstatus.com", "min_impact": "critical"},
+    {"name": "DigitalOcean", "url": "https://status.digitalocean.com", "min_impact": "critical"},
+    {"name": "Twilio", "url": "https://status.twilio.com", "min_impact": "critical"},
+    {"name": "Zoom", "url": "https://status.zoom.us", "min_impact": "critical"},
+    {"name": "Atlassian", "url": "https://status.atlassian.com", "min_impact": "critical"}
+  ]
+}

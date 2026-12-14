@@ -1,0 +1,397 @@
+#!/usr/bin/env python3
+"""
+events.py - build site/data/events.json for "What hasn't been pwned".
+
+Sources (each fails soft and is reported in the health block, never breaks the build):
+  - TONK INTEL brief (intel.6b74.dev/data/brief.json): breach and outage headlines from its
+    news, government and vendor feeds. Actor names the brief already matched are never taken
+    as the victim.
+  - Status pages (pipeline/status_pages.json): critical incidents from Statuspage-hosted
+    status pages, for outages the security feeds don't cover.
+  - Have I Been Pwned breach catalog (optional, --hibp): breaches added in the last year.
+
+Events are merged with the existing file: one event per (type, org, ISO week), kept for a year.
+
+Stdlib only.
+  python3 pipeline/events.py                                  # live sources
+  python3 pipeline/events.py --brief path/to/brief.json --no-status --out /tmp/events.json
+"""
+import argparse, json, re, sys, unicodedata, urllib.request
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+UA = "Mozilla/5.0 (compatible; unpwned/1.0; +https://intel.6b74.dev)"
+BRIEF_URL = "https://intel.6b74.dev/data/brief.json"
+KEEP_DAYS = 365
+NOW = datetime.now(timezone.utc)
+
+# ---------------------------------------------------------------- classification
+BREACH = re.compile(
+    r"\b(data breach(?:es)?|breach(?:ed|es)?|hack(?:ed|ers? (?:stole|steal|breach|hit|leak))|"
+    r"ransomware attack|cyber ?attack|stolen data|data (?:theft|leak)|"
+    r"(?:data|records|details|info\w*) (?:stolen|exposed|leaked)|"
+    r"exposed (?:data|records|database)|extortion|compromised (?:accounts|systems|network))\b", re.I)
+OUTAGE = re.compile(
+    r"\b(outages?|is down|was down|went down|goes down|service disruption|"
+    r"down for (?:hours|users|millions)|back online after|global disruption)\b", re.I)
+# Not an incident at a named victim: explainers, digests, denials, stopped attacks,
+# vulnerability write-ups and law enforcement stories.
+NOISE = re.compile(
+    r"\b(how to|webinar|podcast|roundup|week in review|this week in|in other news|newsletter|"
+    r"sponsored|explained|what is|rules? out|no evidence of|denies|stopped|thwart\w*|foil\w*|"
+    r"blocked|zero-click|vulnerabilit\w*|CVE-\d{4}|proof[- ]of[- ]concept|"
+    r"arrest\w*|extradit\w*|sentenc\w*|indict\w*|charged|pleads?|sanction\w*|takedown|"
+    r"seiz\w*|dismantl\w*)\b", re.I)
+
+def classify(title):
+    """-> 'breach' | 'outage' | None"""
+    if NOISE.search(title):
+        return None
+    b, o = BREACH.search(title), OUTAGE.search(title)
+    if b:
+        return "breach"   # "breach led to outage": the breach is the news
+    if o:
+        return "outage"
+    return None
+
+# ---------------------------------------------------------------- victim name
+VERBS = (r"(?i:confirms|confirmed|discloses|disclosed|says|admits|reports|notifies|warns|"
+         r"investigates|investigating|probes|suffers|suffered|hit by|hacked|breached|recovers|"
+         r"restores|restored|blames|links|sued|puts|detects|uncovers|restricts|patches|patched|"
+         r"is experiencing|are experiencing|data breach|security breach|breach|cyberattack|"
+         r"outage|outages|is down|goes down|went down|was down)")
+# Words that end a name, in any case, so Title Case headlines ("SAP Confirms Cyberattack",
+# "Osaic Wealth Data Breach") don't swallow the verb into the name.
+STOPWORD = (r"(?i:confirm\w*|disclos\w*|says|admits|reports?|notif\w*|warns|investigat\w*|"
+            r"probes?|suffer\w*|hit|hacked|breach\w*|recover\w*|restor\w*|blames|links|sued|"
+            r"puts|detects|uncovers|restricts|patch\w*|data|security|cyber\w*|outages?|hack|"
+            r"ransomware|amid|after|following|is|are|was|were|impacts?|affects?|exposes?|"
+            r"leaks?)(?![\w-])")
+WORD = rf"(?!{STOPWORD})(?:[A-Z0-9]|[a-z]+[A-Z])[\w&.'’-]*"   # Acme, 1Password, easyDNS
+NAME = rf"{WORD}(?: (?:{WORD}|of|and|&)){{0,4}}"
+PATTERNS = [
+    # "Acme confirms data breach", "Acme's outage ..."
+    re.compile(rf"^(?P<o>{NAME})(?:'s|’s)? (?:{VERBS})\b"),
+    # "1Password customer data stolen after ..."
+    re.compile(rf"^(?P<o>{NAME}) (?:customer|user|employee|patient|student|member|player)s?'? "
+               rf"(?:data|info\w*|records?|details|accounts?) (?:stolen|exposed|leaked|compromised)"),
+    # "3 Million People Hit by Acme Data Breach"
+    re.compile(rf"\b(?i:hit by|impacted by|affected by) (?P<o>{NAME}) "
+               rf"(?i:data breach|security breach|breach|cyberattack|ransomware attack)\b"),
+    # "Hackers breach Acme", "Cyberattack on Acme disrupts ..."
+    re.compile(rf"\b(?i:breach at|attack on|hack of|outage at|outage hits|breach hits|"
+               rf"cyberattack on|ransomware attack on|hackers breach|hackers hit|"
+               rf"data stolen from|disruption at|breach of) (?P<o>{NAME})"),
+    # "Acme data breach exposes ...", "Acme Microsoft 365 Outage Disrupts ..."
+    re.compile(rf"^(?P<o>{NAME}) (?i:data breach|security breach|breach|cyberattack|hack|"
+               rf"ransomware attack|outage|outages)\b"),
+]
+LEAD_DROP = {"the", "a", "an", "new", "breaking", "exclusive", "update", "report", "more",
+             "another", "alleged", "suspected", "massive", "major"}
+NOT_ORG = {"hackers", "hacker", "ransomware", "threat", "threats", "data", "global", "report",
+           "researchers", "cybersecurity", "breach", "outage", "users", "customers", "police",
+           "fbi", "cisa", "nsa", "ncsc", "why", "how", "what", "after", "inside", "watch",
+           "live", "vendor", "provider", "it", "firm", "company", "bank", "attackers", "attack",
+           "cyberattack", "ai", "government", "ios", "android", "windows", "linux", "macos",
+           "leader", "minister", "president", "official", "officials", "us", "u.s.", "uk", "eu",
+           "second", "third", "state", "federal"}
+ATTACKER_WORD = re.compile(r"\b(?:group|gang|crew|hackers?|actors?|operators?|affiliates?|"
+                           r"extortion|ransomware)\b", re.I)
+DESCRIPTOR = re.compile(r"-(?:aided|powered|driven|linked|backed|based|nexus|aligned)$", re.I)
+# What a Title Case headline puts before the name: "Market Research Giant Ipsos",
+# "Plagiarism Checker Turnitin". Everything up to and including the role word goes.
+ROLE = re.compile(r"^.*?\b(?:Giant|Maker|Firm|Checker|Administrator|Provider|Operator|Retailer|"
+                  r"Developer|Vendor|Platform|Company|Startup|Insurer|Lender|Chain|Service)"
+                  r"\s+(?=[A-Z0-9]|[a-z]+[A-Z])")
+GENERIC_TAIL = re.compile(r"\b(?:Servers?|Systems?|Devices?|Networks?|People|Users|Customers|"
+                          r"Individuals|Patients|Accounts|Websites?)$")
+QUANTITY = re.compile(r"(?i)(?:(?:over|nearly|about|almost|up to|more than)\b|\d[\d.,]*(?:\s|$))")  # not 1Password
+# Nationality adjectives that lead a headline name ("Spanish LaLiga", "French bank BRED").
+DEMONYM = re.compile(
+    r"^(?:American|Australian|Austrian|Belgian|Brazilian|British|Canadian|Chinese|Czech|Danish|"
+    r"Dutch|Estonian|Finnish|French|German|Greek|Indian|Iranian|Irish|Israeli|Italian|Japanese|"
+    r"Korean|South Korean|North Korean|Latvian|Lithuanian|Mexican|Norwegian|Polish|Portuguese|"
+    r"Romanian|Russian|Saudi|Singaporean|Spanish|Swedish|Swiss|Taiwanese|Thai|Turkish|"
+    r"Ukrainian|Vietnamese)\b\s*")
+
+
+def clean_org(o, actors):
+    o = o.strip(" '\".,:;’“”")
+    o = re.sub(r"(?:'s|’s)$", "", o)
+    words = o.split()
+    while words and words[0].lower() in LEAD_DROP:
+        words.pop(0)
+    o = ROLE.sub("", " ".join(words))
+    rest = DEMONYM.sub("", o).strip()
+    # "Spanish LaLiga" -> LaLiga. "Czech Interior Ministry" keeps its nationality (it is part
+    # of the name), and a bare "French" leaves nothing.
+    if rest != o and len(rest.split()) <= 1:
+        o = rest
+    if not o or o.lower() in NOT_ORG or o.isdigit() or len(o) < 2:
+        return None
+    if not re.match(r"[A-Z0-9]|[a-z]+[A-Z]", o):      # "bank BRED" after a demonym
+        return None
+    if GENERIC_TAIL.search(o) or QUANTITY.match(o):   # "US Government Servers", "Over 3 Million People"
+        return None
+    if any(DESCRIPTOR.search(w) for w in o.split()):
+        return None
+    if ATTACKER_WORD.search(o):
+        return None
+    low = o.lower()
+    for a in actors:                                    # the brief already named this attacker
+        if a and (low == a or re.search(rf"(?<!\w){re.escape(a)}(?!\w)", low)):
+            return None
+    return o
+
+
+def org_of(title, watch, actors=()):
+    actors = [a.lower() for a in actors]
+    for p in PATTERNS:
+        m = p.search(title)
+        if not m:
+            continue
+        o = clean_org(m.group("o"), actors)
+        if not o:
+            continue
+        # an attacker label right after the name: "Salesforce Extortion Group leaks ..."
+        if ATTACKER_WORD.match(title[m.end("o"):].lstrip()):
+            continue
+        return canon(o, watch)
+    # Watchlist only when the service is the headline's subject, so "HashiCorp GitHub breach"
+    # never files under GitHub.
+    low = title.lower()
+    for name, aliases in watch:
+        for a in aliases:
+            if re.match(rf"(?:the )?{re.escape(a)}(?![\w-])", low):
+                rest = title[len(re.match(rf"(?i)(?:the )?{re.escape(a)}", title).group(0)):]
+                if ATTACKER_WORD.match(rest.lstrip()):
+                    return None
+                return name
+    return None
+
+
+def canon(o, watch):
+    """Map an extracted name onto the watchlist's display name when it is just an alias,
+    so "Microsoft 365" and "Microsoft" land on one row."""
+    low = o.lower()
+    for name, aliases in watch:
+        if low in aliases or any(low.startswith(a + " ") and len(a) > 3 for a in aliases):
+            return name
+    return o
+
+# ---------------------------------------------------------------- helpers
+def fetch_json(src, timeout=30):
+    if re.match(r"https?://", src):
+        req = urllib.request.Request(src, headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.load(r)
+    return json.loads(Path(src).read_text(encoding="utf-8"))
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = str(s).strip()
+    try:
+        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except ValueError:
+        pass
+    try:
+        return parsedate_to_datetime(s)
+    except (TypeError, ValueError):
+        return None
+
+
+def clean_title(t):
+    t = re.sub(r"<[^>]+>", "", t or "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def load_watch(path):
+    """{"Display Name": ["alias", ...]} -> [(name, [lowercased aliases incl. name])]"""
+    p = Path(path)
+    if not p.exists():
+        return []
+    w = json.loads(p.read_text(encoding="utf-8"))
+    return [(k, sorted({a.lower() for a in [k, *v]}, key=len, reverse=True))
+            for k, v in w.items() if not k.startswith("_")]
+
+# ---------------------------------------------------------------- sources
+def from_brief(brief, watch):
+    items = brief.get("items", []) if isinstance(brief, dict) else []
+    names = {}
+    for a in (brief.get("actors") or {}).values():   # registry: id -> name, aliases
+        names[a.get("id")] = [a.get("name", "")] + list(a.get("aliases") or [])
+    out = []
+    for it in items:
+        title = clean_title(it.get("title"))
+        kind = classify(title)
+        if not kind:
+            continue
+        m = it.get("match") or {}
+        actors = []
+        for aid, hits in (m.get("actors") or {}).items():
+            actors += list(hits or []) + names.get(aid, [])
+        org = org_of(title, watch, actors)
+        url = str(it.get("url") or "")
+        if not org or not url.startswith(("https://", "http://")):
+            continue
+        d = parse_date(it.get("published")) or parse_date(it.get("first_seen")) or NOW
+        out.append({"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
+                    "url": url, "source": it.get("source") or ""})
+    return out
+
+
+IMPACT = {"none": 0, "minor": 1, "major": 2, "critical": 3}
+
+def from_status_pages(pages, cutoff):
+    out, health = [], []
+    for p in pages:
+        if p.get("paused"):
+            health.append({"name": p["name"], "state": "paused", "why": p["paused"]})
+            continue
+        try:
+            data = fetch_json(p["url"].rstrip("/") + "/api/v2/incidents.json")
+            n = 0
+            for inc in data.get("incidents", []):
+                if IMPACT.get(inc.get("impact"), 0) < IMPACT[p.get("min_impact", "critical")]:
+                    continue
+                d = parse_date(inc.get("started_at") or inc.get("created_at"))
+                if not d or d.date().isoformat() < cutoff:
+                    continue
+                link = inc.get("shortlink") or p["url"]
+                if not str(link).startswith(("https://", "http://")):
+                    link = p["url"]
+                out.append({"type": "outage", "org": p["name"], "date": d.date().isoformat(),
+                            "title": clean_title(inc.get("name")) or "Critical incident",
+                            "url": link, "source": f"{p['name']} status"})
+                n += 1
+            health.append({"name": p["name"], "state": "ok", "count": n})
+        except Exception as e:
+            health.append({"name": p["name"], "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+            print(f"STATUS FAIL {p['name']}: {e}", file=sys.stderr)
+    return out, health
+
+
+def from_hibp(cutoff):
+    data = fetch_json("https://haveibeenpwned.com/api/v3/breaches")
+    out = []
+    for b in data:
+        added = str(b.get("AddedDate", ""))[:10]
+        if added < cutoff or b.get("IsFabricated") or b.get("IsSpamList"):
+            continue
+        name = b.get("Name", "")
+        out.append({"type": "breach", "org": b.get("Title") or name,
+                    "date": str(b.get("BreachDate") or added)[:10],
+                    "title": f"Added to Have I Been Pwned: {int(b.get('PwnCount') or 0):,} accounts",
+                    "url": f"https://haveibeenpwned.com/PwnedWebsites#{name}",
+                    "source": "Have I Been Pwned", "records": int(b.get("PwnCount") or 0)})
+    return out
+
+# ---------------------------------------------------------------- merge
+def fold(s):
+    """Merge key for names: case and accents ignored, so Nestle and Nestl\u00e9 are one org."""
+    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower()
+
+
+def iso_week(d):
+    y, w, _ = datetime.fromisoformat(d).isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def merge(old, new, cutoff):
+    """One event per (type, org, ISO week). Keeps the earliest headline and counts distinct
+    source URLs, so the same story from three outlets is one event with sources: 3."""
+    seen = {}
+    for e in old + new:
+        if not e.get("org") or str(e.get("date", "")) < cutoff:
+            continue
+        k = (e["type"], fold(e["org"]), iso_week(e["date"]))
+        cur = seen.get(k)
+        if cur is None:
+            cur = seen[k] = {**e, "_urls": set(e.get("_urls") or []) | {e["url"]}}
+            cur["sources"] = max(int(e.get("sources") or 1), len(cur["_urls"]))
+            continue
+        before = len(cur["_urls"])
+        cur["_urls"].add(e["url"])
+        if len(cur["_urls"]) > before:
+            cur["sources"] = max(cur["sources"], len(cur["_urls"]))
+        if e["date"] < cur["date"]:
+            cur.update(date=e["date"], title=e["title"], url=e["url"], source=e["source"])
+        if e.get("records") and not cur.get("records"):
+            cur["records"] = e["records"]
+    events = sorted(seen.values(), key=lambda e: (e["date"], e["org"].lower()), reverse=True)
+    for e in events:
+        e.pop("_urls", None)
+    return events
+
+# ---------------------------------------------------------------- main
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--brief", default=BRIEF_URL, help="brief.json path or URL")
+    ap.add_argument("--status", default=str(ROOT / "pipeline" / "status_pages.json"))
+    ap.add_argument("--no-status", action="store_true")
+    ap.add_argument("--hibp", action="store_true")
+    ap.add_argument("--watch", default=str(ROOT / "pipeline" / "watchlist.json"))
+    ap.add_argument("--out", default=str(ROOT / "site" / "data" / "events.json"))
+    a = ap.parse_args(argv)
+
+    cutoff = (NOW - timedelta(days=KEEP_DAYS)).date().isoformat()
+    watch = load_watch(a.watch)
+    new, health = [], []
+
+    try:
+        got = from_brief(fetch_json(a.brief), watch)
+        new += got
+        health.append({"name": "TONK INTEL brief", "state": "ok", "count": len(got)})
+    except Exception as e:
+        health.append({"name": "TONK INTEL brief", "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+        print(f"SOURCE FAIL brief: {e}", file=sys.stderr)
+
+    if not a.no_status:
+        try:
+            pages = json.loads(Path(a.status).read_text(encoding="utf-8"))["pages"]
+            got, h = from_status_pages(pages, cutoff)
+            new += got
+            health += h
+        except Exception as e:
+            health.append({"name": "status pages", "state": "fail", "why": str(e)[:160]})
+
+    if a.hibp:
+        try:
+            got = from_hibp(cutoff)
+            new += got
+            health.append({"name": "Have I Been Pwned", "state": "ok", "count": len(got)})
+        except Exception as e:
+            health.append({"name": "Have I Been Pwned", "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+            print(f"SOURCE FAIL hibp: {e}", file=sys.stderr)
+
+    out = Path(a.out)
+    old = []
+    if out.exists():
+        try:
+            old = json.loads(out.read_text(encoding="utf-8")).get("events", [])
+        except (ValueError, AttributeError):
+            old = []
+    if not new and not any(h["state"] == "ok" for h in health):
+        print("every source failed; keeping the existing events file", file=sys.stderr)
+        events = merge(old, [], cutoff)
+    else:
+        events = merge(old, new, cutoff)
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"_v": 1, "updated": NOW.isoformat(timespec="seconds"),
+                               "health": health, "events": events},
+                              indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    nb = sum(e["type"] == "breach" for e in events)
+    for h in health:
+        print(f"{h['state'].upper():6} {h['name']}" + (f" ({h['count']})" if "count" in h else "")
+              + (f" - {h['why']}" if "why" in h else ""), file=sys.stderr)
+    print(f"{len(events)} events ({nb} breach, {len(events) - nb} outage) -> {out}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

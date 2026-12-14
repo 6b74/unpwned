@@ -1,0 +1,57 @@
+# What hasn't been pwned - scheduled build, no server.
+# Every 6 hours, 30 minutes after TONK INTEL's own build (17 past), so the brief is fresh:
+# read intel.6b74.dev/data/brief.json plus the status pages and HIBP, merge into
+# site/data/events.json, commit it, publish site/ to GitHub Pages.
+# Also runs when code reaches main. The bot's own commits use GITHUB_TOKEN, which never
+# starts a run, and site/data is excluded anyway.
+name: events
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "pipeline/**"
+      - ".github/workflows/events.yml"
+      - "!site/data/**"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: events
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Tests
+        run: for t in pipeline/tests/test_*.py; do python3 "$t" || exit 1; done
+      - name: Build events
+        run: python3 pipeline/events.py --hibp
+      - name: Commit events
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "intel-bot@users.noreply.github.com"
+          git add site/data/events.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "events: ${{ github.event_name == 'push' && 'deploy' || 'scheduled' }} build $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "::warning::could not push events after 3 tries; the site still deploys"
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-slim
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

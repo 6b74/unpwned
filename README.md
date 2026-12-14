@@ -1,0 +1,48 @@
+# What hasn't been pwned
+
+The inverse of a breach lookup. Type a company, a service or a household object and it tells you
+whether it has been pwned or gone down, or, rarely, neither yet. Satire with real incidents in it.
+
+## How it works
+
+```
+intel.6b74.dev/data/brief.json ─┐
+status pages (Statuspage API) ──┼─> pipeline/events.py ─> site/data/events.json ─> site/index.html
+HIBP breach catalog ────────────┘
+```
+
+- **site/index.html** is the whole page: vanilla HTML, CSS and JS, no build step. It carries a
+  hand-curated catalog of well-known breaches and major outages, and merges `data/events.json`
+  on top when it is served next to it. Without that file (for example on claude.ai) it still works.
+- **pipeline/events.py** reads the TONK INTEL brief and pulls breach and outage headlines out of it,
+  names the victim from the headline, and never takes an actor the brief already matched as the
+  victim. It adds critical incidents from the status pages in `pipeline/status_pages.json` and
+  recent HIBP additions. One event per type, org and ISO week, kept for a year. Stdlib only.
+- **pipeline/watchlist.json** maps aliases onto one display name ("Microsoft 365", "Outlook" ->
+  Microsoft). A watchlist name only counts when it is the headline's subject.
+- **.github/workflows/events.yml** runs every 6 hours, 30 minutes after TONK INTEL's build,
+  commits the events file and publishes `site/` to GitHub Pages.
+
+Every source fails soft: a dead one shows as `fail` in the `health` block of `events.json` and
+never breaks the build. If every source fails, the existing events are kept.
+
+## Run it
+
+```bash
+for t in pipeline/tests/test_*.py; do python3 "$t" || exit 1; done
+python3 pipeline/events.py --hibp                     # live, writes site/data/events.json
+python3 pipeline/events.py --brief path/to/brief.json --no-status --out /tmp/events.json
+python3 -m http.server -d site 8000                   # the page fetches data/events.json, so serve it
+```
+
+## Setup
+
+1. Settings > Pages > Source: GitHub Actions.
+2. Optional custom domain: add a `site/CNAME` file and the DNS record.
+3. Actions > events > Run workflow, then check the `health` block in `site/data/events.json`.
+
+## Data notes
+
+- Built-in figures are rounded public estimates. "Not pwned" means "not in this data".
+- Survival odds and time-to-pwn are invented, deterministically, from the name typed.
+- HIBP data is CC BY 4.0 (Troy Hunt). Not affiliated with Have I Been Pwned or Downdetector.
