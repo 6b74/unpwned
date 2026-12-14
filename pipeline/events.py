@@ -66,7 +66,7 @@ NOISE = re.compile(
     r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|accuses? \w+ of|blames? \w+ for|warns? (?:of|about) (?:[\w-]+\s+){0,3}(?:attacks?|cyberattacks?|threats?|campaigns?|scams?|phishing|risks?)|"
     r"(?-i:FBI|DOJ) takes?|Europol|law enforcement|police (?:take|took))\b", re.I)
 
-NOT_AN_ATTACK = re.compile(r"(?i)\b(?:not|wasn't|was not|isn't|no sign of|no evidence of|rules? out)\s+"
+NOT_AN_ATTACK = re.compile(r"(?i)\b(?:not|no|wasn't|was not|isn't|no sign of|no evidence of|rules? out)\s+"
                            r"(?:a |an |caused by (?:a |an )?)?(?:cyber ?attack|hack|breach|attack)")
 
 def classify(title):
