@@ -39,7 +39,8 @@ CASES = [
     ("Apple reports outages affecting iCloud Mail, AppleCare and more", [], ("outage", "Apple")),
     ("ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix", [], ("outage", "ChatGPT")),
     # FALSE POSITIVES: a watchlist name that is not the subject
-    ("HashiCorp GitHub breach exposes keys used to publish software", [], ("breach", "HashiCorp GitHub")),
+    # a name followed by the service it was breached through is the first company (review round 4)
+    ("HashiCorp GitHub breach exposes keys used to publish software", [], ("breach", "HashiCorp")),
     ("Cursor confirms security breach led to malicious Claude Code extension", [], ("breach", "Cursor")),
     ("Zero-Click attacks in Microsoft 365 Copilot enabled data theft", [], None),
     # FALSE POSITIVES: the attacker, not the victim
@@ -113,6 +114,17 @@ CASES = [
     ("Italy and Switzerland warn of autonomous AI-driven cyberattacks", [], None),
     ("Synology warns of C3RB3R ransomware attacks targeting NAS devices", [], None),
     ("Cleverbridge warns hackers stole credit card numbers, CVVs in data breach", [], ("breach", "Cleverbridge")),
+    # review round 4: extraction artifacts seen on the live page (real headlines)
+    ("Swedish Industrial Group Atlas Copco Hit by Ongoing Cyberattack", [], ("breach", "Atlas Copco")),
+    ("TipTales Corporation Issues Notice of Data Breach", [], ("breach", "TipTales Corporation")),
+    ("U.K. Accuses Russia of Cyberattack Against Energy Sector", [], None),
+    ("Britain Accuses Russia of Cyberattack Against Energy Sector", [], None),
+    ("New Look suffer cyberattack as webstore goes offline", [], ("breach", "New Look")),
+    ("Nestl\u00e9 Employee Sues Over Data Breach of One Million Records", [], ("breach", "Nestl\u00e9")),
+    ("New Balance Japan suffers breach exposing 3.7 million customer records", [], ("breach", "New Balance Japan")),
+    # "Michigan State" is the university, not the state (caught diffing the live events)
+    ("Michigan State cyber incident claimed by ransomware gang behind recent hospital attack", [],
+     ("breach", "Michigan State")),
     # FALSE POSITIVE from the live news feed: a denial is not a breach
     ("Facebook and Instagram outage was not a cyber attack, Meta says", [], ("outage", "Meta")),
     # an outlet is the reporter, not the victim (synthetic guard)
@@ -298,6 +310,9 @@ def run():
         ("Accenture, Foxconn confirm breaches after ransomware groups claim attacks", "",
          ["Accenture", "Foxconn"], ""),
         ("Facebook, Instagram and WhatsApp are down", "", ["Meta"], ""),
+        # review round 4: "AI-assisted" is a descriptor, never a victim
+        ("NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say", "",
+         ["NASA"], "roughly 80 federal, state agencies"),
         # FALSE POSITIVES from the live brief: a regulator filed with, and a state's own agency
         ("Hackers steal data of 1.6 million SBC Medical Group customers",
          "SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) "
@@ -354,6 +369,28 @@ def run():
     if sorted(e["org"] for e in mm if "Mississippi" in e["org"]) != ["Mississippi"]:
         fails += 1
         print(f"FAIL curated and text victims did not merge: {[e['org'] for e in mm]}")
+    # review round 4: the state behind "Multistate outage hits Utah's state employee payroll"
+    extra += 1
+    t4 = "Multistate outage hits Utah\u2019s state employee payroll system after cyberattack"
+    if E.victims_of(t4, "", WATCH) != ["Utah"]:
+        fails += 1
+        print(f"FAIL multistate: {E.victims_of(t4, '', WATCH)}")
+    # HIBP repeat-breach titles fold onto the name: "DoorDash (2026)"
+    extra += 1
+    if E.canon("DoorDash (2026)", WATCH) != "DoorDash":
+        fails += 1
+        print("FAIL HIBP year suffix")
+    # recheck re-derives names of saved headline events, keeps text-named states/agencies
+    extra += 1
+    stale = [{"type": "breach", "org": "TipTales Corporation Issues Notice of", "date": "2026-12-12", "url": "https://x/1",
+              "source": "S", "title": "TipTales Corporation Issues Notice of Data Breach"},
+             {"type": "breach", "org": "TipTales Corporation", "date": "2026-12-12", "url": "https://x/1",
+              "source": "S", "title": "TipTales Corporation Issues Notice of Data Breach"},
+             {"type": "breach", "org": "Department of the Treasury", "date": "2026-12-10", "url": "https://x/2",
+              "source": "S", "title": "US Air Force cloud platform reportedly hacked in latest federal breach"}]
+    if [e["org"] for e in E.recheck(stale, WATCH)] != ["TipTales Corporation", "Department of the Treasury"]:
+        fails += 1
+        print(f"FAIL recheck org: {[e['org'] for e in E.recheck(stale, WATCH)]}")
     # agencies normalize to one display name and carry their other names to the page
     extra += 1
     if E.canon("Nasa", WATCH) != "NASA" or E.canon("Energy Department", WATCH) != "Department of Energy" \
