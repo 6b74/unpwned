@@ -45,6 +45,14 @@ HIBP breach catalog ────────────┘
 Every source fails soft: a dead one shows as `fail` in the `health` block of `events.json` and
 never breaks the build. If every source fails, the existing events are kept.
 
+## Page layout
+
+Survival first: search and verdict (with PWNED / UP badges), the hall of the unpwned, Updetector
+(one flatline per service, a spike per major outage, the flat tail is the current streak), the
+latest six wire headlines, then the control group: the biggest breaches and the full catalog
+(curated classics by default, 20 rows, with pills for wire, billion club and all; search always
+covers everything). Auto / Light / Dark theme buttons in the footer.
+
 ## Searching
 
 - A search matching several different names ("american") asks which one.
