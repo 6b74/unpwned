@@ -336,6 +336,24 @@ def run():
     if E.from_curated(os.path.join(os.path.dirname(__file__), "..", "curated.json"), "2021-01-01")[1]:
         fails += 1
         print("FAIL pipeline/curated.json has invalid entries")
+    # a state's own agency files under the state, in curated entries, headlines and text
+    # alike, so the Forbes curated "Mississippi Department of Health" and a snippet's
+    # "Mississippi" are one event (review round 3)
+    extra += 1
+    want_s = {"Mississippi Department of Health": "Mississippi", "New Mexico Environment Department": "New Mexico",
+              "Texas Workforce Commission": "Texas", "Maine Health": "Maine Health",
+              "Washington Post": "Washington Post", "University of Maryland": "University of Maryland"}
+    got_s = {k: E.canon(k, WATCH) for k in want_s}
+    if got_s != want_s:
+        fails += 1
+        print(f"FAIL state agency canon: {got_s}")
+    extra += 1
+    cur2, _ = E.from_curated(os.path.join(os.path.dirname(__file__), "..", "curated.json"), "2021-01-01", WATCH)
+    mm = E.merge([], cur2 + [{"type": "breach", "org": "Mississippi", "date": "2026-12-14", "title": "t",
+                              "url": "https://n/1", "source": "N"}], "2000-01-01")
+    if sorted(e["org"] for e in mm if "Mississippi" in e["org"]) != ["Mississippi"]:
+        fails += 1
+        print(f"FAIL curated and text victims did not merge: {[e['org'] for e in mm]}")
     # agencies normalize to one display name and carry their other names to the page
     extra += 1
     if E.canon("Nasa", WATCH) != "NASA" or E.canon("Energy Department", WATCH) != "Department of Energy" \
