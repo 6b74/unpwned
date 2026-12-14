@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-14T22:55:35+00:00",
+ "updated": "2026-12-14T23:09:50+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 123
+   "count": 134
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 48
+   "count": 55
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 45
+   "count": 56
   },
   {
    "name": "The Verge",
@@ -78,6 +78,11 @@
    "count": 1
   },
   {
+   "name": "curated",
+   "state": "ok",
+   "count": 9
+  },
+  {
    "name": "Have I Been Pwned",
    "state": "ok",
    "count": 488
@@ -98,6 +103,24 @@
   },
   {
    "type": "breach",
+   "org": "USPTO",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1,
+   "aliases": [
+    "patent and trademark office",
+    "patent office"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "UK's AJ Bell",
    "date": "2026-12-14",
    "title": "UK's AJ Bell hit by customer data breach",
@@ -107,6 +130,18 @@
    "src": [
     "a2573de1"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "UK Atomic Energy Authority",
+   "date": "2026-12-14",
+   "title": "UK Atomic Energy Authority Hit by Cyber Incident",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1odDc0QTQxMDhGLWhEaWw1N0xUQklKNUpOcjZwMWJaOFRqV3FidmRFWmtmaTcycTBSdkZURGQ5VjdFQmZySGtvOWxaMXNINW94YnM0eHZnUU1rMzJHVnU2a05uRnZReTBMak9PS2lmX1BQTWpwMVlQV3N4TGJBZw?oc=5",
+   "source": "Insurance Journal",
+   "src": [
+    "e1febdc3"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -158,6 +193,46 @@
   },
   {
    "type": "breach",
+   "org": "Texas",
+   "date": "2026-12-14",
+   "title": "Texas Workforce Commission takes unemployment portals offline following cyber incident",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR2xxZHIxc09JY1V0OUJUUTRubkJNQXNkZmV4S0FKVW1qb0RsRkMycHlXWEloZzdqS1M2MnZLMTJleGV5bTZkenZqZlpld1VTMVllNmx0cUdNVU5hZElIaFFmY1JuR3IxRjlZTUJPb0hDYWRubWxkYUNYUlprZFFOZTg2NWpkRTBqalVHVEtXajVzc1Bmb0wtakFfNWt5cnU3b3NtVkhiTkEyYUlFWS0xR2k4bXQ1LUxVOTBCV2czSkVXZmRUb29BemJhd3pUN2w4S09kWFJB0gHbAUFVX3lxTE1GemQwVlVJMjN0cWtwRkJCcW52M1Y0em9sdDI4N1c3d3RxVkFCSnRDc1lmNm9fcEdEYXZjd1lmSTUxRlZLb2VmMlhGY1lfTmkzbXo3X3VaVUhaTzdyZDlyZ21lUHl3RHBWSkJXTU4yMjZoc1RNQlZNVzh6YUJjcTlIYUJkM3I3Z3JPclF2ZzJCTjNtNVExaDhKSm5JQkRYbDd1V09sUzFidk1FWGJiOGh5UC1uNmpkUGtsY25sbEtYb2FyMURlWlFaT3hYWG1oY3ExUWFpSXRoc2xmYw?oc=5",
+   "source": "FOX 7 Austin",
+   "src": [
+    "8ab50c12"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Swedish Industrial Group Atlas Copco",
+   "date": "2026-12-14",
+   "title": "Swedish Industrial Group Atlas Copco Hit by Ongoing Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1huamJWRVBhMEZJYUVydkc4eTZKYmpOYlBmMXhfeHVaVUFqZ1o0WkEzU2lxRmJEX0tHWHJEb2N3SFRwSFJrS2dKRlpwTUNkakhRdmVoUjZwTUNfWWtqUnNUbFJsWjBadlhDUWlfWFhpaHF4T0w0bDktZEpiS3daRXkwb3J5SkJLajV1dUl5NW1seVhYZm5ZUGp6Uk5Qa1FCSkMtSE9hQnNKdk01N3AwbllESUw?oc=5",
+   "source": "Bloomberg.com",
+   "src": [
+    "b1166d62"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Social Security",
+   "date": "2026-12-14",
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c"
+   ],
+   "sources": 1,
+   "aliases": [
+    "social security administration",
+    "ssa"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "RevSpring",
    "date": "2026-12-14",
    "title": "RevSpring Data Breach Affects 2.2 Million Patients",
@@ -206,6 +281,23 @@
    ]
   },
   {
+   "type": "breach",
+   "org": "Oak Ridge National Laboratory",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1,
+   "aliases": [
+    "oak ridge national lab"
+   ]
+  },
+  {
    "type": "outage",
    "org": "NFL",
    "date": "2026-12-14",
@@ -217,6 +309,34 @@
     "831ce27c",
     "a00e3dd9"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "New Mexico Environment Department",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Nevada National Security Site",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -232,14 +352,37 @@
   },
   {
    "type": "breach",
-   "org": "Nasa",
+   "org": "National Park Service",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NASA",
    "date": "2026-12-14",
    "title": "Nasa hit by AI-powered cyberattack",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1IxM0g2Q2p6T013SGczejZEM0dxTERidWdua1phMmFyYzR2UDJab2xxZ3FuMEtYeUcyUXBxN2NoTkxoY1FJX0gyMGN0MmNZaE0taEJoVTk3NGJ4WHFnYUJ0eFZyRkpsb1piWUItSEF2X0w1b3RydE9uTmNTYWFfVFVTb1BNUjJ6UVE?oc=5",
    "source": "The Telegraph",
-   "sources": 1,
+   "sources": 5,
    "src": [
+    "159148d2",
+    "46e438d0",
+    "67fa3933",
+    "be3f2477",
     "f7ce3474"
+   ],
+   "scope": "nearly 80 government agencies",
+   "curated": true,
+   "aliases": [
+    "national aeronautics and space administration"
    ]
   },
   {
@@ -257,14 +400,32 @@
   },
   {
    "type": "breach",
+   "org": "Mississippi Department of Health",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Mississippi",
    "date": "2026-12-14",
    "title": "Another Mississippi cyberattack shuts down unemployment system",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVlOeEYzTFh0NnJvVVpJR3VwTWE0YWRfWlNUbGJ2NW5rV1VvMFNaNkFicDNrTGxHSUh2RmRBenlPd3pSUWQ5aHlIeGFRTXU2WndUakVoSHdxOWhIdURVQWVOTi03dlBlbHFaNjhMWDJmZWxuRFVnLURjYk4wRDZZYUZSbXNnM0VQQUJGUVNfY0xHcjB5R0JDZF92cHRGNUFzMTNRQWZ4ZVN1bGc4cFQ5OUEwNVAyZ1BIc2JsWHQzQzFiaVhsa1gwOTNaYw?oc=5",
    "source": "The Clarion-Ledger",
-   "sources": 1,
+   "sources": 5,
    "src": [
-    "23bf97e9"
+    "23bf97e9",
+    "7ab26f7f",
+    "c17bc52e",
+    "c27f601d",
+    "d696a697"
    ]
   },
   {
@@ -274,7 +435,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 37,
+   "sources": 40,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -293,13 +454,16 @@
     "6f714af6",
     "80e0d647",
     "81bee307",
+    "94d83de3",
     "a000c5b2",
     "a2573de1",
     "aadcce71",
+    "c861d37b",
     "d611c844",
     "db1b5e77",
     "f669d6bb",
-    "f7cab5c3"
+    "f7cab5c3",
+    "fb772310"
    ]
   },
   {
@@ -309,18 +473,19 @@
    "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
    "source": "Reuters",
-   "sources": 30,
+   "sources": 33,
    "aliases": [
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
     "064abddf",
     "0fbe2a58",
+    "29feebd8",
     "3a5c1979",
     "46e438d0",
     "66120ef0",
@@ -328,9 +493,11 @@
     "a2573de1",
     "a753e002",
     "b1166d62",
+    "b4120823",
     "c861d37b",
     "d2e237d7",
     "e35e6702",
+    "e50fd78d",
     "e9e09552",
     "f31a9ca3"
    ]
@@ -339,22 +506,20 @@
    "type": "breach",
    "org": "Meta",
    "date": "2026-12-14",
-   "title": "Facebook and Instagram outage was not a cyber attack, Meta says",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjhsdF80NG9UVnNTUHhnSTUxNnhnRThLZ2c0eTlDZklBTVZoT19DOUJWVnA5bXBYWlBxRVV1aUpuS3J3TkdiTTJRODNobmlNbnhwVG5UdGtXM1dQYWs3SGpJWmpnc2FqQV9TeFMwTlBFZWZZYTUtdFVGNzdnaTZtU3NqZGlwWlpzU1NtZnB30gGTAUFVX3lxTE53VjYwYmFFeGdPWlRhc1VITXZTMW5RWE4xWVZGTTZicjhZOWtWNUhrU0NmeVgyTUtORHIwQVc5RDl3MEtqLWRMWHYtcmo4Z3dJTGptREs2d3pfQ2txMzNDRWY0d0tNTFNmbll4c2NuNm5KaVFyZUxLV0JOMFRaWnA4bl80TUhZTnNFNEo4T24xZTFxWQ?oc=5",
-   "source": "KTLA",
-   "sources": 5,
+   "title": "Instagram and Facebook went down. Meta says it was no cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW9SUVhSczVNekN3MHAxMFU0TjFYMVFWaVBjckpPYmdoVDdFQ3NfNmRpbUI1S2hmVGdoVkk0TUxCYkNCd29KdFB2VHVMbElfUmpYMGs0NW9oc3RrWHE1RnlfNmxETENzdURrLUFYVjhXeU5qSDhHTFktQS1fUWMwVHM2aXBmRzdYTk84QWxSQXg0RWdLOF9iSDhQa2F3TkxFRnNKWG1IX3l3c1BGbkpmdXdQZ0pkdw?oc=5",
+   "source": "USA Today",
+   "src": [
+    "7db941c8"
+   ],
+   "sources": 1,
    "aliases": [
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
-   ],
-   "src": [
-    "29feebd8",
-    "7db941c8",
-    "a000c5b2"
    ]
   },
   {
@@ -419,6 +584,18 @@
   },
   {
    "type": "breach",
+   "org": "Maryland",
+   "date": "2026-12-14",
+   "title": "Maryland unemployment portal remains shut down amid AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOG90TGFjNlRocmtMeWgyb0lUR0JNNHZQaktnSHhoM09iU2JZWFlMWWgtMThiSFNxV01MMGd1d0F3T1FaVFNUZGxKRXY3cGgxLVNoVkFfOUE5SXVGNmlDRnRjajl3Wm5sRGJGeUxubTFNd3ZTdl9WS1hNRjczSmhwMVhuSGxzdWUxbjVFZU04X2hsc05LbUlMcTVfLXphbE0xUjRNVG1oZGktcGNsYVBCdjM0dmdjXy1adWFKUEU1ZFJCZEhicDBFdw?oc=5",
+   "source": "WMAR 2 News Baltimore",
+   "src": [
+    "2cf70f64"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Marathon Health",
    "date": "2026-12-14",
    "title": "Marathon Health sued over data breach impacting nearly 6 million people",
@@ -428,6 +605,18 @@
    "src": [
     "2f48c985"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Look",
+   "date": "2026-12-14",
+   "title": "New Look suffer cyberattack as webstore goes offline",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWpvTDV6bldxWXJoaENxSXFjeGtoY0g2Y0lqS3JncmQ0Skg5TEQ1MVFkdFJaSTZORm1NczlEWXhsTk1kWm1CeXFpOEdHUmtPNnF2V2NVcHZTMG53SE9wRzlFcE5ncDlqSEJrTldLUlI1R0Zvb1dRVmtUdEJyWTQxaXlmRmxwb0pMeEU4Vm9MaWtpRGVUVjdFSlltLWdmdjlINnc?oc=5",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "src": [
+    "a050b7ae"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -464,6 +653,20 @@
    "src": [
     "0d7102ad"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Kentucky",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
+   "source": "Forbes, citing Reuters",
+   "curated": true,
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "be3f2477"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -602,6 +805,25 @@
   },
   {
    "type": "breach",
+   "org": "Department of Energy",
+   "date": "2026-12-14",
+   "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZHk1dVRSWWpFQ0M2RmxaYWYycGpZalBpR05IVWFZNVAyXzJhdy15N0NDQ09YMTZfS0NhSEFSTlhtNUFzTDgxbGFEZ1ZHb1JnWS1TNkhiSmZZQ0M4X045VVZQWnVnQ2JOOU90bTlndWdSNDA5TGx1SmM2Z21HRUQ1dzlwTlBpREQ2WWY3WGc5V1h5d0E3ejB4R0pmNzVlQW10bWY2eTA0XzV2RENwVTEwb2JpTGJsT0hkTWFBR2N4OFZJeXI1NV92d1dKbGxMLXlaNnE0SFczdjJ0V1BTTmlz?oc=5",
+   "source": "Forbes",
+   "scope": "nearly 80 government agencies",
+   "src": [
+    "159148d2",
+    "16ab5678",
+    "be3f2477"
+   ],
+   "sources": 3,
+   "curated": true,
+   "aliases": [
+    "energy department"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "Deloitte",
    "date": "2026-12-14",
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
@@ -616,16 +838,17 @@
    ]
   },
   {
-   "type": "outage",
-   "org": "Cloudflare",
+   "type": "breach",
+   "org": "Connecticut",
    "date": "2026-12-14",
-   "title": "Cloudflare says outage rumors had ‘zero merit’ as shares fall 19.4%",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVzhCSDd4Z0lvOUZSRTU5N1liMzVpQS1OUkhxeThCbFoxMEpSSWo3NDAxRW1FWlg2MzBpRl85VVhGUF9udHVFeVY4T3BLWnVOemFIT0dqT05pZWF5UVJJdTMyRVhFSmdacjVuUFU0RXAxR2Z5VGxuQVg2WUZXUnFHUy1MYzQ2elItcVN6aQ?oc=5",
-   "source": "Protos | Informed crypto news",
-   "sources": 1,
+   "title": "Connecticut unemployment system shut down amid potential cyberattack: CTDOL",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTY0b2hNdndYa1Y2VGFEZUU2MzBkeEhTcjJlaHI1Y1dYdGtZUjRfTkU2UmprVnNiU0oyNzJXUURqOF9GQXlOaEhKRUdRYS1lQWVhRFg5eUcyMGtQbXkwNW5uRkRBSzMyVjk3WS13ZzJoMm4yNTRBM2dxRC0zNGpTZEdsck9zd0JKTXl2TXBoeS1nN29fcHFwOGhzZDBROEozS1hUMl8xOEU0Q0NkTjU0VmE5QdIBuAFBVV95cUxPcm9kY0ZrODFtOHU3aFFmSVJZcTZBbElhRVdpS0xlUnBBdTdsc2hjS25iYzYtZlkyaUd3YkI5elBybjFFMEZjSmpjTWR0X2ZLQ3NSeDlOTlhXT3IxMHFQNlo5cGxGZkJDUW4zQmNDSUNRMmhMbF9GZWhVdTFaNkZuanBNLWRFb2oxUnpadm9nNzdlblpvZm5LWDlWR3NnQTNrczI3WmZDUm9oazN0eW5QYTJVT3I3eG9a?oc=5",
+   "source": "WTNH.com",
    "src": [
-    "63d92f3d"
-   ]
+    "7803a75e",
+    "a1c9fe4c"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -692,6 +915,18 @@
   },
   {
    "type": "breach",
+   "org": "Alaska",
+   "date": "2026-12-14",
+   "title": "Alaska state government payment system taken down amid multi-state cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmQ4ZDBvMDdVcnFVVjVnLUlON3hzLVVONUw1cklLbl9pWkJqOERQZ3BROFJCLUhJa21xeUhwYi1xOThmSmtUampEQlZqSmhjTUpSVFVraXBIOFVITFVrcUlxQjk0U3k1bHpGaUNFek9mbXZrV05WLXdnQ2pHV3JfeUpLSXhGcTdTY3RibGFuSHM4X2pBNW5mNFNIanBEWmlQT2ZJVVdLSlZ3ZGhhaFhXWg?oc=5",
+   "source": "KTOO",
+   "src": [
+    "3c62c13c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "AI-assisted",
    "date": "2026-12-14",
    "title": "NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say",
@@ -755,6 +990,22 @@
   },
   {
    "type": "breach",
+   "org": "Department of Defense",
+   "date": "2026-12-11",
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1,
+   "aliases": [
+    "defense department",
+    "pentagon"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "Czech Interior Ministry",
    "date": "2026-12-11",
    "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
@@ -776,6 +1027,32 @@
    "src": [
     "8382174c"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Texas",
+   "date": "2026-12-10",
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "scope": "at least 17 states",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Maryland",
+   "date": "2026-12-10",
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "scope": "at least 17 states",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
   },
   {
    "type": "outage",
@@ -930,6 +1207,18 @@
   },
   {
    "type": "breach",
+   "org": "Principal Financial Group",
+   "date": "2026-12-06",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Monash IVF",
    "date": "2026-12-06",
    "title": "Monash IVF data breach exposes fertility, patient data",
@@ -1081,11 +1370,24 @@
    "title": "Foxconn confirms security breach after hackers demand $15 million",
    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
    "source": "BleepingComputer",
-   "sources": 3,
+   "sources": 4,
    "src": [
+    "1f262265",
     "8382174c",
     "dc060432"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Accenture",
+   "date": "2026-12-02",
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -1219,9 +1521,10 @@
    "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
    "source": "SecurityWeek",
-   "sources": 1,
+   "sources": 2,
    "src": [
-    "8382174c"
+    "8382174c",
+    "dc060432"
    ]
   },
   {
@@ -1234,6 +1537,21 @@
    "sources": 1,
    "src": [
     "8382174c"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Department of the Treasury",
+   "date": "2026-11-27",
+   "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1,
+   "aliases": [
+    "treasury department"
    ]
   },
   {
@@ -1473,6 +1791,19 @@
   },
   {
    "type": "breach",
+   "org": "SBC Medical Group",
+   "date": "2026-11-19",
+   "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
+   "source": "BleepingComputer",
+   "src": [
+    "8382174c",
+    "dc060432"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "NVIDIA",
    "date": "2026-11-19",
    "title": "NVIDIA investigating Gentlemen ransomware breach claims",
@@ -1707,7 +2038,8 @@
    "sources": 1,
    "src": [
     "1f262265"
-   ]
+   ],
+   "scope": "nearly 50 organizations"
   },
   {
    "type": "breach",
@@ -1855,6 +2187,18 @@
    "src": [
     "8382174c"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "France",
+   "date": "2026-11-09",
+   "title": "France blames Iran for fridge cyberattacks, says some caused fires",
+   "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -2038,7 +2382,8 @@
    "sources": 1,
    "src": [
     "dc060432"
-   ]
+   ],
+   "scope": "000 customers"
   },
   {
    "type": "outage",
@@ -2573,6 +2918,22 @@
   },
   {
    "type": "breach",
+   "org": "Spectrum",
+   "date": "2026-05-23",
+   "title": "Added to Have I Been Pwned: 4,851,517 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Charter",
+   "source": "Have I Been Pwned",
+   "records": 4851517,
+   "sources": 1,
+   "src": [
+    "437b8e6b"
+   ],
+   "aliases": [
+    "charter"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "DentaQuest",
    "date": "2026-05-23",
    "title": "Added to Have I Been Pwned: 2,553,599 accounts",
@@ -2592,10 +2953,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Charter",
    "source": "Have I Been Pwned",
    "records": 4851517,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -3313,7 +3674,7 @@
   },
   {
    "type": "breach",
-   "org": "Instagram",
+   "org": "Meta",
    "date": "2026-01-07",
    "title": "Added to Have I Been Pwned: 6,215,150 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#Instagram",
@@ -3322,7 +3683,28 @@
    "sources": 1,
    "src": [
     "437b8e6b"
+   ],
+   "aliases": [
+    "facebook messenger",
+    "instagram",
+    "messenger",
+    "whatsapp",
+    "facebook",
+    "threads"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Instagram",
+   "date": "2026-01-07",
+   "title": "Added to Have I Been Pwned: 6,215,150 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Instagram",
+   "source": "Have I Been Pwned",
+   "records": 6215150,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -6678,7 +7060,7 @@
   },
   {
    "type": "breach",
-   "org": "Twitter",
+   "org": "X",
    "date": "2022-01-01",
    "title": "Added to Have I Been Pwned: 6,682,453 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#Twitter",
@@ -6687,7 +7069,24 @@
    "sources": 1,
    "src": [
     "437b8e6b"
+   ],
+   "aliases": [
+    "twitter",
+    "x.com"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Twitter",
+   "date": "2022-01-01",
+   "title": "Added to Have I Been Pwned: 6,682,453 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Twitter",
+   "source": "Have I Been Pwned",
+   "records": 6682453,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
