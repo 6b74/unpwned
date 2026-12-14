@@ -63,7 +63,7 @@ NOISE = re.compile(
     r"sponsored|explained|what is|rules? out|no evidence of|denies|stopped|thwart\w*|foil\w*|"
     r"blocked|zero-click|vulnerabilit\w*|CVE-\d{4}|proof[- ]of[- ]concept|"
     r"arrest\w*|extradit\w*|sentenc\w*|indict\w*|charged|pleads?|sanction\w*|takedown|"
-    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|warns? (?:of|about) (?:[\w-]+\s+){0,3}(?:attacks?|cyberattacks?|threats?|campaigns?|scams?|phishing|risks?)|"
+    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|accuses? \w+ of|blames? \w+ for|warns? (?:of|about) (?:[\w-]+\s+){0,3}(?:attacks?|cyberattacks?|threats?|campaigns?|scams?|phishing|risks?)|"
     r"(?-i:FBI|DOJ) takes?|Europol|law enforcement|police (?:take|took))\b", re.I)
 
 NOT_AN_ATTACK = re.compile(r"(?i)\b(?:not|wasn't|was not|isn't|no sign of|no evidence of|rules? out)\s+"
@@ -102,7 +102,8 @@ STOPWORD = (r"(?i:confirm\w*|disclos\w*|says|admits|reports?|notif\w*|warns|inve
             r"puts|detects|uncovers|restricts|patch\w*|data|security|cyber\w*|outages?|hack|"
             r"ransomware|amid|after|following|is|are|was|were|impacts?|affects?|exposes?|"
             r"leaks?|down|appears?|still|apps?|experienc\w*|users|lifts?|orders?|issues|imposes|"
-            r"requests?|nationwide|national|systemwide|ground)(?![\w-])")
+            r"requests?|nationwide|national|systemwide|ground|notices?|employees?|sues?|lawsuits?|"
+            r"accuses?|over)(?![\w-])")
 WORD = rf"(?!{STOPWORD})(?:[A-Z0-9]|[a-z]+[A-Z])[\w&.'’-]*"   # Acme, 1Password, easyDNS
 NAME = rf"{WORD}(?: (?:{WORD}|of|and|&)){{0,4}}"
 PATTERNS = [
@@ -113,8 +114,9 @@ PATTERNS = [
     # "Meta apps experience global outage"
     re.compile(rf"^(?P<o>{NAME}) (?i:apps?|services?|users) (?i:experienc\w*|suffer\w*|hit by|fac\w*|"
                rf"report\w*) (?:\w+ ){{0,3}}?(?i:outages?|disruption|issues|problems)\b"),
-    # "Acme confirms data breach", "Acme's outage ..."
-    re.compile(rf"^(?P<o>{NAME})(?:'s|’s)? (?:{VERBS})\b"),
+    # "Acme confirms data breach", "Acme's outage ...", "Nestlé Employee Sues Over Data Breach"
+    re.compile(rf"^(?P<o>{NAME})(?:'s|’s)? (?:(?i:employees?|customers?|staff|workers?|users?|"
+               rf"shareholders?|patients?) (?i:sues?|sued|file|files|filed) |(?:{VERBS})\b)"),
     # "1Password customer data stolen after ..."
     re.compile(rf"^(?P<o>{NAME}) (?:customer|user|employee|patient|student|member|player)s?'? "
                rf"(?:data|info\w*|records?|details|accounts?) (?:stolen|exposed|leaked|compromised)"),
@@ -129,7 +131,8 @@ PATTERNS = [
                rf"cyberattack on|ransomware attack on|hackers breach|hackers hit|"
                rf"data stolen from|disruption at|breach of) (?P<o>{NAME})"),
     # "Acme data breach exposes ...", "Acme Microsoft 365 Outage Disrupts ..."
-    re.compile(rf"^(?P<o>{NAME}) (?i:data breach|security breach|breach|cyberattack|hack|"
+    re.compile(rf"^(?P<o>{NAME}) (?i:data breach|security breach|breach|cyberattack|cyber incident|"
+               rf"security incident|hack|"
                rf"ransomware attack|outage|outages)\b"),
     # Last, so a named subject wins: "Severe weather takes down Microsoft's Azure cloud
     # services", but "Colorado says cyberattack took down myColorado app" stays Colorado.
@@ -144,7 +147,8 @@ NOT_ORG = {"hackers", "hacker", "ransomware", "threat", "threats", "data", "glob
            "cyberattack", "ai", "government", "ios", "android", "windows", "linux", "macos",
            "downdetector", "down detector", "teams", "leader", "minister", "president", "official", "officials", "us", "u.s.", "uk", "eu",
            "second", "third", "state", "federal", "trump", "biden", "white house", "congress",
-           "senate", "president", "lawmakers", "governor",
+           "senate", "president", "lawmakers", "governor", "ongoing", "multistate", "statewide",
+           "nationwide", "regional", "u.k.", "uk", "britain", "u.s.",
            # the outlet reporting it, as in "New York Times reports data breach at Acme"
            "new york times", "reuters", "bloomberg", "associated press", "ap", "cnn", "nbc news",
            "cbs news", "abc news", "bbc", "the guardian", "washington post", "wall street journal",
@@ -155,15 +159,16 @@ ATTACKER_WORD = re.compile(r"\b(?:group|gang|crew|hackers?|actors?|operators?|af
 ATTACKER_NAME = re.compile(r"\b(?:(?:extortion|ransomware|hacking|hacker|threat|cybercrime|crime|"
                            r"criminal)\s+(?:group|gang|crew|actors?)|hackers?|gangs?|crews?|actors?|"
                            r"operators?|affiliates?|extortion)\b", re.I)
-DESCRIPTOR = re.compile(r"-(?:aided|powered|driven|linked|backed|based|nexus|aligned)$", re.I)
+DESCRIPTOR = re.compile(r"-(?:aided|assisted|powered|driven|fueled|fuelled|enabled|linked|backed|based|"
+                        r"nexus|aligned|led|style)$", re.I)
 # What a Title Case headline puts before the name: "Market Research Giant Ipsos",
 # "Plagiarism Checker Turnitin". Everything up to and including the role word goes.
 ROLE = re.compile(r"^.*?\b(?:Giant|Maker|Firm|Checker|Administrator|Provider|Operator|Retailer|"
-                  r"Developer|Vendor|Platform|Company|Startup|Insurer|Lender|Chain|Service)"
+                  r"Developer|Vendor|Platform|Company|Startup|Insurer|Lender|Chain|Service|Group|Conglomerate|Manufacturer)"
                   r"\s+(?=[A-Z0-9]|[a-z]+[A-Z])")
 GENERIC_TAIL = re.compile(r"\b(?:Servers?|Systems?|Devices?|Networks?|People|Users|Customers|"
                           r"Individuals|Patients|Accounts|Websites?)$")
-QUANTITY = re.compile(r"(?i)(?:(?:over|nearly|about|almost|up to|more than|at least|two|three|four|five|"
+QUANTITY = re.compile(r"(?i)(?:(?:over|nearly|about|almost|up to|more than|at least|one|two|three|four|five|"
                       r"six|seven|eight|nine|ten|dozens?|hundreds|several|multiple|many)\b|"
                       r"\d[\d.,]*(?:\s|$))")  # "Five European Airlines" is a count; 1Password is a name
 # Nationality adjectives that lead a headline name ("Spanish LaLiga", "French bank BRED").
@@ -175,6 +180,8 @@ DEMONYM = re.compile(
     r"Ukrainian|Vietnamese)\b\s*")
 
 
+NEW_BRANDS = {"balance", "look", "relic", "era", "zealand", "orleans", "delhi", "jersey", "hampshire",
+              "mexico", "york"}
 DEMONYM_NOUN = {"airlines", "airways", "air", "express", "bank", "post", "rail", "railways",
                 "telecom", "energy", "water", "eagle"}
 
@@ -186,8 +193,9 @@ def clean_org(o, actors):
     if GAZ is None:
         load_gazetteer()
     while words and words[0].lower() in LEAD_DROP:
-        if words[0].lower() == "new" and " ".join(words[:2]) in STATE_NAMES:   # New York, New Mexico
-            break
+        if words[0].lower() == "new" and (" ".join(words[:2]) in STATE_NAMES or len(words) == 2
+                                           or words[1].lower() in NEW_BRANDS):
+            break                        # New York, New Look, New Balance Japan
         words.pop(0)
     o = ROLE.sub("", " ".join(words))
     rest = DEMONYM.sub("", o).strip()
@@ -265,6 +273,14 @@ def org_of(title, watch, actors=()):
         head = re.split(r"(?:'s|’s)\s", o)[0]
         if head != o and canon(head, watch) in {n for n, _ in watch}:
             return canon(head, watch)
+        # "HashiCorp GitHub breach": a name followed by a watchlist service it was breached
+        # through is the first company (the service is where it happened, not who was hit)
+        words = o.split()
+        names = {n for n, _ in watch}
+        if len(words) >= 2 and canon(o, watch) == o:
+            for i in range(1, len(words)):
+                if canon(" ".join(words[i:]), watch) in names:
+                    return canon(" ".join(words[:i]), watch)
         return canon(o, watch)
     # Watchlist only when the service is the headline's subject, so "HashiCorp GitHub breach"
     # never files under GitHub.
@@ -291,6 +307,7 @@ def canon(o, watch):
     maps only when the next word is a product or a list ("Microsoft 365", "Cloudflare
     Workers", "Facebook and Instagram"), so "Apple Bank", "Spectrum Health", "Square Enix"
     and "Chase Elliott" stay themselves. The longest matching alias wins."""
+    o = re.sub(r"\s*\(\d{4}\)$", "", o)   # HIBP titles a repeat breach "DoorDash (2026)"
     low = o.lower()
     for name, aliases in watch:
         if low in aliases:
@@ -410,7 +427,8 @@ def load_watch(path):
 # federal agencies (gazetteer.json) so a stray capitalized word never becomes one.
 GOV_NOUN = (r"(?:Workforce|Department|Dept\.?|Agency|Commission|Board|Office|Division|government|"
             r"unemployment|Medicaid|DMV|courts?|Health|Labor|Environment\w*|Employment|"
-            r"Revenue|Treasury|Attorney General|Secretary of State|state government)")
+            r"Revenue|Treasury|Attorney General|Secretary of State|state government|"
+            r"(?-i:state)(?!\s+(?i:university|college)))")   # "Utah's state employee", not "Michigan State"
 VICTIM_CUE_TEXT = re.compile(r"\b(?:hit|breach\w*|hack\w*|compromis\w*|attack\w*|incident|outages?|"
                              r"offline|affected|impacted|targeted|stolen|exposed|disrupt\w*|"
                              r"ransomware|went dark|go dark|down)\b", re.I)
@@ -422,7 +440,7 @@ SCOPE = re.compile(r"\b(?:(at least|nearly|more than|over|some|about|almost|roug
                    r"(\d{1,5}|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
                    r"dozens of|hundreds of|thousands of)\s+(?:other\s+)?"
                    r"((?:(?:federal|state|local|government|u\.s\.|us|european|health|financial|"
-                   r"public)\s+){0,2}(?:states|agencies|organizations|organisations|companies|"
+                   r"public)(?:,|\s+and)?\s+){0,3}(?:states|agencies|organizations|organisations|companies|"
                    r"customers|hospitals|universities|airlines|banks|cities|counties|"
                    r"school districts|governments|government agencies|municipalities|"
                    r"law firms|retailers|utilities|victims))\b", re.I)
@@ -832,10 +850,23 @@ def recheck(old, watch):
     out = []
     for e in old:
         e = dict(e, org=canon(e.get("org", ""), watch))
-        if from_feed_text(e) and classify(e.get("title", "")) != e.get("type"):
-            continue
+        if from_feed_text(e):
+            t = e.get("title", "")
+            if classify(t) != e.get("type"):
+                continue
+            # the org must still come out of the headline, unless it's a state or agency
+            # the text named (those aren't in the headline by nature): this clears artifacts
+            # like "TipTales Corporation Issues Notice of" left by older rules
+            if e["org"] not in victims_of(t, "", watch) and not is_gov_name(e["org"]):
+                continue
         out.append(e)
     return out
+
+
+def is_gov_name(o):
+    if GAZ is None:
+        load_gazetteer()
+    return o in STATE_NAMES or o in set(GAZ_NAMES.values())
 
 # ---------------------------------------------------------------- main
 def main(argv=None):
