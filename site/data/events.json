@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-14T22:31:51+00:00",
+ "updated": "2026-12-14T22:36:34+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 122
+   "count": 123
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 35
+   "count": 48
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 41
+   "count": 45
   },
   {
    "name": "The Verge",
@@ -86,11 +86,29 @@
  "events": [
   {
    "type": "breach",
+   "org": "Velera",
+   "date": "2026-12-14",
+   "title": "American Banker discovered a cyberattack on Velera’s website; Time crunch endangers CFPB, other nominations—and more in Bankers' Hours",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXpyLUVXUWdVY0RENmxPemdIdDFoOW1oR3pvaUhsZlpDTWpRVmFuRlE5Um5qMzZjb2J5Q3FnUUhlclhDeEI1RXpJZ2Jnc05pT1k0ODFNcjFZeHNjdDJ6bzltbnEzTFZNR01PRjlTTlZvbzZtWFBHdVlMT1dCSGFsa3VPRHk2Z3FXS28yZllzbncxR0ZJbUE?oc=5",
+   "source": "LinkedIn",
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "UK's AJ Bell",
    "date": "2026-12-14",
    "title": "UK's AJ Bell hit by customer data breach",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUhUd2hScW0tVmxrLUlSNTZ4REhfUjR3OXRmUFdtOUlzV2UzQVVJWHhSQU1QOFAtVVUtM0ZxQkZYWFl2bVlBd2NCYThhZDJENlZIVjlvNzBLNldfb2FCclBvOElpa3RRaU1KQjhhRmR0TkNiZy1rSXhXaTlCLW9PMHUzc3pvNVBTbGpTVA?oc=5",
    "source": "Reuters",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "U.K. Leader",
+   "date": "2026-12-14",
+   "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
+   "source": "The New York Times",
    "sources": 1
   },
   {
@@ -113,12 +131,30 @@
   },
   {
    "type": "breach",
+   "org": "RevSpring",
+   "date": "2026-12-14",
+   "title": "RevSpring Data Breach Affects 2.2 Million Patients",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Q01GTlY3cE1EcDhTSks4cGJKOV9DOEZsZExsMnVjT2pvbFk1VGZSNHVoVk9zaGdCTmVOZWhCU0VadDhSVzBBZ1RmSlN5dzBKZ0pkR2h6RzRMOVJ6ZjhNdw?oc=5",
+   "source": "The HIPAA Journal",
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Principal Financial",
    "date": "2026-12-14",
    "title": "Principal Financial cyberattack aftermath drags into second week",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5",
    "source": "Cybersecurity Dive",
    "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Principal",
+   "date": "2026-12-14",
+   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96cXpTLURGeWMxVWVlV05ka2huLTB5eV9lLUUzTjMzVERyd0dIWUQwLWhWVldMazFLTEoxeVBqclNZM3ZYSll5OU8xelJOV1RsZEEzYUNSRjVvS1Voel9NT1REMXlfamNYMWxMUlNxcGJ1R2FYZjFJ0gF8QVVfeXFMTUNZQTFCX2RrcVR0WEdBb255ZkZFQktNbkljbG5MZE9nQk1JY2RBNXpXS0M4RGZTTEVxX0hCUEJ5bDdQZDRDQ255SG9oV0xYLS1jWlR3elVBMVhIN3VmS2pBNkNadHpfdDlkd18wWjQ3VHlGbnQ2SzdYQVd4Mw?oc=5",
+   "source": "CNBC",
+   "sources": 3
   },
   {
    "type": "breach",
@@ -178,8 +214,8 @@
     "microsoft 365",
     "office 365",
     "outlook",
-    "azure",
-    "teams"
+    "teams",
+    "azure"
    ]
   },
   {
@@ -194,8 +230,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -211,10 +247,19 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "MercyMed of Columbus",
+   "date": "2026-12-14",
+   "title": "MercyMed of Columbus Data Breach: 35,748 People Affected",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3MxbGZ2cjV2eG1CMlVXM1l3WGdrU1R0U2JoNnRkdHc5ck9NUUgxVm5BYVBIS2ZHUnF1WWVnZ0Y0S3lPemRGTl9DMExGNU5qZmVqdFlqdmtwdnhUSXJBRnNyN1prYjZXajAwa2RORzVpQjkwekRvb2d3WWtwRjd0ZEh3?oc=5",
+   "source": "Claim Depot",
+   "sources": 1
   },
   {
    "type": "breach",
@@ -317,6 +362,15 @@
   },
   {
    "type": "breach",
+   "org": "Gio Dental",
+   "date": "2026-12-14",
+   "title": "Gio Dental Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wX3RaY1BYak8xLXFxSmo0NVB3cjBBVU1zbnhLbV9XMVVrOWtYM1RWemNtaXgyNFRra2dJajd2T05kTDN3QmxVVWVQQTRxS3B2TDVjU3laLVRRUEY0NHFsOHl5ZHdOWEtYTjllV05INkNjd2V3LW9GSA?oc=5",
+   "source": "Claim Depot",
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Fenris Creations",
    "date": "2026-12-14",
    "title": "Fenris Creations Data Breach Exposed EVE Online and EVE Vanguard Data, Including Linking Characters to Players",
@@ -331,7 +385,7 @@
    "title": "Evergen Data Breach Lawsuit Investigation",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mVG5hRHBaNzNQZ0V2WjByQ0llRjJudXgyN1o1ckV2VTFlOXRKYkVRekg0b3dRbnREd3Qyc0FTZjAtMUM2eUhicnZySzZnSWVyRzQzckxSVUlCRk9lMnNLcDI1YzMwNG0yVDNBSGRMdXpQbnQw?oc=5",
    "source": "Claim Depot",
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -350,6 +404,15 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlR3Y29DQ08zN3NrWmVtbzNrWkp1RkN5WFBLUGZUTDFPcngtWDJyMUtmWWlKZUU1MktVRGs1R2hkSWhoX2dwcDZqQy1XRDM3LWNjYTF2UVhWUU9mMUlKalV4bk03aTdnRDByYW5yMWZGS3g0aGxpal9lOGlLYlBxME96YWR1aWc?oc=5",
    "source": "GV Wire",
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DoorDash",
+   "date": "2026-12-14",
+   "title": "DoorDash Sued Over AI-Powered Data Breach Linked to 274 Million Emails",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJDdlJsOFVJS0dIT2F3UFV3MHJBXy1xTzQzekdjS2xGSXZvdmxMZG9iY1A3WFQ1VHN0aHMyQ2doa0hZZzRiYWFpRkxhX0hsMzFPcTZLTUowQk5uYTAxUmRPRDhsRW5LVmZDbHZza0JfeGlSWk1TbXU0eWZUZmdXTUY2X29INmt0dmpB?oc=5",
+   "source": "Law Commentary",
+   "sources": 2
   },
   {
    "type": "breach",
@@ -376,6 +439,15 @@
    "title": "Cendyn Data Breach Lawsuit Investigation",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jbTFBRm9JVlZLY3JrYkxKZ1J3U3NaTGNheUFyS0NJSko4ekpqSTVkU20ySC1zU3hGYlNPbTRCQkFSRVZ4V1FwNEpGTXJCQmstSXlxSW53eUhFZkxQdzZOV2pGYTNfcDR5S3FxdHBKSDlvLUk?oc=5",
    "source": "Claim Depot",
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Burnham",
+   "date": "2026-12-14",
+   "title": "Burnham warns Putin over ‘first-of-its-kind’ cyberattack as Russian leader defends Ukraine war at G20",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejVSc2JCVDlyU1ZlUjB6LThvZklWYTQtMXpSYkx0T2tBa1FSbFdncW1Bc0FOWGI5OTFkQUx3N29RLTAzMlN5eVNibDhHRFg2cmtOWml6dFZ5ZzhacWxjbVVBc1dUR0tfVWZCYVRtS3luZVQ2YUp6ZFMtOUxSc2lYZzAtd0N6MmdadjU5OUg3TV93SmZ2djdrNVZGUy1WQXU2cll4X0RMd2x2X0lCaHBKZ0lkQ0Z1ZGU0NUhpaUlzZUlwcEgtbUhkTjZsVnhNUnhVcGRR?oc=5",
+   "source": "WFIW",
    "sources": 1
   },
   {
@@ -1038,7 +1110,10 @@
    "title": "Uber Data Breach Impacts 150,000 People",
    "url": "https://www.securityweek.com/uber-data-breach-impacts-150000-people/",
    "source": "SecurityWeek",
-   "sources": 3
+   "sources": 3,
+   "aliases": [
+    "uber eats"
+   ]
   },
   {
    "type": "outage",
@@ -1053,8 +1128,8 @@
     "microsoft 365",
     "office 365",
     "outlook",
-    "azure",
-    "teams"
+    "teams",
+    "azure"
    ]
   },
   {
@@ -1104,6 +1179,20 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "FAA",
+   "date": "2026-11-13",
+   "title": "FAA Ground Stop Issued Due to ‘Extraordinary Circumstances’",
+   "url": "https://www.securityweek.com/faa-ground-stop-issued-due-to-extraordinary-circumstances/",
+   "source": "SecurityWeek",
+   "sources": 1,
+   "aliases": [
+    "federal aviation administration",
+    "air traffic control",
+    "notam"
+   ]
+  },
+  {
    "type": "breach",
    "org": "City of Osaka",
    "date": "2026-11-13",
@@ -1134,8 +1223,8 @@
     "microsoft 365",
     "office 365",
     "outlook",
-    "azure",
-    "teams"
+    "teams",
+    "azure"
    ]
   },
   {
