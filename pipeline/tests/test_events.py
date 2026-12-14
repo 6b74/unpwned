@@ -107,6 +107,16 @@ CASES = [
     ("Teams hit by ransomware attack", [], None),
     ("Visa application system down for thousands", [], None),
     ("Downdetector reports Instagram is down", [], ("outage", "Meta")),
+    # FALSE POSITIVES caught diffing the live brief for the campaign work
+    ("Five European Airlines Disclose Customer Data Breaches", [], None),
+    ("Ghana warns of cyberattacks on financial system amid banking disruptions", [], None),
+    ("Italy and Switzerland warn of autonomous AI-driven cyberattacks", [], None),
+    ("Synology warns of C3RB3R ransomware attacks targeting NAS devices", [], None),
+    ("Cleverbridge warns hackers stole credit card numbers, CVVs in data breach", [], ("breach", "Cleverbridge")),
+    # FALSE POSITIVE from the live news feed: a denial is not a breach
+    ("Facebook and Instagram outage was not a cyber attack, Meta says", [], ("outage", "Meta")),
+    # an outlet is the reporter, not the victim (synthetic guard)
+    ("New York Times reports data breach at Acme Corp", [], ("breach", "Acme Corp")),
     # FALSE POSITIVE from the first live build: a denial is not an outage
     ("Cloudflare says outage rumors had ‘zero merit’ as shares fall 19.4%", [], None),
 ]
@@ -269,6 +279,84 @@ def run():
     if E.parse_feed(atom)[0]["url"] != "https://v/a":
         fails += 1
         print("FAIL atom link")
+    # campaigns: every victim a story names, from the headline and the snippet, plus the
+    # scale it reports. Real headlines and snippets from the TONK INTEL brief and Forbes.
+    camp = [
+        ("Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+         "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long "
+         "unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor "
+         "Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+         ["Texas", "Maryland"], "at least 17 states"),
+        ("US Labor Department coordinating with states after cyberattacks on unemployment systems",
+         "The Department of Labor told Recorded Future News that it is coordinating with multiple state "
+         "agencies to address the outages, which were first reported on Thursday.", [], ""),
+        ("AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+         "The outages follow several high-profile cyberattacks that appeared to involve artificial "
+         "intelligence tools, which have grown dramatically in capability.", [], "at least 17 states"),
+        ("AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
+         "", ["NASA", "Department of Energy"], "nearly 80 government agencies"),
+        ("Accenture, Foxconn confirm breaches after ransomware groups claim attacks", "",
+         ["Accenture", "Foxconn"], ""),
+        ("Facebook, Instagram and WhatsApp are down", "", ["Meta"], ""),
+        # FALSE POSITIVES from the live brief: a regulator filed with, and a state's own agency
+        ("Hackers steal data of 1.6 million SBC Medical Group customers",
+         "SBC Medical Group has warned in a filing with the U.S. Securities and Exchange Commission (SEC) "
+         "that two cybersecurity incidents exposed sensitive customer and employee information, including "
+         "personal data belonging to 1.6 million people. [...]", ["SBC Medical Group"], ""),
+        ("Florida warns that 4.9 million people had Social Security numbers leaked in financial aid site breach",
+         "The state\u2019s Department of Education (FLDOE) said on Thursday it became aware of a data breach "
+         "involving the Florida Student Financial Aid website on October 19.", ["Florida"], ""),
+        # a named victim of a wider wave counts
+        ("US Air Force cloud platform reportedly hacked in latest federal breach",
+         "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent "
+         "wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+         ["Department of the Treasury"], ""),
+    ]
+    for t, sn, want_v, want_s in camp:
+        extra += 1
+        got_v = E.victims_of(t, sn, WATCH) if E.classify(t) else []
+        got_s = E.scope_of(t, sn)
+        if got_v != want_v or got_s != want_s:
+            fails += 1
+            print(f"FAIL campaign {t[:50]!r}: {got_v} {got_s!r}")
+    # curated: entries without an https source are skipped and counted, never guessed
+    extra += 1
+    import tempfile, json as _j
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as tf:
+        _j.dump({"incidents": [
+            {"type": "breach", "org": "NASA", "date": "2026-12-14", "title": "t", "url": "https://f/1", "source": "F"},
+            {"type": "breach", "org": "Nowhere", "date": "2026-12-14", "title": "t", "source": "F"},
+            {"type": "breach", "org": "Old", "date": "2014-01-01", "title": "t", "url": "https://f/2", "source": "F"}]}, tf)
+    cur_ev, cur_bad = E.from_curated(tf.name, "2021-01-01")
+    if [e["org"] for e in cur_ev] != ["NASA"] or cur_bad != 1:
+        fails += 1
+        print(f"FAIL curated: {cur_ev} bad={cur_bad}")
+    # the repo's own curated file is valid
+    extra += 1
+    if E.from_curated(os.path.join(os.path.dirname(__file__), "..", "curated.json"), "2021-01-01")[1]:
+        fails += 1
+        print("FAIL pipeline/curated.json has invalid entries")
+    # agencies normalize to one display name and carry their other names to the page
+    extra += 1
+    if E.canon("Nasa", WATCH) != "NASA" or E.canon("Energy Department", WATCH) != "Department of Energy" \
+            or "energy department" not in E.aliases_of("Department of Energy", WATCH):
+        fails += 1
+        print("FAIL agency canon/aliases")
+    # recheck: saved events are held to today's rules
+    extra += 1
+    saved = [
+        {"type": "breach", "org": "Meta", "date": "2026-12-14", "url": "https://k/1", "source": "KTLA",
+         "title": "Facebook and Instagram outage was not a cyber attack, Meta says"},
+        {"type": "breach", "org": "Nasa", "date": "2026-12-14", "url": "https://t/1", "source": "The Telegraph",
+         "title": "Nasa hit by AI-powered cyberattack"},
+        {"type": "outage", "org": "GitHub", "date": "2026-12-07", "url": "https://s/1", "source": "GitHub status",
+         "title": "Disruption with GitHub Actions"},
+        {"type": "breach", "org": "USPTO", "date": "2026-12-14", "url": "https://f/1", "source": "Forbes",
+         "title": "AI-Assisted Hacks Hit NASA", "curated": True}]
+    rc = E.recheck(saved, WATCH)
+    if [(e["type"], e["org"]) for e in rc] != [("breach", "NASA"), ("outage", "GitHub"), ("breach", "USPTO")]:
+        fails += 1
+        print(f"FAIL recheck: {[(e['type'], e['org']) for e in rc]}")
     # aliases ride along so the page finds Meta events from "instagram"
     extra += 1
     if "instagram" not in E.aliases_of("Meta", WATCH) or E.aliases_of("Deloitte", WATCH):

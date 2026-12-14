@@ -52,6 +52,10 @@ form button{height:56px;padding:0 24px;border:0;background:#0b0b0b;color:#fff;fo
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
 .chips span{font-size:13px;border:1px solid currentColor;padding:3px 9px;opacity:.85}
 .small{font-size:13px;opacity:.7;margin-top:18px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px;margin-top:14px}
+.pick button{all:unset;cursor:pointer;border:1.5px solid currentColor;padding:10px 14px;min-height:44px;display:flex;flex-direction:column;gap:2px}
+.pick button:hover,.pick button:focus-visible{background:var(--mint);color:var(--onmint)}
+.pick small{font-size:13px;opacity:.75}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hr{min-height:420px}}
 </style>
 <header class="hero">
@@ -347,8 +351,11 @@ const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const hasPhrase=(text,p)=>new RegExp(`(?:^|\\s)${escRe(p)}(?:\\s|$)`).test(text);
 const hallOf=k=>HALL.find(h=>h[3].split(/,\s*/).some(p=>hasPhrase(k,p)));
 const match=(k,list)=>{const base=k.replace(/\.(com|net|org|io|co|gov|us)$/,'');return list.filter(b=>hasPhrase(b.a,k)||(base!==k&&hasPhrase(b.a,base)))};
+// Two-letter state codes expand, so "MD" searches Maryland.
+const STATES={al:'alabama',ak:'alaska',az:'arizona',ar:'arkansas',ca:'california',co:'colorado',ct:'connecticut',de:'delaware',fl:'florida',ga:'georgia',hi:'hawaii',id:'idaho',il:'illinois',in:'indiana',ia:'iowa',ks:'kansas',ky:'kentucky',la:'louisiana',me:'maine',md:'maryland',ma:'massachusetts',mi:'michigan',mn:'minnesota',ms:'mississippi',mo:'missouri',mt:'montana',ne:'nebraska',nv:'nevada',nh:'new hampshire',nj:'new jersey',nm:'new mexico',ny:'new york',nc:'north carolina',nd:'north dakota',oh:'ohio',ok:'oklahoma',or:'oregon',pa:'pennsylvania',ri:'rhode island',sc:'south carolina',sd:'south dakota',tn:'tennessee',tx:'texas',ut:'utah',vt:'vermont',va:'virginia',wa:'washington',wv:'west virginia',wi:'wisconsin',wy:'wyoming',dc:'district of columbia'};
+const key=q=>{const k=norm(q);return STATES[k]||k};
 function outBlock(q){
-  const k=norm(q);if(!k)return '';
+  const k=key(q);if(!k)return '';
   const h=hallOf(k);
   if(h)return `<div class="up"><div class="tag">Down status</div><b>${esc(h[4])}</b></div>`;
   const hs=match(k,OUT).sort((a,b)=>b.dt-a.dt);
@@ -356,19 +363,45 @@ function outBlock(q){
   const o=hs[0];
   return `<div class="up"><div class="tag">Down status</div><b>Up, for now. ${since(o.dt).toLocaleString()} days since it went down.</b><p>Last major outage ${fdate(o.dt)}${o.t?', '+esc(o.t):''}: ${esc(o.c)}${/[.!?]$/.test(o.c)?'':'.'}${hs.length>1?` ${hs.length} major outages on file.`:''}${o.u?` <a href="${esc(o.u)}" style="color:inherit">${esc(o.s||'Source')}</a>`:''}</p></div>`;
 }
-function render(q){render0(q);const ob=outBlock(q);if(ob)$('#v').insertAdjacentHTML('beforeend',ob)}
+function render(q){const r=render0(q);if(r&&r.pick)return;const ob=outBlock(q);if(ob)$('#v').insertAdjacentHTML('beforeend',ob)}
 
 function find(q){
-  const k=norm(q);if(!k)return null;
+  const k=key(q);if(!k)return null;
   const hall=hallOf(k);
   if(hall)return{hall};
-  const hits=match(k,DB);
-  return hits.length?{hits}:{none:k};
+  const hits=match(k,DB),outs=match(k,OUT);
+  // Vague: the words match several different orgs and none is named exactly that.
+  // Ask which one instead of blending them into one verdict.
+  const orgs=new Map();
+  for(const b of [...hits,...outs]){const n=b.n.toLowerCase(),d=b.dt?b.dt.getFullYear():b.y,p=orgs.get(n);if(!p||d>p.d)orgs.set(n,{n:b.n,d,down:!!b.dt&&!(p&&p.pw),pw:!b.dt||(p&&p.pw)})}
+  if(orgs.size>1&&!orgs.has(k))return{pick:[...orgs.values()].sort((a,b)=>b.d-a.d).slice(0,12),k};
+  // Exact: keep the org named that (or carrying it as an alias, like Facebook for meta) and
+  // list the longer names that merely contain the word as related links.
+  if(orgs.has(k)){
+    const mine=b=>b.n.toLowerCase()===k||hasPhrase(b.a.slice(b.n.length).trim(),k);
+    const related=[...orgs.values()].filter(o=>![...hits,...outs].some(b=>b.n===o.n&&mine(b))).map(o=>o.n);
+    const own=hits.filter(mine);
+    if(own.length)return{hits:own,related};
+    if(hits.length)return{hits,related:[]};
+    return{none:k,ment:[],related};
+  }
+  if(hits.length)return{hits};
+  // Nothing by name: incidents whose headline or reported scale mentions the words.
+  const ment=[...DB,...OUT].filter(b=>!b.own&&hasPhrase(((b.h||b.c||'')+' '+(b.sc||'')).toLowerCase().replace(/[^\w\s&'-]/g,' '),k));
+  return{none:k,ment};
 }
 
+const rel=names=>names&&names.length?`<div class="up"><div class="tag">Related names on file</div><div class="pick">${names.slice(0,8).map(n=>`<button type="button" data-q="${esc(n)}"><b>${esc(n)}</b></button>`).join('')}</div></div>`:'';
 function render0(q){
   const v=$('#v'),r=find(q);
-  if(!r)return;
+  if(!r)return r;
+  if(r.pick){
+    v.className='hr un';
+    v.innerHTML=`<div class="tag">${esc(r.k)}</div><div class="big" style="font-size:clamp(44px,6vw,80px)">Which one?</div>
+      <p class="quip">${r.pick.length} different names match. Pick one.</p>
+      <div class="pick">${r.pick.map(o=>`<button type="button" data-q="${esc(o.n)}"><b>${esc(o.n)}</b><small>${o.pw?'pwned':'went down'}, ${o.d}</small></button>`).join('')}</div>`;
+    return r;
+  }
   if(r.hall){
     const[n,s,t]=r.hall;
     v.className='hr un';
@@ -385,8 +418,10 @@ function render0(q){
       <div class="facts"><div><span>Incidents on file</span><b>${hs.length}</b></div><div><span>Latest</span><b>${f.y}</b></div><div><span>Reported records</span><b>${fmt(tot)}</b></div><div><span>Years since the first</span><b>${yrs}</b></div></div>
       <p class="quip">${esc(f.h)}${/[.!?]$/.test(f.h)?'':'.'} ${esc(PWQ[hash(f.n)%PWQ.length])}${f.u?` <a href="${esc(f.u)}" style="color:var(--mint)">${esc(f.s||'Source')}</a>`:''}</p>
       <div class="chips">${data.map(d=>`<span>${esc(d)}</span>`).join('')}</div>
-      ${hs.length>1?`<p class="small">Also: ${hs.slice(1).map(h=>esc(h.y+' '+h.h.toLowerCase())).join('; ')}</p>`:''}`;
-    return;
+      ${hs.find(h=>h.sc)?`<p class="small">One of ${esc(hs.find(h=>h.sc).sc)} hit in the same wave, as reported.</p>`:''}
+      ${hs.length>1?`<p class="small">Also: ${hs.slice(1).map(h=>esc(h.y+' '+h.h.toLowerCase())).join('; ')}</p>`:''}
+      ${rel(r.related)}`;
+    return r;
   }
   const h=hash(r.none),odds=40+h%55,ttp=3+(h>>>8)%900;
   v.className='hr un';
@@ -394,7 +429,10 @@ function render0(q){
     <p class="quip" style="font-size:22px;font-family:var(--head);font-weight:700;margin-bottom:12px">Yet.</p>
     <div class="facts"><div><span>Survival odds this year</span><b>${odds}%</b></div><div><span>Est. time to pwn</span><b>${ttp} days</b></div><div><span>Known incidents</span><b>0</b></div></div>
     <p class="quip">${esc(QUIPS[h%QUIPS.length])}</p>
-    <p class="small">Odds and time-to-pwn are invented from the name. "Not pwned" means not in this catalog.</p>`;
+    <p class="small">Odds and time-to-pwn are invented from the name. "Not pwned" means not in this catalog.</p>
+    ${rel(r.related)}
+    ${r.ment.length?`<div class="up"><div class="tag">Not by that name, but mentioned in</div><div class="pick">${r.ment.sort((a,b)=>(b.dt||new Date(b.y,0))-(a.dt||new Date(a.y,0))).slice(0,8).map(b=>`<button type="button" data-q="${esc(b.n)}"><b>${esc(b.n)}</b><small>${esc((b.h||b.c||'').slice(0,90))}</small></button>`).join('')}</div></div>`:''}`;
+  return r;
 }
 
 function check(q){$('#q').value=q;render(q);if(innerWidth<=820)$('#v').scrollIntoView({behavior:'smooth',block:'start'})}
@@ -402,6 +440,7 @@ function check(q){$('#q').value=q;render(q);if(innerWidth<=820)$('#v').scrollInt
 $('#tries').innerHTML=['LinkedIn','Cloudflare','AWS','Apple','a rock','my toaster'].map(t=>`<button type="button">${esc(t)}</button>`).join('');
 $('#tries').addEventListener('click',e=>{const b=e.target.closest('button');if(b)check(b.textContent)});
 $('#f').addEventListener('submit',e=>{e.preventDefault();render($('#q').value)});
+$('#v').addEventListener('click',e=>{const b=e.target.closest('.pick button');if(b)check(b.dataset.q)});
 
 function stats(){
   $('#tN').textContent=DB.length.toLocaleString();
@@ -453,8 +492,9 @@ const okUrl=u=>typeof u==='string'&&/^https?:\/\//.test(u);
       // Skip what the built-in catalog already has: the same org in the same year for a
       // breach, within a week for an outage, so CrowdStrike 2024 isn't on file twice.
       const same=b=>b.own&&(b.n.toLowerCase()===n.toLowerCase()||hasPhrase(b.a,n.toLowerCase()));
-      if(e.type==='breach'){if(DB.some(b=>same(b)&&b.y===+m[1]))continue;DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a,d:'',u,s});nb++}
-      else if(e.type==='outage'){const dt=new Date(+m[1],m[2]-1,+m[3]);if(OUT.some(o=>same(o)&&Math.abs(o.dt-dt)<=7*DAY))continue;OUT.push({n,dt,t:'',c:t||'Reported outage',a,u,s});no++}
+      const sc=String(e.scope||'').slice(0,80);
+      if(e.type==='breach'){if(DB.some(b=>same(b)&&b.y===+m[1]))continue;DB.push({n,y:+m[1],h:t||'Reported breach',r:+e.records||0,a,d:'',u,s,sc});nb++}
+      else if(e.type==='outage'){const dt=new Date(+m[1],m[2]-1,+m[3]);if(OUT.some(o=>same(o)&&Math.abs(o.dt-dt)<=7*DAY))continue;OUT.push({n,dt,t:'',c:t||'Reported outage',a,u,s,sc});no++}
     }
     srcLabel=`Built-in catalog plus ${nb} breach and ${no} outage events from the wire`;
     stats();

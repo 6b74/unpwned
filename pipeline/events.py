@@ -21,7 +21,7 @@ Stdlib only.
   python3 pipeline/events.py                                  # live sources
   python3 pipeline/events.py --brief path/to/brief.json --no-status --out /tmp/events.json
 """
-import argparse, hashlib, json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import argparse, hashlib, html, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -37,13 +37,13 @@ GNEWS = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
 # ---------------------------------------------------------------- classification
 BREACH = re.compile(
     r"\b(data breach(?:es)?|breach(?:ed|es)?|hack(?:ed|ers? (?:stole|steal|breach|hit|leak))|"
-    r"ransomware attack|cyber ?attack|stolen data|data (?:theft|leak)|"
+    r"(?:hacks|attacks) hits?|ransomware attacks?|cyber ?attacks?|cyber ?incidents?|security incidents?|stolen data|data (?:theft|leak)|"
     r"(?:data|records|details|info\w*) (?:stolen|exposed|leaked)|"
     r"exposed (?:data|records|database)|extortion|compromised (?:accounts|systems|network))\b", re.I)
 OUTAGE = re.compile(
     r"\b(outages?|(?:is|are|was|were|went|goes|still|appears? to be)(?: currently| now)? down|down\?|"
     r"service disruption|not working|down for (?:hours|users|millions|thousands|many|some)|"
-    r"back online after|global disruption|ground[- ]stops?|system(?:s|wide)? (?:failure|meltdown|issue)|"
+    r"back online after|global disruption|(?:go|goes|went|gone) dark|taken offline|ground[- ]stops?|system(?:s|wide)? (?:failure|meltdown|issue)|"
     r"technical (?:problem|issue|glitch|failure)|communications? (?:issue|failure|breakdown)|"
     r"equipment failure|(?:takes|took|knocks|knocked|brings|brought) (?:down|out|offline)|"
     r"knocks? \w+ offline)(?!\w)", re.I)
@@ -63,14 +63,19 @@ NOISE = re.compile(
     r"sponsored|explained|what is|rules? out|no evidence of|denies|stopped|thwart\w*|foil\w*|"
     r"blocked|zero-click|vulnerabilit\w*|CVE-\d{4}|proof[- ]of[- ]concept|"
     r"arrest\w*|extradit\w*|sentenc\w*|indict\w*|charged|pleads?|sanction\w*|takedown|"
-    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|"
+    r"seiz\w*|dismantl\w*|rumou?rs?|zero merit|hoax|no outage|falsely|warns? (?:of|about) (?:[\w-]+\s+){0,3}(?:attacks?|cyberattacks?|threats?|campaigns?|scams?|phishing|risks?)|"
     r"(?-i:FBI|DOJ) takes?|Europol|law enforcement|police (?:take|took))\b", re.I)
+
+NOT_AN_ATTACK = re.compile(r"(?i)\b(?:not|wasn't|was not|isn't|no sign of|no evidence of|rules? out)\s+"
+                           r"(?:a |an |caused by (?:a |an )?)?(?:cyber ?attack|hack|breach|attack)")
 
 def classify(title):
     """-> 'breach' | 'outage' | None"""
     if NOISE.search(title):
         return None
     b, o = BREACH.search(title), OUTAGE.search(title)
+    if b and NOT_AN_ATTACK.search(title):   # "outage was not a cyber attack": still an outage
+        b = None
     # A named tech cause outranks weather and power words: "Data center power outage hits
     # Cloudflare services" and "... Severe Weather for Azure Cloud Outage" are ours, a snow
     # ground stop is not.
@@ -83,7 +88,7 @@ def classify(title):
     return None
 
 # ---------------------------------------------------------------- victim name
-VERBS = (r"(?i:confirms|confirmed|discloses|disclosed|says|admits|reports|notifies|warns|"
+VERBS = (r"(?i:confirm|disclose|report|warn|investigate|suffer|say|confirms|confirmed|discloses|disclosed|says|admits|reports|notifies|warns|"
          r"investigates|investigating|probes|suffers|suffered|hit by|hacked|breached|recovers|"
          r"restores|restored|blames|links|sued|puts|detects|uncovers|restricts|patches|patched|"
          r"is experiencing|are experiencing|data breach|security breach|breach|cyberattack|"
@@ -113,6 +118,9 @@ PATTERNS = [
     # "1Password customer data stolen after ..."
     re.compile(rf"^(?P<o>{NAME}) (?:customer|user|employee|patient|student|member|player)s?'? "
                rf"(?:data|info\w*|records?|details|accounts?) (?:stolen|exposed|leaked|compromised)"),
+    # "Hackers steal data of 1.6 million SBC Medical Group customers"
+    re.compile(rf"\b(?i:steal|steals|stole|stolen) (?:\w+ ){{0,2}}(?i:data|records|information) (?i:of|from) "
+               rf"(?:[\d.,]+ (?i:million|thousand|billion) )?(?P<o>{NAME})"),
     # "3 Million People Hit by Acme Data Breach"
     re.compile(rf"\b(?i:hit by|impacted by|affected by) (?P<o>{NAME}) "
                rf"(?i:data breach|security breach|breach|cyberattack|ransomware attack)\b"),
@@ -135,9 +143,18 @@ NOT_ORG = {"hackers", "hacker", "ransomware", "threat", "threats", "data", "glob
            "live", "vendor", "provider", "it", "firm", "company", "bank", "attackers", "attack",
            "cyberattack", "ai", "government", "ios", "android", "windows", "linux", "macos",
            "downdetector", "down detector", "teams", "leader", "minister", "president", "official", "officials", "us", "u.s.", "uk", "eu",
-           "second", "third", "state", "federal"}
+           "second", "third", "state", "federal", "trump", "biden", "white house", "congress",
+           "senate", "president", "lawmakers", "governor",
+           # the outlet reporting it, as in "New York Times reports data breach at Acme"
+           "new york times", "reuters", "bloomberg", "associated press", "ap", "cnn", "nbc news",
+           "cbs news", "abc news", "bbc", "the guardian", "washington post", "wall street journal",
+           "wsj", "politico", "axios", "forbes", "techcrunch", "the verge", "wired",
+           "bleepingcomputer", "the record", "securityweek"}
 ATTACKER_WORD = re.compile(r"\b(?:group|gang|crew|hackers?|actors?|operators?|affiliates?|"
                            r"extortion|ransomware)\b", re.I)
+ATTACKER_NAME = re.compile(r"\b(?:(?:extortion|ransomware|hacking|hacker|threat|cybercrime|crime|"
+                           r"criminal)\s+(?:group|gang|crew|actors?)|hackers?|gangs?|crews?|actors?|"
+                           r"operators?|affiliates?|extortion)\b", re.I)
 DESCRIPTOR = re.compile(r"-(?:aided|powered|driven|linked|backed|based|nexus|aligned)$", re.I)
 # What a Title Case headline puts before the name: "Market Research Giant Ipsos",
 # "Plagiarism Checker Turnitin". Everything up to and including the role word goes.
@@ -146,7 +163,9 @@ ROLE = re.compile(r"^.*?\b(?:Giant|Maker|Firm|Checker|Administrator|Provider|Ope
                   r"\s+(?=[A-Z0-9]|[a-z]+[A-Z])")
 GENERIC_TAIL = re.compile(r"\b(?:Servers?|Systems?|Devices?|Networks?|People|Users|Customers|"
                           r"Individuals|Patients|Accounts|Websites?)$")
-QUANTITY = re.compile(r"(?i)(?:(?:over|nearly|about|almost|up to|more than)\b|\d[\d.,]*(?:\s|$))")  # not 1Password
+QUANTITY = re.compile(r"(?i)(?:(?:over|nearly|about|almost|up to|more than|at least|two|three|four|five|"
+                      r"six|seven|eight|nine|ten|dozens?|hundreds|several|multiple|many)\b|"
+                      r"\d[\d.,]*(?:\s|$))")  # "Five European Airlines" is a count; 1Password is a name
 # Nationality adjectives that lead a headline name ("Spanish LaLiga", "French bank BRED").
 DEMONYM = re.compile(
     r"^(?:American|Australian|Austrian|Belgian|Brazilian|British|Canadian|Chinese|Czech|Danish|"
@@ -164,7 +183,11 @@ def clean_org(o, actors):
     o = o.strip(" '\".,:;’“”")
     o = re.sub(r"(?:'s|’s)$", "", o)
     words = o.split()
+    if GAZ is None:
+        load_gazetteer()
     while words and words[0].lower() in LEAD_DROP:
+        if words[0].lower() == "new" and " ".join(words[:2]) in STATE_NAMES:   # New York, New Mexico
+            break
         words.pop(0)
     o = ROLE.sub("", " ".join(words))
     rest = DEMONYM.sub("", o).strip()
@@ -182,7 +205,7 @@ def clean_org(o, actors):
         return None
     if any(DESCRIPTOR.search(w) for w in o.split()):
         return None
-    if ATTACKER_WORD.search(o):
+    if ATTACKER_NAME.search(o):          # "Salesforce Extortion Group", not "SBC Medical Group"
         return None
     low = o.lower()
     for a in actors:                                    # the brief already named this attacker
@@ -199,6 +222,30 @@ LEAD_TAG = re.compile(r"^(?:(?:PSA|UPDATE|UPDATED|LIVE|BREAKING|WATCH|EXCLUSIVE)
 # A watchlist word that names something else: visa application portals are not Visa Inc.
 NOT_THE_SERVICE = re.compile(r"(?i)(?:applications?|appointments?|portal|processing|interviews?|"
                              r"office|cent(?:er|re)s?|bulletin|requirements?)\b")
+
+# "Texas, Maryland confirm cyber incidents", "Ryanair, easyJet and Wizz Air report outages":
+# a comma list of names in subject position is several victims, one event each.
+VICTIM_LIST = re.compile(rf"^(?P<o>{NAME}(?:, {NAME})+,? (?:and|&) {NAME}|{NAME}(?:, {NAME})+) "
+                         rf"(?:{VERBS})\b")
+
+def orgs_of(title, watch, actors=()):
+    """Every victim a headline names: a subject list splits into one org per name (with
+    aliases folded, so "Facebook, Instagram and WhatsApp" is just Meta); otherwise the one
+    org_of() finds."""
+    m = VICTIM_LIST.match(LEAD_TAG.sub("", title))
+    if m:
+        found = []
+        for part in re.split(r",\s*(?:and\s+|&\s+)?|\s+(?:and|&)\s+", m.group("o")):
+            o = clean_org(part, [a.lower() for a in actors])
+            if o:
+                o = canon(o, watch)
+                if o not in found:
+                    found.append(o)
+        if found:
+            return found
+    o = org_of(title, watch, actors)
+    return [o] if o else []
+
 
 def org_of(title, watch, actors=()):
     actors = [a.lower() for a in actors]
@@ -248,6 +295,10 @@ def canon(o, watch):
     for name, aliases in watch:
         if low in aliases:
             return name
+    if GAZ is None:
+        load_gazetteer()
+    if low in GAZ_NAMES:                 # "Nasa", "Energy Department" -> NASA, Department of Energy
+        return GAZ_NAMES[low]
     best, blen = o, 0
     for name, aliases in watch:
         for a in aliases:
@@ -264,7 +315,9 @@ def aliases_of(org, watch):
     for name, aliases in watch:
         if name == org:
             return [a for a in aliases if a != name.lower()]
-    return []
+    if GAZ is None:
+        load_gazetteer()
+    return sorted({a for a, n in GAZ_NAMES.items() if n == org and a != org.lower()})
 
 # ---------------------------------------------------------------- helpers
 def fetch_bytes(src, timeout=30, accept="*/*"):
@@ -308,8 +361,13 @@ def parse_feed(raw):
         src = (f["source"].text or "").strip() if "source" in f else ""
         if src and title.endswith(" - " + src):
             title = title[: -len(" - " + src)].rstrip()
+        summary = ""
+        for k in ("description", "summary", "content"):
+            if k in f and (f[k].text or "").strip():
+                summary = clean_title(html.unescape(f[k].text))[:800]
+                break
         if title and link:
-            out.append({"title": title, "url": link, "date": date, "source": src})
+            out.append({"title": title, "url": link, "date": date, "source": src, "summary": summary})
     return out
 
 
@@ -343,6 +401,142 @@ def load_watch(path):
             for k, v in w.items() if not k.startswith("_")]
 
 # ---------------------------------------------------------------- sources
+# ---------------------------------------------------------------- campaigns
+# Campaign stories name their victims in the text, not the headline, and report a count
+# for the rest ("at least 17 states"). Victims come from a fixed list of US states and
+# federal agencies (gazetteer.json) so a stray capitalized word never becomes one.
+GOV_NOUN = (r"(?:Workforce|Department|Dept\.?|Agency|Commission|Board|Office|Division|government|"
+            r"unemployment|Medicaid|DMV|courts?|Health|Labor|Environment\w*|Employment|"
+            r"Revenue|Treasury|Attorney General|Secretary of State|state government)")
+VICTIM_CUE_TEXT = re.compile(r"\b(?:hit|breach\w*|hack\w*|compromis\w*|attack\w*|incident|outages?|"
+                             r"offline|affected|impacted|targeted|stolen|exposed|disrupt\w*|"
+                             r"ransomware|went dark|go dark|down)\b", re.I)
+NOT_VICTIM_AFTER = re.compile(r"^(?:'s|\u2019s)?\s*(?:\w+\s+){0,2}(?:has |have |had )?(?:opened|launched|"
+                              r"probe\w*|investigat\w*|coordinat\w*|told|said|says|warn\w*|urg\w*|"
+                              r"issued|announc\w*|charged|is working|are working|helping|assist\w*|"
+                              r"advis\w*|recommend\w*)\b", re.I)
+SCOPE = re.compile(r"\b(?:(at least|nearly|more than|over|some|about|almost|roughly)\s+)?"
+                   r"(\d{1,5}|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
+                   r"dozens of|hundreds of|thousands of)\s+(?:other\s+)?"
+                   r"((?:(?:federal|state|local|government|u\.s\.|us|european|health|financial|"
+                   r"public)\s+){0,2}(?:states|agencies|organizations|organisations|companies|"
+                   r"customers|hospitals|universities|airlines|banks|cities|counties|"
+                   r"school districts|governments|government agencies|municipalities|"
+                   r"law firms|retailers|utilities|victims))\b", re.I)
+GAZ = None
+STATE_NAMES = set()
+GAZ_NAMES = {}       # lowercase way of writing it -> display name, for agencies
+
+def load_gazetteer(path=None):
+    global GAZ
+    p = Path(path or ROOT / "pipeline" / "gazetteer.json")
+    g = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"us_states": [], "agencies": {}}
+    states = sorted(g.get("us_states", []), key=len, reverse=True)
+    STATE_NAMES.clear()
+    STATE_NAMES.update(states)
+    GAZ_NAMES.clear()
+    for k, v in g.get("agencies", {}).items():
+        for n in [k, *v]:
+            GAZ_NAMES[n.lower()] = k
+    ag = sorted(((k, n) for k, v in g.get("agencies", {}).items() for n in v), key=lambda x: -len(x[1]))
+    GAZ = {
+        "state": re.compile(r"(?<![\w.])(" + "|".join(map(re.escape, states)) + r")(?![\w-])") if states else None,
+        "agency": [(k, re.compile(rf"(?<![\w-]){re.escape(n)}(?![\w-])")) for k, n in ag],
+    }
+    return GAZ
+
+
+# What sits right before an agency name when the story isn't calling it a victim: the
+# regulator a company filed with, the networks something defends, or a state's own
+# department ("The state's Department of Education" is Florida's, not the federal one).
+NOT_VICTIM_BEFORE = re.compile(r"(?:filing with|filed with|filings? to|told|notified|reported to|according to|"
+                               r"defends?|protects?|coordinates?|on behalf of|working with|"
+                               r"state['\u2019]s|county['\u2019]s|city['\u2019]s)\s+(?:the\s+)?(?:U\.?S\.?\s+)?$", re.I)
+
+def gov_victims(text):
+    """US states and federal agencies a story names as hit. Each mention must sit in a
+    sentence with a victim cue and must not be the investigator ("the Labor Department has
+    opened a probe"). A state needs a government noun or a confirming verb right after it
+    ("Texas Workforce Commission", "Maryland confirms"), so "New York Times" and
+    "Texas-based" never count."""
+    if GAZ is None:
+        load_gazetteer()
+    found = []
+    # "U.S." and friends end in a period but don't end the sentence: "a filing with the U.S.
+    # Securities and Exchange Commission" has to stay one sentence for the context checks.
+    text = re.sub(r"\b([A-Z])\.([A-Z])\.", r"\1\2", text or "")
+    for sent in re.split(r"(?<=[.!?])\s+|\n+", text):
+        if not VICTIM_CUE_TEXT.search(sent) or NOISE.search(sent):
+            continue
+        hits = []
+        for name, rx in GAZ["agency"]:
+            for m in rx.finditer(sent):
+                hits.append((m.start(), m.end(), name, "agency"))
+        if GAZ["state"]:
+            for m in GAZ["state"].finditer(sent):
+                after = sent[m.end():]
+                if re.match(rf"(?:'s|\u2019s)?\s+(?:{GOV_NOUN})\b", after, re.I) or \
+                   re.match(r",?\s+(?:and\s+\w+\s+)?(?:confirm|confirms|confirmed|says|said|disclos\w*|report\w*|"
+                            r"admit\w*)\b", after) or re.match(r",\s*[A-Z]", after):
+                    hits.append((m.start(), m.end(), m.group(1), "state"))
+        for start, end, name, kind in sorted(hits):
+            if NOT_VICTIM_AFTER.match(sent[end:]) or NOT_VICTIM_BEFORE.search(sent[:start]):
+                continue
+            # a federal-sounding name right after a state name is that state's own agency
+            if kind == "agency" and GAZ["state"] and re.search(
+                    r"(?:" + GAZ["state"].pattern + r")(?:['\u2019]s)?\s+$", sent[:start]):
+                continue
+            # an agency inside a longer state name already counted ("Mississippi department
+            # of health" is Mississippi, not the federal Department of Health)
+            if kind == "agency" and any(h[3] == "state" and h[1] <= start <= h[1] + 3 for h in hits):
+                continue
+            if name not in found:
+                found.append(name)
+    return found
+
+
+def scope_of(*texts):
+    """The scale a story reports, in its own words: "at least 17 states"."""
+    for t in texts:
+        m = SCOPE.search(t or "")
+        if m:
+            return " ".join(x for x in (m.group(1), m.group(2), m.group(3)) if x).lower()
+    return ""
+
+
+def victims_of(title, summary, watch, actors=()):
+    """Headline victims first, then public-sector victims named in the text."""
+    out = list(orgs_of(title, watch, actors))
+    for v in gov_victims(title + ". " + (summary or "")):
+        v = canon(v, watch)
+        if v not in out:
+            out.append(v)
+    return out
+
+
+def from_curated(path, cutoff):
+    """Hand-kept incidents for victims a source names only in its body. Every entry needs
+    a type, org, date and an https source link; anything else is reported, not guessed."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    out, bad = [], 0
+    for c in data.get("incidents", []):
+        ok = (c.get("type") in ("breach", "outage") and c.get("org") and
+              re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(c.get("date", ""))) and
+              str(c.get("url", "")).startswith("https://") and c.get("source"))
+        if not ok:
+            bad += 1
+            continue
+        if c["date"] < cutoff:
+            continue
+        e = {k: c[k] for k in ("type", "org", "date", "title", "url", "source") if c.get(k)}
+        e["curated"] = True
+        e.setdefault("title", f"{c['org']} named in reporting")
+        if c.get("scope"):
+            e["scope"] = str(c["scope"])[:80]
+        out.append(e)
+    return out, bad
+
+
 def from_brief(brief, watch):
     items = brief.get("items", []) if isinstance(brief, dict) else []
     names = {}
@@ -358,13 +552,18 @@ def from_brief(brief, watch):
         actors = []
         for aid, hits in (m.get("actors") or {}).items():
             actors += list(hits or []) + names.get(aid, [])
-        org = org_of(title, watch, actors)
         url = str(it.get("url") or "")
-        if not org or not url.startswith(("https://", "http://")):
+        if not url.startswith(("https://", "http://")):
             continue
         d = parse_date(it.get("published")) or parse_date(it.get("first_seen")) or NOW
-        out.append({"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
-                    "url": url, "source": it.get("source") or ""})
+        snippet = clean_title(it.get("snippet") or "")
+        scope = scope_of(title, snippet)
+        for org in victims_of(title, snippet, watch, actors):
+            e = {"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
+                 "url": url, "source": it.get("source") or ""}
+            if scope:
+                e["scope"] = scope
+            out.append(e)
     return out
 
 
@@ -425,21 +624,24 @@ def from_headlines(items, watch, cutoff, only_org=None, only_type=None):
         kind = classify(title)
         if not kind or (only_type and kind != only_type):
             continue
-        org = org_of(title, watch)
-        if not org or (only_org and org != only_org):
-            continue
         url = str(it.get("url") or "")
         d = it.get("date") or NOW
         if not url.startswith(("https://", "http://")) or d.date().isoformat() < cutoff:
             continue
-        e = {"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
-             "url": url, "source": it.get("source") or ""}
-        if kind == "outage":
-            if org not in names:
-                e["_need"] = CORROBORATE
-            elif re.search(r"(?i)\bdown\?", title):
-                e["_need"] = QUESTION_FLOOR
-        out.append(e)
+        scope = scope_of(title, it.get("summary"))
+        for org in victims_of(title, it.get("summary"), watch):
+            if only_org and org != only_org:
+                continue
+            e = {"type": kind, "org": org, "date": d.date().isoformat(), "title": title,
+                 "url": url, "source": it.get("source") or ""}
+            if scope:
+                e["scope"] = scope
+            if kind == "outage":
+                if org not in names:
+                    e["_need"] = CORROBORATE
+                elif re.search(r"(?i)\bdown\?", title):
+                    e["_need"] = QUESTION_FLOOR
+            out.append(e)
     return out
 
 
@@ -580,6 +782,10 @@ def merge(old, new, cutoff):
             cur.update(date=e["date"], title=e["title"], url=e["url"], source=e["source"])
         if e.get("records") and not cur.get("records"):
             cur["records"] = e["records"]
+        if e.get("scope") and not cur.get("scope"):
+            cur["scope"] = e["scope"]
+        if e.get("curated"):
+            cur["curated"] = True
     events = sorted(seen.values(), key=lambda e: (e["date"], e["org"].lower()), reverse=True)
     for e in events:
         e["src"] = sorted(e["src"])[:50]
@@ -587,6 +793,26 @@ def merge(old, new, cutoff):
         if not e["_need"]:
             e.pop("_need")
     return events
+
+def from_feed_text(e):
+    """Was this saved event read off a headline (and so re-checkable), rather than a status
+    page, Google Cloud, HIBP or the curated file?"""
+    src = str(e.get("source") or "")
+    return not (src.endswith(" status") or src == "Have I Been Pwned" or e.get("curated"))
+
+
+def recheck(old, watch):
+    """Hold saved events to today's rules: names are re-normalized ("Nasa" becomes NASA),
+    and an event read off a headline is dropped when the headline no longer classifies as
+    that type ("outage was not a cyber attack" is not a breach). Status pages, HIBP and
+    curated entries aren't headline guesses and are kept as they are."""
+    out = []
+    for e in old:
+        e = dict(e, org=canon(e.get("org", ""), watch))
+        if from_feed_text(e) and classify(e.get("title", "")) != e.get("type"):
+            continue
+        out.append(e)
+    return out
 
 # ---------------------------------------------------------------- main
 def main(argv=None):
@@ -598,6 +824,7 @@ def main(argv=None):
     ap.add_argument("--news", default=str(ROOT / "pipeline" / "news_feeds.json"))
     ap.add_argument("--no-news", action="store_true")
     ap.add_argument("--no-gcp", action="store_true")
+    ap.add_argument("--curated", default=str(ROOT / "pipeline" / "curated.json"))
     ap.add_argument("--backfill-since", metavar="YYYY", help="one-time outage history from news")
     ap.add_argument("--watch", default=str(ROOT / "pipeline" / "watchlist.json"))
     ap.add_argument("--out", default=str(ROOT / "site" / "data" / "events.json"))
@@ -650,6 +877,17 @@ def main(argv=None):
         except Exception as e:
             health.append({"name": "backfill", "state": "fail", "why": str(e)[:160]})
 
+    if Path(a.curated).exists():
+        try:
+            got, bad = from_curated(a.curated, cutoff)
+            new += got
+            h = {"name": "curated", "state": "ok", "count": len(got)}
+            if bad:
+                h["why"] = f"{bad} entries skipped: need type, org, YYYY-MM-DD date, https url, source"
+            health.append(h)
+        except Exception as e:
+            health.append({"name": "curated", "state": "fail", "why": f"{type(e).__name__}: {e}"[:160]})
+
     if a.hibp:
         try:
             got = from_hibp(cutoff)
@@ -666,6 +904,7 @@ def main(argv=None):
             old = json.loads(out.read_text(encoding="utf-8")).get("events", [])
         except (ValueError, AttributeError):
             old = []
+    old = recheck(old, watch)
     if not new and not any(h["state"] == "ok" for h in health):
         print("every source failed; keeping the existing events file", file=sys.stderr)
         events = merge(old, [], cutoff)
