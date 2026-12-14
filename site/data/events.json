@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:16:14+00:00",
+ "updated": "2026-12-14T23:17:01+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -466,10 +466,10 @@
    "sources": 33,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -500,15 +500,16 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW9SUVhSczVNekN3MHAxMFU0TjFYMVFWaVBjckpPYmdoVDdFQ3NfNmRpbUI1S2hmVGdoVkk0TUxCYkNCd29KdFB2VHVMbElfUmpYMGs0NW9oc3RrWHE1RnlfNmxETENzdURrLUFYVjhXeU5qSDhHTFktQS1fUWMwVHM2aXBmRzdYTk84QWxSQXg0RWdLOF9iSDhQa2F3TkxFRnNKWG1IX3l3c1BGbkpmdXdQZ0pkdw?oc=5",
    "source": "USA Today",
    "src": [
-    "7db941c8"
+    "7db941c8",
+    "a000c5b2"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -3678,10 +3679,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
