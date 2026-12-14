@@ -1,6 +1,6 @@
 # What hasn't been pwned - scheduled build, no server.
 # Every 6 hours, 30 minutes after TONK INTEL's own build (17 past), so the brief is fresh:
-# read intel.6b74.dev/data/brief.json plus the status pages and HIBP, merge into
+# read intel.6b74.dev/data/brief.json, news feeds, status pages and HIBP, merge into
 # site/data/events.json, commit it, publish site/ to GitHub Pages.
 # Also runs when code reaches main. The bot's own commits use GITHUB_TOKEN, which never
 # starts a run, and site/data is excluded anyway.
@@ -15,7 +15,12 @@ on:
       - "pipeline/**"
       - ".github/workflows/events.yml"
       - "!site/data/**"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      backfill_since:
+        description: "One-time outage history from news, starting this year (YYYY). Leave empty for a normal run."
+        required: false
+        default: ""
 permissions:
   contents: write
   pages: write
@@ -26,14 +31,18 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-slim
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
       - name: Tests
         run: for t in pipeline/tests/test_*.py; do python3 "$t" || exit 1; done
+      # The input reaches the shell only as an environment variable, never pasted into the
+      # script, and events.py rejects anything that isn't a year.
       - name: Build events
-        run: python3 pipeline/events.py --hibp
+        env:
+          BACKFILL: ${{ inputs.backfill_since }}
+        run: python3 pipeline/events.py --hibp ${BACKFILL:+--backfill-since "$BACKFILL"}
       - name: Commit events
         run: |
           git config user.name "intel-bot"

@@ -1,31 +1,160 @@
 {
- "AWS": ["amazon web services", "aws", "us-east-1"],
- "Microsoft": ["microsoft", "azure", "microsoft 365", "outlook", "teams"],
- "Google": ["google", "gmail", "google cloud", "youtube"],
- "Cloudflare": ["cloudflare"],
- "Meta": ["meta", "facebook", "instagram", "whatsapp"],
- "Apple": ["apple", "icloud"],
- "CrowdStrike": ["crowdstrike"],
- "Okta": ["okta"],
- "Salesforce": ["salesforce"],
- "Oracle": ["oracle"],
- "GitHub": ["github"],
- "Slack": ["slack"],
- "Discord": ["discord"],
- "X": ["x.com", "twitter"],
- "ChatGPT": ["chatgpt", "openai"],
- "Claude": ["claude", "anthropic"],
- "AT&T": ["at&t"],
- "Verizon": ["verizon"],
- "T-Mobile": ["t-mobile"],
- "Starlink": ["starlink"],
- "PlayStation Network": ["playstation network", "psn"],
- "Xbox": ["xbox live"],
- "Steam": ["steam"],
- "Spotify": ["spotify"],
- "Zoom": ["zoom"],
- "Ticketmaster": ["ticketmaster"],
- "Fortinet": ["fortinet", "fortigate"],
- "Ivanti": ["ivanti"],
- "Palo Alto Networks": ["palo alto networks"]
+ "_comment": "Services the outage side tracks. Key = display name, list = other names headlines use. A name only counts when it is the headline's subject. Outages from broad news feeds and the backfill count only for these.",
+ "AWS": [
+  "amazon web services",
+  "aws",
+  "us-east-1"
+ ],
+ "Microsoft": [
+  "microsoft",
+  "azure",
+  "microsoft 365",
+  "office 365",
+  "outlook",
+  "teams",
+  "microsoft teams"
+ ],
+ "Google": [
+  "google",
+  "gmail",
+  "google search",
+  "google drive"
+ ],
+ "Google Cloud": [
+  "google cloud",
+  "gcp"
+ ],
+ "YouTube": [
+  "youtube"
+ ],
+ "Cloudflare": [
+  "cloudflare"
+ ],
+ "Meta": [
+  "meta",
+  "facebook",
+  "instagram",
+  "whatsapp",
+  "messenger",
+  "threads",
+  "facebook messenger"
+ ],
+ "Apple": [
+  "apple",
+  "icloud",
+  "imessage",
+  "app store",
+  "apple music"
+ ],
+ "CrowdStrike": [
+  "crowdstrike"
+ ],
+ "Okta": [
+  "okta"
+ ],
+ "Salesforce": [
+  "salesforce"
+ ],
+ "Slack": [
+  "slack"
+ ],
+ "GitHub": [
+  "github"
+ ],
+ "Discord": [
+  "discord"
+ ],
+ "X": [
+  "x.com",
+  "twitter"
+ ],
+ "ChatGPT": [
+  "chatgpt",
+  "openai"
+ ],
+ "Claude": [
+  "claude",
+  "anthropic"
+ ],
+ "Reddit": [
+  "reddit"
+ ],
+ "TikTok": [
+  "tiktok"
+ ],
+ "Snapchat": [
+  "snapchat"
+ ],
+ "Netflix": [
+  "netflix"
+ ],
+ "Spotify": [
+  "spotify"
+ ],
+ "Twitch": [
+  "twitch"
+ ],
+ "Roblox": [
+  "roblox"
+ ],
+ "Fortnite": [
+  "fortnite",
+  "epic games"
+ ],
+ "PlayStation Network": [
+  "playstation network",
+  "psn",
+  "playstation"
+ ],
+ "Xbox": [
+  "xbox live",
+  "xbox"
+ ],
+ "Steam": [
+  "steam"
+ ],
+ "Zoom": [
+  "zoom"
+ ],
+ "AT&T": [
+  "at&t"
+ ],
+ "Verizon": [
+  "verizon"
+ ],
+ "T-Mobile": [
+  "t-mobile"
+ ],
+ "Comcast": [
+  "comcast",
+  "xfinity"
+ ],
+ "Spectrum": [
+  "spectrum",
+  "charter"
+ ],
+ "Starlink": [
+  "starlink"
+ ],
+ "PayPal": [
+  "paypal",
+  "venmo"
+ ],
+ "Cash App": [
+  "cash app",
+  "square"
+ ],
+ "Ticketmaster": [
+  "ticketmaster"
+ ],
+ "Fortinet": [
+  "fortinet",
+  "fortigate"
+ ],
+ "Ivanti": [
+  "ivanti"
+ ],
+ "Palo Alto Networks": [
+  "palo alto networks"
+ ]
 }
