@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:26:52+00:00",
+ "updated": "2026-12-14T23:27:33+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 54
+   "count": 52
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 50
+   "count": 52
   },
   {
    "name": "The Verge",
@@ -232,6 +232,18 @@
     "5622f62a",
     "d2e237d7"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Palo Alto Networks CEO",
+   "date": "2026-12-14",
+   "title": "Palo Alto Networks CEO says AI attacks have his 300-plus cyber incident team working 80-hour weeks",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPekZmazZBY0h4cFBUTHNreVNoa1lLaVFBcWlxalJIeUF1QWZlWGs4UW5PRUI3V0stMlp0aGFaQkFqcHFMQTg5cFhtZEZYdFNLQ2g0UF9vSUZ5V0dYNVNPNnJfQ2s1azhKdjdIQmphQks3UVFaXy1GcXlkQnAxS2NvMlViR2hQNGdLQVM4YUVkSUh2Qm9IU3FjRlY2QVFqTzk4NUVzNmVaa2lBcDlLZUpTTTVwdjk1ZEJmSmF1TEVndUJJUXlHVHl3YUV5NkswWXZtT3NnT2QzQ1VteWFlLUQwY1pydnNhQklDTl9WTkpDQkN5c0w3Y0FEZjdkVl91bHJuREtKZV9R?oc=5",
+   "source": "Fortune",
+   "src": [
+    "e628da55"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -420,10 +432,10 @@
    "sources": 33,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -460,10 +472,10 @@
    "sources": 2,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -1322,10 +1334,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
    "source": "Have I Been Pwned",
    "records": 711462,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -2317,10 +2329,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
    "source": "Have I Been Pwned",
    "records": 273905108,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -2550,10 +2562,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Chess2026",
    "source": "Have I Been Pwned",
    "records": 4653212,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -3611,10 +3623,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -3860,10 +3872,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#MyVidster2025",
    "source": "Have I Been Pwned",
    "records": 3864364,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -3977,10 +3989,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2025",
    "source": "Have I Been Pwned",
    "records": 672247,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -5132,10 +5144,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Zacks2024",
    "source": "Have I Been Pwned",
    "records": 11994223,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -5171,10 +5183,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#mSpy2024",
    "source": "Have I Been Pwned",
    "records": 2394179,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -5769,10 +5781,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Chess",
    "source": "Have I Been Pwned",
    "records": 1274077,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -6419,10 +6431,10 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Abandonia2022",
    "source": "Have I Been Pwned",
    "records": 919790,
-   "sources": 1,
    "src": [
     "437b8e6b"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
