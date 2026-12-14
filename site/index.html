@@ -378,11 +378,12 @@ function find(q){
   // Exact: keep the org named that (or carrying it as an alias, like Facebook for meta) and
   // list the longer names that merely contain the word as related links.
   if(orgs.has(k)){
-    const mine=b=>b.n.toLowerCase()===k||hasPhrase(b.a.slice(b.n.length).trim(),k);
+    const mine=b=>b.n.toLowerCase()===k||hasPhrase(b.a.slice(b.n.toLowerCase().length).trim(),k);
     const related=[...orgs.values()].filter(o=>![...hits,...outs].some(b=>b.n===o.n&&mine(b))).map(o=>o.n);
     const own=hits.filter(mine);
+    // No breach under the exact name (only an outage, say): "Not pwned" for that org, never
+    // another org's breach that happens to contain the words.
     if(own.length)return{hits:own,related};
-    if(hits.length)return{hits,related:[]};
     return{none:k,ment:[],related};
   }
   if(hits.length)return{hits};

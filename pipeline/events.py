@@ -299,6 +299,9 @@ def canon(o, watch):
         load_gazetteer()
     if low in GAZ_NAMES:                 # "Nasa", "Energy Department" -> NASA, Department of Energy
         return GAZ_NAMES[low]
+    st = state_agency(o)                 # "Mississippi Department of Health" -> Mississippi
+    if st:
+        return st
     best, blen = o, 0
     for name, aliases in watch:
         for a in aliases:
@@ -495,6 +498,25 @@ def gov_victims(text):
     return found
 
 
+# A state's own agency files under the state, the same way gov_victims() reads it, so
+# "Mississippi Department of Health" from the curated file and "Mississippi" from a snippet
+# are one org and merge. Narrower than GOV_NOUN: "Maine Health" (a hospital system) and
+# "Washington Post" stay themselves.
+STATE_AGENCY_NOUN = re.compile(r"^(?:['\u2019]s\s+)?(?:Department|Dept\.?|Agency|Commission|Board|Office|Division|"
+                               r"Workforce|government|Environment\w*|Medicaid|DMV|unemployment|Employment|"
+                               r"Revenue|Attorney General|Secretary of State)\b", re.I)
+
+def state_agency(o):
+    if GAZ is None:
+        load_gazetteer()
+    if not GAZ["state"]:
+        return None
+    m = GAZ["state"].match(o.strip())
+    if m and STATE_AGENCY_NOUN.match(o.strip()[m.end():].lstrip()):
+        return m.group(1)
+    return None
+
+
 def scope_of(*texts):
     """The scale a story reports, in its own words: "at least 17 states"."""
     for t in texts:
@@ -514,7 +536,7 @@ def victims_of(title, summary, watch, actors=()):
     return out
 
 
-def from_curated(path, cutoff):
+def from_curated(path, cutoff, watch=()):
     """Hand-kept incidents for victims a source names only in its body. Every entry needs
     a type, org, date and an https source link; anything else is reported, not guessed."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -529,6 +551,7 @@ def from_curated(path, cutoff):
         if c["date"] < cutoff:
             continue
         e = {k: c[k] for k in ("type", "org", "date", "title", "url", "source") if c.get(k)}
+        e["org"] = canon(e["org"], watch)    # canonical name and aliases from the first run
         e["curated"] = True
         e.setdefault("title", f"{c['org']} named in reporting")
         if c.get("scope"):
@@ -879,7 +902,7 @@ def main(argv=None):
 
     if Path(a.curated).exists():
         try:
-            got, bad = from_curated(a.curated, cutoff)
+            got, bad = from_curated(a.curated, cutoff, watch)
             new += got
             h = {"name": "curated", "state": "ok", "count": len(got)}
             if bad:
