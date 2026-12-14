@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:17:01+00:00",
+ "updated": "2026-12-14T23:26:52+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 53
+   "count": 54
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 57
+   "count": 50
   },
   {
    "name": "The Verge",
@@ -103,6 +103,19 @@
   },
   {
    "type": "breach",
+   "org": "Utah",
+   "date": "2026-12-14",
+   "title": "Multistate outage hits Utah’s state employee payroll system after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2NaQU8zenQ0dzQ2Y1loZmpQM1MtM3l4MHVTWVFoemhiZzBtSnRUREx3MHVyVDR5ZTZzcW94d2w2a3FDekVkWVlEVGdSOWxXOGVscFBLcGVxbk91V3l0ejFaLWw5NjB1UnExQlNnR0VaSlF2ZWtQTk43djlfLW50SUZfREE0bkVwLUhUaGI5MWxjT0h3UFE4Y2Zn?oc=5",
+   "source": "Utah News Dispatch",
+   "src": [
+    "a69f082b",
+    "c24a8aa5"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "USPTO",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
@@ -145,42 +158,6 @@
   },
   {
    "type": "breach",
-   "org": "U.K. Leader",
-   "date": "2026-12-14",
-   "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
-   "source": "The New York Times",
-   "sources": 1,
-   "src": [
-    "d611c844"
-   ]
-  },
-  {
-   "type": "breach",
-   "org": "U.K. Accuses Russia of",
-   "date": "2026-12-14",
-   "title": "U.K. Accuses Russia of Cyberattack Against Energy Sector",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzQzaUZXb0l6cGFzSEdiX3EyQVMya1lKRzBDRWFXNVJNd1hMZVVpcTJGb0lVYjhXY081SjAyY0tLZkVYUmNDVmItVW56Uk04UzBENURmdEEzVDlSWllzRk1KTm9rM25TenlmQzlLM0FCcUtWTFYwZm5YbG04c1FsakRxTjZzdEVyUVF1bkctTjdrZi1rZ21oemF1MFd5UQ?oc=5",
-   "source": "WSJ",
-   "sources": 1,
-   "src": [
-    "c861d37b"
-   ]
-  },
-  {
-   "type": "breach",
-   "org": "TipTales Corporation Issues Notice of",
-   "date": "2026-12-14",
-   "title": "TipTales Corporation Issues Notice of Data Breach",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd2l2ZTVadW82UXlHSnlvT3YyMzdvSjFWaDZCeWRfNzdJYkNSc1RId0xzc2laQWJYYWxXR0E0ck90dGhPakt3Z3pIekY0MXlwUmZacmxSNmFDZW5Ya1JGWVJHMlhSUE8td0RGU1B2eHlNQzBNX3BTOGQtMjlLMEFaeER5T3lzaXFqSTQ0dE10a0pCUGJZSk5CeXdLOTdySndXR05WT1c4MEloTVR6ZjdWbVdUM1RJMk90VWRDeGlUSlJQcWpWSmlESmlLYnRMaXNOTk00ZktB?oc=5",
-   "source": "The Bakersfield Californian",
-   "sources": 1,
-   "src": [
-    "c40686fd"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "TipTales Corporation",
    "date": "2026-12-14",
    "title": "TipTales Corporation Issues Notice of Data Breach",
@@ -200,18 +177,6 @@
    "source": "FOX 7 Austin",
    "src": [
     "8ab50c12"
-   ],
-   "sources": 1
-  },
-  {
-   "type": "breach",
-   "org": "Swedish Industrial Group Atlas Copco",
-   "date": "2026-12-14",
-   "title": "Swedish Industrial Group Atlas Copco Hit by Ongoing Cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1huamJWRVBhMEZJYUVydkc4eTZKYmpOYlBmMXhfeHVaVUFqZ1o0WkEzU2lxRmJEX0tHWHJEb2N3SFRwSFJrS2dKRlpwTUNkakhRdmVoUjZwTUNfWWtqUnNUbFJsWjBadlhDUWlfWFhpaHF4T0w0bDktZEpiS3daRXkwb3J5SkJLajV1dUl5NW1seVhYZm5ZUGp6Uk5Qa1FCSkMtSE9hQnNKdk01N3AwbllESUw?oc=5",
-   "source": "Bloomberg.com",
-   "src": [
-    "b1166d62"
    ],
    "sources": 1
   },
@@ -270,18 +235,6 @@
   },
   {
    "type": "breach",
-   "org": "Ongoing",
-   "date": "2026-12-14",
-   "title": "Swedish Industrial Group Atlas Copco Hit by Ongoing Cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1huamJWRVBhMEZJYUVydkc4eTZKYmpOYlBmMXhfeHVaVUFqZ1o0WkEzU2lxRmJEX0tHWHJEb2N3SFRwSFJrS2dKRlpwTUNkakhRdmVoUjZwTUNfWWtqUnNUbFJsWjBadlhDUWlfWFhpaHF4T0w0bDktZEpiS3daRXkwb3J5SkJLajV1dUl5NW1seVhYZm5ZUGp6Uk5Qa1FCSkMtSE9hQnNKdk01N3AwbllESUw?oc=5",
-   "source": "Bloomberg.com",
-   "sources": 1,
-   "src": [
-    "b1166d62"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "Oak Ridge National Laboratory",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
@@ -327,6 +280,19 @@
   },
   {
    "type": "breach",
+   "org": "New Look",
+   "date": "2026-12-14",
+   "title": "New Look Cyber Incident: Can Retail Contain the Damage?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX081WU9FSDN1SGd6Q0Nlb2ZpdG8teDhpbkpwaWwtVE9ZV2poa0FadkFhSHlIQ2VyalFFaTlzUi1STmhqVTNLekM4SGduQXlSOUEzZHN2UDFLbWJNcjZUQ0NHcm1rM1haUmZyOXVYQmZxV19zWjNuTzVOR0ZoU3d2QzVsUTJyN0UyNmw5Wg?oc=5",
+   "source": "Cyber Magazine",
+   "src": [
+    "a050b7ae",
+    "bba69638"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Nevada National Security Site",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
@@ -341,15 +307,15 @@
   },
   {
    "type": "breach",
-   "org": "Nestlé Employee Sues Over",
+   "org": "Nestlé",
    "date": "2026-12-14",
    "title": "Nestlé Employee Sues Over Data Breach of One Million Records",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcTZhUzEybTN0MWNIV0JmeDdMRVJHOVhUM2Q2eDl1cURCYlh5WWpvLWpva0ZHQ3RFRGJCbTBSc3pQNUt0ZHNWbzZLcG1KZTE0TkhNQml0cFctVFl2TUdXREt2aF9INGM1Z29xTkluM3lSSU5BMW1lRkRfTl9pZW8zSXltV2JPSlYzYUtiTGFHenpkekYyZXhlOVF4VW1IZFNzdjBldw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObzhvY2VEbFl5c1RyNTZDUlRmQVBqZnpkMldMNnZrOW9wUmc1VVlGNGs4d3FXRVV2VWtPU1V4dldRbU15a3Q1VlRPZXdKR2lYTzNyRnA4bEQ3aXNUT2luOXhzUWMxVTFZS0ROejlKaDdBVTExYXZBQVRjMUF0UUFiczdyTzBpMWZJclVfTXZHNlZFUUxVbDBjdW9KYXk0ZzVhc09TWVlKSFNEbzBEaF8yNTJJbTNJcmc?oc=5",
    "source": "Bloomberg Law News",
-   "sources": 2,
    "src": [
     "fe6a1b15"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -388,19 +354,6 @@
   },
   {
    "type": "breach",
-   "org": "Multistate",
-   "date": "2026-12-14",
-   "title": "Multistate outage hits Utah’s state employee payroll system after cyberattack",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2NaQU8zenQ0dzQ2Y1loZmpQM1MtM3l4MHVTWVFoemhiZzBtSnRUREx3MHVyVDR5ZTZzcW94d2w2a3FDekVkWVlEVGdSOWxXOGVscFBLcGVxbk91V3l0ejFaLWw5NjB1UnExQlNnR0VaSlF2ZWtQTk43djlfLW50SUZfREE0bkVwLUhUaGI5MWxjT0h3UFE4Y2Zn?oc=5",
-   "source": "Utah News Dispatch",
-   "sources": 3,
-   "src": [
-    "a69f082b",
-    "c24a8aa5"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "Mississippi",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
@@ -425,7 +378,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 40,
+   "sources": 41,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -442,6 +395,7 @@
     "423f11ea",
     "43a4d05f",
     "6f714af6",
+    "7728240c",
     "80e0d647",
     "81bee307",
     "94d83de3",
@@ -466,8 +420,8 @@
    "sources": 33,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -506,8 +460,8 @@
    "sources": 2,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -596,18 +550,6 @@
    "src": [
     "2f48c985"
    ]
-  },
-  {
-   "type": "breach",
-   "org": "Look",
-   "date": "2026-12-14",
-   "title": "New Look suffer cyberattack as webstore goes offline",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWpvTDV6bldxWXJoaENxSXFjeGtoY0g2Y0lqS3JncmQ0Skg5TEQ1MVFkdFJaSTZORm1NczlEWXhsTk1kWm1CeXFpOEdHUmtPNnF2V2NVcHZTMG53SE9wRzlFcE5ncDlqSEJrTldLUlI1R0Zvb1dRVmtUdEJyWTQxaXlmRmxwb0pMeEU4Vm9MaWtpRGVUVjdFSlltLWdmdjlINnc?oc=5",
-   "source": "FashionNetwork - The World's Fashion Business News",
-   "src": [
-    "a050b7ae"
-   ],
-   "sources": 1
   },
   {
    "type": "breach",
@@ -771,27 +713,16 @@
   },
   {
    "type": "breach",
-   "org": "Energy Sector",
-   "date": "2026-12-14",
-   "title": "UK Blames Russia for Cyberattack on Energy Sector",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZlR3Y29DQ08zN3NrWmVtbzNrWkp1RkN5WFBLUGZUTDFPcngtWDJyMUtmWWlKZUU1MktVRGs1R2hkSWhoX2dwcDZqQy1XRDM3LWNjYTF2UVhWUU9mMUlKalV4bk03aTdnRDByYW5yMWZGS3g0aGxpal9lOGlLYlBxME96YWR1aWc?oc=5",
-   "source": "GV Wire",
-   "sources": 1,
-   "src": [
-    "a249ca51"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "DoorDash",
    "date": "2026-12-14",
    "title": "DoorDash Sued Over AI-Powered Data Breach Linked to 274 Million Emails",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJDdlJsOFVJS0dIT2F3UFV3MHJBXy1xTzQzekdjS2xGSXZvdmxMZG9iY1A3WFQ1VHN0aHMyQ2doa0hZZzRiYWFpRkxhX0hsMzFPcTZLTUowQk5uYTAxUmRPRDhsRW5LVmZDbHZza0JfeGlSWk1TbXU0eWZUZmdXTUY2X29INmt0dmpB?oc=5",
    "source": "Law Commentary",
-   "sources": 3,
+   "sources": 4,
    "src": [
     "5edf5f4d",
-    "c5f74d65"
+    "c5f74d65",
+    "f31a9ca3"
    ]
   },
   {
@@ -869,28 +800,15 @@
   },
   {
    "type": "breach",
-   "org": "Britain Accuses Russia of",
+   "org": "Atlas Copco",
    "date": "2026-12-14",
-   "title": "Britain Accuses Russia of Cyberattack on Energy Sector",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNFhWQlVQUUNLTUZWZlBLRmxnZlN6aGh5dE5qWVJleU9PUlIzM1J6YXc2M2FLMDFkOUZGX0pNU2VoSXJJVDlZNW96dzU5RXVObkhrMUZsMzBwcXZLUEZLMzVUQVlFenBKUXhVLVZJSGtGM3RXSUpCS0lxSnVDSlE5UzVrS2JtZFhvallEM2U1VVpyeFpKbHBZ?oc=5",
-   "source": "BankInfoSecurity",
-   "sources": 1,
+   "title": "Swedish Industrial Group Atlas Copco Hit by Ongoing Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1huamJWRVBhMEZJYUVydkc4eTZKYmpOYlBmMXhfeHVaVUFqZ1o0WkEzU2lxRmJEX0tHWHJEb2N3SFRwSFJrS2dKRlpwTUNkakhRdmVoUjZwTUNfWWtqUnNUbFJsWjBadlhDUWlfWFhpaHF4T0w0bDktZEpiS3daRXkwb3J5SkJLajV1dUl5NW1seVhYZm5ZUGp6Uk5Qa1FCSkMtSE9hQnNKdk01N3AwbllESUw?oc=5",
+   "source": "Bloomberg.com",
    "src": [
-    "d68eee46"
-   ]
-  },
-  {
-   "type": "breach",
-   "org": "Britain",
-   "date": "2026-12-14",
-   "title": "Britain says Moscow very likely behind cyberattack on energy network",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlQ5d0FyVG5YMk84ZEpfWjNCajV2VWNsTzVhX0l4bmpTZlNxbnNIdXJZQnZzTnpxNlVEaDQxYzhPTGM1RTdod1lmVmh3MFZCWlNBMzhIR0MyX0FGRG1hTzUtRkVxU3RXZDkwU0RqY2lwQkNneEdSRjBITFIxTUlxVlB1RzdJbE5iOUVFNC1zVlUyQ2p1R3ZuamN3blJnSGltVXJXMHFqQkhFRTJiQ3pkNnRR0gG3AUFVX3lxTE9Ja081Rm1CZW02NmNKMjZvbmlHS3ByU2NodUs0Q2ZKV1RENGYzM0R5RnhIZnhOWEw4c1MxZTJ1V2l3amFncm1KRDlBd2Q1R1lZdHZBVldaNDQxS3dWZUcwWW50TWNLRUVnQmVDcnYzR1Z5dFkxYmxWMFcwbHJvdTFtYWdIZzl6UjRmaEtFVTBtS2hQS3d0NURQSEFpWXdQNDRGUkdTWmZTZmxJdVZsVHVZWGhRZVhjMA?oc=5",
-   "source": "upi",
-   "sources": 3,
-   "src": [
-    "0be82fc7",
-    "29143dca"
-   ]
+    "b1166d62"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -917,19 +835,6 @@
     "3c62c13c"
    ],
    "sources": 1
-  },
-  {
-   "type": "breach",
-   "org": "AI-assisted",
-   "date": "2026-12-14",
-   "title": "NASA among roughly 80 federal, state agencies hit by AI-assisted cyberattack, reports say",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaVZyNmxsQ2RvUFpBUGhLczJ6ajhmVnVfdmdaYmc5ZzRBUXpKbGdFMm40cjRKeC1NeWxYSlNFT0Q4SHd5Y2RlTjhXQTRHLVptUGZ0Qm9lNU5BbUFfY3BkSkxPUC05SkhsYUQ4OVJ1a0FtMHZQWHdEcVhoSjBaUnJtdmtQdkVGZWZDa1Zr?oc=5",
-   "source": "WMUR",
-   "sources": 3,
-   "src": [
-    "67fa3933",
-    "a2d32088"
-   ]
   },
   {
    "type": "breach",
@@ -1090,19 +995,6 @@
   },
   {
    "type": "breach",
-   "org": "HashiCorp",
-   "date": "2026-12-08",
-   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-   "source": "SecurityWeek",
-   "sources": 3,
-   "src": [
-    "8382174c",
-    "dc060432"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "DoorDash",
    "date": "2026-12-08",
    "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
@@ -1176,13 +1068,14 @@
   },
   {
    "type": "breach",
-   "org": "HashiCorp GitHub",
+   "org": "HashiCorp",
    "date": "2026-12-07",
    "title": "HashiCorp GitHub breach exposes keys used to publish software",
    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
    "source": "BleepingComputer",
-   "sources": 1,
+   "sources": 3,
    "src": [
+    "8382174c",
     "dc060432"
    ]
   },
@@ -1416,6 +1309,19 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
    "source": "Have I Been Pwned",
    "records": 711462,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BreachForums",
+   "date": "2026-12-01",
+   "title": "Added to Have I Been Pwned: 711,462 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2026",
+   "source": "Have I Been Pwned",
+   "records": 711462,
    "sources": 1,
    "src": [
     "437b8e6b"
@@ -1485,15 +1391,15 @@
   },
   {
    "type": "breach",
-   "org": "Balance Japan",
+   "org": "New Balance Japan",
    "date": "2026-11-29",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
    "source": "BleepingComputer",
-   "sources": 1,
    "src": [
     "dc060432"
-   ]
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -2183,18 +2089,6 @@
   },
   {
    "type": "breach",
-   "org": "France",
-   "date": "2026-11-09",
-   "title": "France blames Iran for fridge cyberattacks, says some caused fires",
-   "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
-   "source": "The Record",
-   "src": [
-    "1f262265"
-   ],
-   "sources": 1
-  },
-  {
-   "type": "breach",
    "org": "Amplifon Americas",
    "date": "2026-11-09",
    "title": "Amplifon Americas Data Breach Impacts 1.3 Million",
@@ -2305,6 +2199,18 @@
   },
   {
    "type": "breach",
+   "org": "Michigan State",
+   "date": "2026-11-02",
+   "title": "Michigan State cyber incident claimed by ransomware gang behind recent hospital attack",
+   "url": "https://therecord.media/michigan-state-university-byod-gang-cyber-incident",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Chainalysis",
    "date": "2026-11-02",
    "title": "Chainalysis Discloses Data Breach Following AI-Driven Cyberattack",
@@ -2393,6 +2299,19 @@
   {
    "type": "breach",
    "org": "DoorDash (2026)",
+   "date": "2026-10-22",
+   "title": "Added to Have I Been Pwned: 273,905,108 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+   "source": "Have I Been Pwned",
+   "records": 273905108,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DoorDash",
    "date": "2026-10-22",
    "title": "Added to Have I Been Pwned: 273,905,108 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
@@ -2613,6 +2532,19 @@
   {
    "type": "breach",
    "org": "Chess.com (2026)",
+   "date": "2026-08-03",
+   "title": "Added to Have I Been Pwned: 4,653,212 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Chess2026",
+   "source": "Have I Been Pwned",
+   "records": 4653212,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Chess.com",
    "date": "2026-08-03",
    "title": "Added to Have I Been Pwned: 4,653,212 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#Chess2026",
@@ -3679,8 +3611,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -3915,6 +3847,19 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#MyVidster2025",
    "source": "Have I Been Pwned",
    "records": 3864364,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "MyVidster",
+   "date": "2025-10-24",
+   "title": "Added to Have I Been Pwned: 3,864,364 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#MyVidster2025",
+   "source": "Have I Been Pwned",
+   "records": 3864364,
    "sources": 1,
    "src": [
     "437b8e6b"
@@ -4014,6 +3959,19 @@
   {
    "type": "breach",
    "org": "BreachForums (2025)",
+   "date": "2025-08-11",
+   "title": "Added to Have I Been Pwned: 672,247 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2025",
+   "source": "Have I Been Pwned",
+   "records": 672247,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BreachForums",
    "date": "2025-08-11",
    "title": "Added to Have I Been Pwned: 672,247 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#BreachForums2025",
@@ -5161,6 +5119,19 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#Zacks2024",
    "source": "Have I Been Pwned",
    "records": 11994223,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Zacks",
+   "date": "2024-06-22",
+   "title": "Added to Have I Been Pwned: 11,994,223 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Zacks2024",
+   "source": "Have I Been Pwned",
+   "records": 11994223,
    "sources": 1,
    "src": [
     "437b8e6b"
@@ -5182,6 +5153,19 @@
   {
    "type": "breach",
    "org": "mSpy (2024)",
+   "date": "2024-06-09",
+   "title": "Added to Have I Been Pwned: 2,394,179 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#mSpy2024",
+   "source": "Have I Been Pwned",
+   "records": 2394179,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "mSpy",
    "date": "2024-06-09",
    "title": "Added to Have I Been Pwned: 2,394,179 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#mSpy2024",
@@ -5767,6 +5751,19 @@
   {
    "type": "breach",
    "org": "Chess.com (2023)",
+   "date": "2023-11-08",
+   "title": "Added to Have I Been Pwned: 1,274,077 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Chess",
+   "source": "Have I Been Pwned",
+   "records": 1274077,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Chess.com",
    "date": "2023-11-08",
    "title": "Added to Have I Been Pwned: 1,274,077 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#Chess",
@@ -6404,6 +6401,19 @@
   {
    "type": "breach",
    "org": "Abandonia (2022)",
+   "date": "2022-11-15",
+   "title": "Added to Have I Been Pwned: 919,790 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Abandonia2022",
+   "source": "Have I Been Pwned",
+   "records": 919790,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Abandonia",
    "date": "2022-11-15",
    "title": "Added to Have I Been Pwned: 919,790 accounts",
    "url": "https://haveibeenpwned.com/PwnedWebsites#Abandonia2022",
