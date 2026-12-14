@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-14T23:09:50+00:00",
+ "updated": "2026-12-14T23:16:14+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 55
+   "count": 53
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 56
+   "count": 57
   },
   {
    "name": "The Verge",
@@ -304,15 +304,16 @@
    "title": "NFL investigating league-wide outage to coaches' headsets during early slate of Week 14 games, per report",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzJOS1Q2M21ha1ZUTnU2aHc1Tm5MNTNqSG9kUmtYY2lZU3JBclBpLU1oemhRejVvVWlCV05pQ0UydHVQQ3RTWTY3QXlGamQtdE16eUYxQi1HQTk0VXlxN29PN0hqbldSUDZKenFJLTJvLUtRaExyMzZHeHdIRS1XVUpxT011UDY0NFFpV3VpOVFLMmlfWnVF?oc=5",
    "source": "CBS Sports",
-   "sources": 4,
+   "sources": 5,
    "src": [
     "831ce27c",
+    "9d5b0689",
     "a00e3dd9"
    ]
   },
   {
    "type": "breach",
-   "org": "New Mexico Environment Department",
+   "org": "New Mexico",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
    "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
@@ -400,7 +401,7 @@
   },
   {
    "type": "breach",
-   "org": "Mississippi Department of Health",
+   "org": "Mississippi",
    "date": "2026-12-14",
    "title": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says",
    "url": "https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/",
@@ -408,25 +409,14 @@
    "curated": true,
    "scope": "nearly 80 government agencies",
    "src": [
-    "be3f2477"
-   ],
-   "sources": 1
-  },
-  {
-   "type": "breach",
-   "org": "Mississippi",
-   "date": "2026-12-14",
-   "title": "Another Mississippi cyberattack shuts down unemployment system",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVlOeEYzTFh0NnJvVVpJR3VwTWE0YWRfWlNUbGJ2NW5rV1VvMFNaNkFicDNrTGxHSUh2RmRBenlPd3pSUWQ5aHlIeGFRTXU2WndUakVoSHdxOWhIdURVQWVOTi03dlBlbHFaNjhMWDJmZWxuRFVnLURjYk4wRDZZYUZSbXNnM0VQQUJGUVNfY0xHcjB5R0JDZF92cHRGNUFzMTNRQWZ4ZVN1bGc4cFQ5OUEwNVAyZ1BIc2JsWHQzQzFiaVhsa1gwOTNaYw?oc=5",
-   "source": "The Clarion-Ledger",
-   "sources": 5,
-   "src": [
     "23bf97e9",
     "7ab26f7f",
+    "be3f2477",
     "c17bc52e",
     "c27f601d",
     "d696a697"
-   ]
+   ],
+   "sources": 6
   },
   {
    "type": "outage",
@@ -814,9 +804,10 @@
    "src": [
     "159148d2",
     "16ab5678",
-    "be3f2477"
+    "be3f2477",
+    "ec53469e"
    ],
-   "sources": 3,
+   "sources": 4,
    "curated": true,
    "aliases": [
     "energy department"
@@ -907,10 +898,11 @@
    "title": "Athene says cyberattack may involve personal information of ‘substantial number’ of people",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzRIeVRrWDhIbzR5dGJfRkQzU25MckY2TWZoQ1pYeFdZUjNiOVB1dHliQ0Exa3Z0SXB6QTZUNU1QNnlMZ0VBV1V6QWpOODB0Vms0OFN0dHl1QlBwV01HbF9KWjFxbkNTX1BVQy0zV2JWNEE0VWdsS2E0VVFVMzZ0eTFQaVZYVzBBaGx5a0p1RHEzM0c4RWduSzJWaDFLWEsxMkVEcS10Uy02b2RYWG9GeGlRNC1wVXU2LVJWTTlnb9IBxAFBVV95cUxPV0hjb0FjbDhjMVEyVWVqb3d6T1Zvd3dWMFAyWTdxQWoyV2NkcGxGMFl0djJvbG02OWJMMk5GVFl2V2IzZ1pEbUlWY0FqNzdBZ3dfY2dJVTZHSXh0SXAxeTJRMVgtVVB3WS1LYkdWQnZBNkVYSUZFOG9qeVpRUVRjSEYzR1hybG9jVy1vWGt1aUxXbHhCZWlDQnpSWnhIYUJWZUs4ZUpuaGgySWFNejlMTjBuUnU1c05DTHpmZ3J6cjUwRmRy?oc=5",
    "source": "WHO13.com",
-   "sources": 3,
+   "sources": 4,
    "src": [
     "7b6d190f",
-    "b1166d62"
+    "b1166d62",
+    "ece161ad"
    ]
   },
   {
