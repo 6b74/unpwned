@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-15T19:52:28+00:00",
+ "updated": "2026-12-16T11:56:12+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 136
+   "count": 139
   },
   {
    "name": "GitHub",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Google News: outages",
-   "state": "ok",
-   "count": 53
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 49
+   "count": 37
   },
   {
    "name": "The Verge",
@@ -91,15 +91,104 @@
  "events": [
   {
    "type": "breach",
+   "org": "ReEmployCT",
+   "date": "2026-12-16",
+   "title": "ReEmployCT Cyberattack Recovery",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
+   "source": "CT.GOV-Connecticut's Official State Website (.gov)",
+   "src": [
+    "9dd7cdb5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "RadNet Takes Medical Imaging Services",
+   "date": "2026-12-16",
+   "title": "RadNet Takes Medical Imaging Services Down After Third Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZGxwQW8zaVdqY3ByVzU1Y3otaHo1TWtfQ0huWW5uZ0dudi0zbkpHZ3h1OU05TGNfVUg2NFIxcnRpS0tJUGNMVUNwVjA1ZWdQVnNrS1lzclZBZ29aZWRxaUpaUjJsekdURENGczhidktJVklFQTZ0RUFlRmtLOWhMcWR1X2NtVU1VRjNmb3RHSmdYaUVuQVl4UUNES016V181ck4wQWk1UVhXS1NBdDcyRmljZw?oc=5",
+   "source": "WSJ",
+   "src": [
+    "c861d37b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Munich Re",
+   "date": "2026-12-16",
+   "title": "Munich Re cyberattack unlikely to hit ratings, Fitch says",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONGpFdVJZUS1FMkZOZURUNUJpNGk0NGNGN2tGcHV6Qy1vQThaM0VuTmtwLWdzZXNXeUplT3VndzNfMUljUzlPdVhPYjF5UEEyZ0czTGcyRm1VOUYxUGlzbUdEa1pUOXlNdVZmMEtCV0xuQUgzMXFRdERKRjJhTTBqbXBMSGtJRFlqRnFkR1lXSEVQMjhaNkFLSGJFZXFSRjZlUU9KcS1n?oc=5",
+   "source": "The Insurer",
+   "src": [
+    "6dab89a0"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Kansas",
+   "date": "2026-12-16",
+   "title": "AI-powered cyberattack shuts down Kansas unemployment benefits system",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUEVBYllZWGttbzlBMGFGWlFtOVBpQ2wtRTJreHQ1djdBZ1Q3SE1rSlh3ZjJ1eVlxell5RjZzM25uMXpTRk9QZUVLVDVTT2E0eExpSVpHeFdGWWh5SV9ST0t1d0xPVWtlT2xFV3BNX1o0YWZpXzlGUlNsNWtxckNRZjVSVURWcy03ckY3dUxINGtxbkpJT1NoMUtqYmVtVm5mMGp2OWxlUDIybC1laGNZQlJiT1VjeVFFOFd3STh6VVBDdHZfOHFoWThZNzVjUEUzZWZYUU1hdG4zZHc?oc=5",
+   "source": "The Hutchinson News",
+   "src": [
+    "3104eda5",
+    "4ead2d4a"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "British Prime Minister Andy Burnham",
+   "date": "2026-12-16",
+   "title": "British Prime Minister Andy Burnham warns a cyberattack could lock Britons out of their money",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Fek1qT2stMmg3VjVpT0tOd2VXZGZfTFlPZUJ0eTRfY1BBMS1wMUMwdGV6azdxT0I2ZktOdE9QRXpmQWZaMzFEMnVnQUVtQm5iVkk2cGVKMHVXcDIzcHZUYXFxSk1vUERtWGJiNkJVanNvN01OR1duaGIzaWU?oc=5",
+   "source": "The Next Web",
+   "src": [
+    "e50fd78d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia",
+   "date": "2026-12-16",
+   "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Andy Burnham",
+   "date": "2026-12-16",
+   "title": "Andy Burnham Warns AI Cyberattack Could Block UK Bank Access: 10 outlets compared",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDVzNUZwa1NDbWdxZUltQ0h2OUtDQkphMnFRZjJiR0Yzckd5eWhyZkJMM3hWZDJFMk9TMW1WWExCbHpkRHdTaDRfbVhENEN4NjB1Z05uWWtGa3V6SnozTm9ucGkzOENLeFJLbGFJOTZWNU1MVjd5XzhEYkFQa3pxZHpWMHBQVDExZ2ROdURubXQ2TkFfdUN1YlZJa0RMZGdvYlJjTzhxWVBYMlh1bk9HUl93VVRmYW5qUVJyZThpQWtWWk5jTFEzOEdhc2I1Z00?oc=5",
+   "source": "NewsCord",
+   "src": [
+    "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Woolworths",
    "date": "2026-12-15",
    "title": "Woolworths reports $180 million sales loss after cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
    "source": "BleepingComputer",
    "src": [
-    "dc060432"
+    "056213ed",
+    "94d83de3",
+    "aadcce71",
+    "dc060432",
+    "ff3c7a00"
    ],
-   "sources": 1
+   "sources": 5
   },
   {
    "type": "breach",
@@ -121,9 +210,10 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXp5ZmpkeFVNaXNuZUo4NDVvbDh2M3FzR2NCOVVJcFUyZDJfaG5PWmtoNUR3czlMT3ZJUE5pY2d1Nlg2d3JaUGRJWjRlTEhZdWxDQVNpc1RfQURsYmtmRnpOVnJuMjc5NzRzQVBrc2puVVA0LWF0ZnhleW1BanBkOUFLM0xxejgzcG0tYU81NFBqRHd4YjJXM1loRUNiSWdRU0RpdE5ORQ?oc=5",
    "source": "BleepingComputer",
    "src": [
+    "29e1e635",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -133,10 +223,23 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjVPcnpZYl85RXEyYWdzRG1RdXFtUmVHakI3SlY2NWZUMzJpX0hJNklxVDVPSXUzS1RzYmZjUjdKMFZaSzVtZHRGUEFiUmhpYVJpUUxVQW50ZG01dUlsbDFqc1MtSnZQSXU4YkNXMFMzalJVbU9XMjFSTmxicWQ4NWdYMTBsbGlmZWRMaTBqVkRIM0VLMjJWNnRSWkUxZlZoRi1WN05EbEZJSmVjSEpV?oc=5",
    "source": "Reuters",
    "src": [
+    "7d10f35d",
     "a2573de1",
     "b3ed7656"
    ],
-   "sources": 2
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "South Korea",
+   "date": "2026-12-15",
+   "title": "South Korea investigates travel authorization website data breach",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWgwMUJRU3BIZERHRHZ6akw1UXhLWWk1bnZDQkF0dmd0cl8zQ2VWSXc0N1FZNzQ2eERPUS10R0N3Tm5aTWw0VUJISDdpMjVzS1NwMTRiZDFlLWN3U2pEZWdvNEg1eFVsY016NUFNc1o2cTRqSjhXTEF0cXFFcy10RlNNeEdzMlRpRnVhS0oxdDFxRUwyenNxLUFR?oc=5",
+   "source": "www.upi.com",
+   "src": [
+    "7efad3ff"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -160,6 +263,18 @@
    "source": "Claim Depot",
    "src": [
     "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Redsys",
+   "date": "2026-12-15",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
    ],
    "sources": 1
   },
@@ -215,6 +330,18 @@
   },
   {
    "type": "breach",
+   "org": "Omaha",
+   "date": "2026-12-15",
+   "title": "FBI investigating cyberattack on Omaha, Douglas County IT systems",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERhNjA4VkU0aC1Ub0R4VEhSZUNsZkt2VUFtN3RtQzlVRkRmWUxobWdlYjYxOVRhLUQ1MWptMHY4SmRBU1dreVdSWVBCOWtlZy1uMEJDU1BSZDlsNTJzOXp1clU4ZHFfcGd2aGt3eVlUYXlmVTQ3QTVKb1NKYzh2SWNQT3lEYm9weTA2WkVDVmVPeENfZU5uSE5KVTczZ2htMDlUdnFHZmJmT3dZcjhaYlFtWDlfU2JfTGM0?oc=5",
+   "source": "Nebraska Public Media",
+   "src": [
+    "af07a0b7"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "MetLife",
    "date": "2026-12-15",
    "title": "MetLife confirms data breach after November cyberattack",
@@ -222,14 +349,17 @@
    "source": "TechCrunch",
    "src": [
     "178a924b",
+    "1f262265",
     "2a8bf274",
     "510c89b1",
     "915ae614",
+    "a0e5efe6",
     "aadcce71",
     "adc9c0b7",
-    "c27f601d"
+    "c27f601d",
+    "ecc69de2"
    ],
-   "sources": 7
+   "sources": 10
   },
   {
    "type": "breach",
@@ -372,6 +502,18 @@
   },
   {
    "type": "breach",
+   "org": "Cencora",
+   "date": "2026-12-15",
+   "title": "Cencora data breach settlement checks arriving: What recipients should know",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaW9vSjAwalhjeVg3TVZxM05WZGhCNFJVU1NjRnQ5SHI3alFiam1oY3plODR0WEpFYmtfUEdTUkJOS3ptd2l1V2RXdXQ3Yjk5QTFNVWlSUzBWT3gxZnZJc1MxOEpwUm56YUJtRXNIWGtpVVFIZUpnbExxang0aFdOUkp3WUN1em5meEZEcVF6eGJZaEU4eWdXUnhXTFNpSVZ5Z1paVFd6RWJ4a1E?oc=5",
+   "source": "WGAL",
+   "src": [
+    "78a0c18c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Blue Nile Medical Center",
    "date": "2026-12-15",
    "title": "Blue Nile Medical Center Data Breach Lawsuit Investigation",
@@ -431,6 +573,19 @@
     "4a110016"
    ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Allstate",
+   "date": "2026-12-15",
+   "title": "Allstate Says It Suffered AI-Driven Cyberattack in November",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96NUpYVGQ2N2lxNjV1SHJ6c3lPTUFZZmo2SmtMdlRwd3U3b0psRVRRVkpwWkZiTzhmb2VmWnpBR2FCZm1SMnFfd0FOSDhsMUxiRnA4aWt5Y3pFc1BJbTdnaHQzWmM5VVA5ZkNIWTlUOTNvTFhydDZv?oc=5",
+   "source": "Insurance Journal",
+   "src": [
+    "430dbe4a",
+    "e1febdc3"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -720,8 +875,9 @@
    "title": "Nasa hit by AI-powered cyberattack",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV1IxM0g2Q2p6T013SGczejZEM0dxTERidWdua1phMmFyYzR2UDJab2xxZ3FuMEtYeUcyUXBxN2NoTkxoY1FJX0gyMGN0MmNZaE0taEJoVTk3NGJ4WHFnYUJ0eFZyRkpsb1piWUItSEF2X0w1b3RydE9uTmNTYWFfVFVTb1BNUjJ6UVE?oc=5",
    "source": "The Telegraph",
-   "sources": 10,
+   "sources": 12,
    "src": [
+    "0ab1c93e",
     "12d7d60d",
     "159148d2",
     "220a89d5",
@@ -731,7 +887,8 @@
     "a2d32088",
     "be3f2477",
     "c4d666f2",
-    "f7ce3474"
+    "f7ce3474",
+    "f85c4377"
    ],
    "scope": "nearly 80 government agencies",
    "curated": true,
@@ -814,8 +971,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -854,8 +1011,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -1187,8 +1344,10 @@
    "title": "Burnham warns Putin over ‘first-of-its-kind’ cyberattack as Russian leader defends Ukraine war at G20",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPejVSc2JCVDlyU1ZlUjB6LThvZklWYTQtMXpSYkx0T2tBa1FSbFdncW1Bc0FOWGI5OTFkQUx3N29RLTAzMlN5eVNibDhHRFg2cmtOWml6dFZ5ZzhacWxjbVVBc1dUR0tfVWZCYVRtS3luZVQ2YUp6ZFMtOUxSc2lYZzAtd0N6MmdadjU5OUg3TV93SmZ2djdrNVZGUy1WQXU2cll4X0RMd2x2X0lCaHBKZ0lkQ0Z1ZGU0NUhpaUlzZUlwcEgtbUhkTjZsVnhNUnhVcGRR?oc=5",
    "source": "WFIW",
-   "sources": 2,
+   "sources": 4,
    "src": [
+    "0be82fc7",
+    "206f7ef5",
     "6d0efbff",
     "97673a29"
    ]
@@ -4009,8 +4168,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
