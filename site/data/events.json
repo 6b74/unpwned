@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-16T11:56:12+00:00",
+ "updated": "2026-12-16T21:24:10+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 139
+   "count": 141
   },
   {
    "name": "GitHub",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Google News: outages",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+   "state": "ok",
+   "count": 34
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 37
+   "count": 47
   },
   {
    "name": "The Verge",
@@ -65,7 +65,7 @@
   {
    "name": "TechCrunch",
    "state": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Engadget",
@@ -91,6 +91,122 @@
  "events": [
   {
    "type": "breach",
+   "org": "Zendesk",
+   "date": "2026-12-16",
+   "title": "Zendesk Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWVYxVVgwN3BOa3d5bWRPWkZkcFVIbllaZE4xaF9fODRzbk11XzFpeWRKdktNdmNOWjdhUVdWZUpqcWVlQ3JRaEtlX2M3TVZLWVZQcGFsM05wYXJaUmlQbWdhdDB2WGQ2cHl5WXFWOS1iSWpr?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Wilko",
+   "date": "2026-12-16",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15LTNtZDMtbDY0ZGw2LTZxRkV6bHVFVEpBVHVLb2hPOFVBVjMzVVMxNTJNTEdSNjIzZGczUTV5ZVowbEJjazFvNlVyTzd4QVVKSXNPYkpwVDZZMDg?oc=5",
+   "source": "BBC",
+   "src": [
+    "0fbe2a58"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Wild Health",
+   "date": "2026-12-16",
+   "title": "Wild Health Data Breach Exposes Personal and Medical Info",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0SW9NbEI1SnZZX0hEOG1tMU80bVZRMWFNQldSZU1JbTkzd3k5UWd0NVJiTXprM3A5cUpYTzB1cnRCWTNJekNib3otbUNNaDAyTkN0ZHZ1UmNpemxEdXBSNHpwYy05c1NzVkE?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Universal Store",
+   "date": "2026-12-16",
+   "title": "Universal Store Data Breach: 5 Days, 0 Victim Counts",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERzZnp2czBTTVRZcWlES05PVWR4LVhNTWh5cE5tc29EVVZHUmpDa1YweWJLMkhPaThNQ1dpWXlkWFVNOU52c1FaMkRmdWxGYXVXRDNGZEl2QklqYTBSTjFxMGhIZ0Y2U2FxMVVKc3Vaa0xpYWVINS1OTkJUVENaeUMxcVE5YVhtRzUyQ0NB?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sound Physicians",
+   "date": "2026-12-16",
+   "title": "Sound Physicians Data Breach Exposes Patient, Employee Info",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDRZVWtaRWptRVNCaDRBR0Z6clBiVmJNbnU5RGxjdzJPRTF4NDJPR0djbDVKSml5a0FoclFPN2pTNnJKNXZ4LW5hT2N2S1Zvc1dKVXM4bnA0NFQ0RVNYYjJTb1BYVnA0VDdZeWRTd0tKYWR4VE50WndIR2FYNFFudWUwbjlidw?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1",
+    "eefa1f74"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Seabrook Island Club",
+   "date": "2026-12-16",
+   "title": "Seabrook Island Club Data Breach Exposes SSNs and Financial Data",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RZEhfSlN6V1l4M0Y5VVBNSUFJOFFGTHhRbmsxRFVKRVdMLTQ3bldmMHJ5WlRMTmNwLXYwNDloamFmamRVck1XeWxNdVg1b3JjSlRaUkR6OFRpWm81VkFJVjJmSzhPMVUxaFZKaG1aTQ?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Seabrook Island",
+   "date": "2026-12-16",
+   "title": "Seabrook Island Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12WnpETlRQbFhUZjh0cFcxcHlZZTZnNzVZZUkzd1ZCZFFMQnJQQXFVYmtFaklJUGFuTzREakp5aDhPVHVIMFJORlVkamN0cnR6eUQ1N3RxTGlfQjd6MHVyUEhQdURZa3MwbmpLSl9uTDc2bXBHdVNqZ0ZjQ0xjN2c?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Schwab",
+   "date": "2026-12-16",
+   "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDhnNUZrR1YyeW44b2dKaUpVNEh6Y0VHc3dsNm9kcWcyYlFxQXpIb21fd2NJYUluM1d5UjRTVVpPU29PTzdTOC1UUEtXWDhsNXhRR3NKeGpkYWhrekZ5OC1MQ1E5YThqekNRLUxsbDNDQVQtUUpyZTJmbWtSY1JLTWJNTG5rUXlZejA2UGpaUdIBlAFBVV95cUxOYjdpWTRubVlvb2JtT2ZXQ0NKbUtwa0EwOEQ4bDJ6V01wUDN5YmdWOXNUZjdpdnhoRlBYTF9lMFNrOGhxY2JBWGc4czFGT2xmLVRiVC1rQXNkZXdMczIxTkJ3RDZETVI5bHJIYmZGRHdjaXdJY2JmZlpoNnEzeFFQX0plbFVLWVRhbnRLenhMM0xyLTFh?oc=5",
+   "source": "CNBC",
+   "src": [
+    "d2e237d7",
+    "fb772310"
+   ],
+   "sources": 2,
+   "aliases": [
+    "charles schwab"
+   ]
+  },
+  {
+   "type": "outage",
+   "org": "Resy",
+   "date": "2026-12-16",
+   "title": "Resy is down as the reservation platform investigates ‘suspicious activity’",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzI1M2VFdEJXLWY0MkQzUUFHRjBrWVA1Vm1YUXc3RDF3YTktMDBOa09wN3ZpSEJTMlpUZVpBdThQTk16YzlUSDlyZWx1ZGd0aGh4Q1NnSjEwYm9UOG9YNFJGajRLWGRZTmxRMGxkRVphNEFnV0JiOVJfTnFiZEdEUnV0M1hzQWk0Y0ZIeXp6N0dFbTV1ai12OE56aDl3Y2VkZkI0?oc=5",
+   "source": "Inquirer.com",
+   "src": [
+    "0579afb0",
+    "0bed775d",
+    "80e0d647",
+    "d092c234"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
    "org": "ReEmployCT",
    "date": "2026-12-16",
    "title": "ReEmployCT Cyberattack Recovery",
@@ -98,6 +214,18 @@
    "source": "CT.GOV-Connecticut's Official State Website (.gov)",
    "src": [
     "9dd7cdb5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Range",
+   "date": "2026-12-16",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15LTNtZDMtbDY0ZGw2LTZxRkV6bHVFVEpBVHVLb2hPOFVBVjMzVVMxNTJNTEdSNjIzZGczUTV5ZVowbEJjazFvNlVyTzd4QVVKSXNPYkpwVDZZMDg?oc=5",
+   "source": "BBC",
+   "src": [
+    "0fbe2a58"
    ],
    "sources": 1
   },
@@ -115,6 +243,79 @@
   },
   {
    "type": "breach",
+   "org": "Principal Financial CEO",
+   "date": "2026-12-16",
+   "title": "Principal Financial CEO says there are signs of AI in cyberattack behind 12-day outage",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SkNvSFFBQnNWdDB4c2Z6cUlhR2tPSDI0QXZSTUdfc1dxbVVPM055eEN1WmVvQkFUZnRGbjNJN2d0d29lZjJRU29LWlNsY3dHc0FSRlhMRTBDRmttSGJDS2xFZnRDaEo3TEpHNTZpcUowVEJJTGc?oc=5",
+   "source": "Quartz",
+   "src": [
+    "39ec5e1a"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Possible",
+   "date": "2026-12-16",
+   "title": "Possible cyberattack forces Maine to take unemployment system offline",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUklYUi1zZTdmdFA5V2pyVmltM2Z2X0tsZVRuT2tiZ3EzeVAtLXRadjZHTWVsdkVrbWhBQUZTYjg5TEFMdkhtOTJCT3pHTjdHd3NwQXJsdW5kUGk3TzQtNmhUbV9tZTdmSUdtaEF1WUY4X1JnTU15VzVndzhlYXNaMHFXZXpydTJwMk9KUF9LVnNfVGs?oc=5",
+   "source": "WMTW",
+   "src": [
+    "e4fbaf6f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "PM",
+   "date": "2026-12-16",
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "source": "The Record",
+   "src": [
+    "1f262265",
+    "915ae614"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Pediatric Ophthalmology of New York",
+   "date": "2026-12-16",
+   "title": "Pediatric Ophthalmology of New York Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTlVVQ0ppSFBwOGdkNkhjVm9MYVBjektYSi1BSDdWRHZDZjluUF9BU3FtTTFIOHVEM3BSU1BLNDJKTzREZHNBT3hGRHUwZzlNU3NaZGRtOXp2S3dfWFhkeFREZVoxOFFlVnMwUElWRldIWTl1b0QzcFdZcVZDeThVV1dCVUNfSG1xRVpudUUtRDUzT2ZGbThGVUdB?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "North Dallas Bank & Trust",
+   "date": "2026-12-16",
+   "title": "North Dallas Bank & Trust Data Breach: SSNs Exposed",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vRXhQOE5BWUltbWhzanJQRGJLNjFqMWFTS1hIdGxyMHp6Y2pCTU1FazFPR203dm5ydHVOMjNUSWQ3c3lSN3FGMHlCUzRJaE5mV212bnpNajExQ04zQkJGNA?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NDBT",
+   "date": "2026-12-16",
+   "title": "NDBT Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFb1V2c29zS2NqejdNVjlOOU96MGpoSEpqWFlBV19QTTBmRmhMVGl4blZOT0g1bjF2OVlQX3FxbW9qWXZmLThONklzR1VPYmVXc3JvMTlJNTNDNnRoSDJXcUVCZ2h0aU9VOWw0bkJJY0k?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Munich Re",
    "date": "2026-12-16",
    "title": "Munich Re cyberattack unlikely to hit ratings, Fitch says",
@@ -127,6 +328,31 @@
   },
   {
    "type": "breach",
+   "org": "MetLife’s SEC",
+   "date": "2026-12-16",
+   "title": "MetLife’s SEC Data Breach Notice Spawns Several Class Actions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlpMUHdlcUVOdjhVNzBQcGt1RmlEVzFEUEUxOWpJY3RqX0Z4bEZTTzVja1pLemRUT3AxQmRNNHJmcS1HREZ0MUVFY1N4clZfSHotc3U1MHpXRTZfU0RMWUx2LXJOR2poY3J5cUswT2J3S1V0WUxrMXloRnBnN1JNMHF2cmRnN3NYY05nVUFkcXlsSTlkZk5qclNieWZyZw?oc=5",
+   "source": "Bloomberg Law News",
+   "src": [
+    "fe6a1b15"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Maine",
+   "date": "2026-12-16",
+   "title": "Cyberattack throws Maine unemployment system offline for several days",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcThlY2pZaU0wdVVxUXk3VXRkMFU5LV9BTm5zTWtDbWVmN3UzNVdOaU9ucG1zV2xaVXljcHZ3SURLYlpHb1kwWnAzOTZCLVR4Z3RNcVVMTlBldGR6cHhncnk0X0paM24wMUxLYUhhSnVnZFNBNUZGamI0ZTVrU2p6RkFsVVFpRGxFejJEbE9HTmpLa0xlUzRLNXVxVFR4c0MzZXRUanFwZlJGQTFPblE?oc=5",
+   "source": "The Portland Press Herald",
+   "src": [
+    "37ef8315",
+    "77b6496e"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Kansas",
    "date": "2026-12-16",
    "title": "AI-powered cyberattack shuts down Kansas unemployment benefits system",
@@ -134,9 +360,137 @@
    "source": "The Hutchinson News",
    "src": [
     "3104eda5",
-    "4ead2d4a"
+    "4ead2d4a",
+    "a31f0f45"
    ],
-   "sources": 2
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Italy's Brunello Cucinelli",
+   "date": "2026-12-16",
+   "title": "Italy's Brunello Cucinelli probes reports of cyberattack, says operations unaffected",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNUp6TTBUanJmVWlOMXVxdkJBLWc1SmxhcVVaTlhIazFKaTk0c0l2eW1QLTU5SkdyOXE4b0FDdzVva1gzRlVGdEhKUFF3X2NHMkJEMFBDWGtQd2gzLU9yMlc4NEVTbVZ4VVlKT0JTc0k3LU9reHZqMThsakhBXzA5MlRsZnlkaDJkaTFuT1NjamloVWxaU1l6ZVdTbTVMTERkZFVCS1FBdDVNVmNvMkRHSXFMUDVSZkZTazMzZXhSTUs3QU5tQWFqZU1DMA?oc=5",
+   "source": "FashionNetwork France",
+   "src": [
+    "6fa22f08"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Homebase",
+   "date": "2026-12-16",
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15LTNtZDMtbDY0ZGw2LTZxRkV6bHVFVEpBVHVLb2hPOFVBVjMzVVMxNTJNTEdSNjIzZGczUTV5ZVowbEJjazFvNlVyTzd4QVVKSXNPYkpwVDZZMDg?oc=5",
+   "source": "BBC",
+   "src": [
+    "0fbe2a58"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Empower",
+   "date": "2026-12-16",
+   "title": "Empower Data Breach: Discloses No Customer Funds Taken",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtd0NIXzlKNUpNRUdEczJQNjFtTEhwT0JkaFdNYkRiRUU0S0xrdjNLY0N5SnZWRTdOa254UnU4dlkxVzl5b3RQMHM1QklEcVhETS00UllhN0RKa3ZhbGdz?oc=5",
+   "source": "401k Specialist",
+   "src": [
+    "8f948b1d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Drumbeat of Banking",
+   "date": "2026-12-16",
+   "title": "The Drumbeat of Banking Cyberattack Warnings Is Getting Louder",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ieWd5MGZyWnhQelFhMWNUUmJwVWZfMDQtR3h1bzhCQXIyR25GOFNBWGRQUlJPLVVYYm52SXJ5V3M2WG8wQW51cktNQmFkT1NwdV83V1BIdHlPM1c2a0U0aE1ydUVJZ09YOUtRYWhCdmN3aG5TTVBOM2UwVQ?oc=5",
+   "source": "Business Insider",
+   "src": [
+    "b50759d7"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Department of Labor",
+   "date": "2026-12-16",
+   "title": "Department of Labor says 3% of all unemployment filers exposed in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVDlVSkgxblhDa3JseUlyaHVmanI1Q3pvZldjQXFBSV8zUUpnTVY0RElTdjhZbVZGMDM2WWc0WHpOODJ3bGsxQ29QTE83cWZoQkltUExzd3d3ZVk4eXVmOE54S2s0RjlOUXJfUXVtV0kyZWJBUWVJWU5LWDMzTW1tYTNsQmE5dUNDRDlVYXpOQkVKMWRFM04zRHBNOXlvQTF2Uk1hRVNzTGNsZ3BlQmJUQ0RMMUFIUdIBuwFBVV95cUxNMmRqTEpCVWxOdUkzWkVvVFhKcTlOSGRJY2M2NUktNDNkXy1taGNKNjdmdko4S3VOdVlCeFRNTWs3RWxlOVlBQi1pTXJiLUJ6ckdoY3NZbi1oVkE2Y0xuVHp0VmdVWmVTN0dERGcza2tueVlUOU1EdFJzZTcyUEl6MmFQMmlEZEZiOGZTVWNlS1Voc1gxOXdRSTFyVU43Ql9KRUxrcmhCZkVPZTBOTUZ3ZjZxeHh5YWdHZ1hB?oc=5",
+   "source": "WTNH.com",
+   "src": [
+    "7803a75e"
+   ],
+   "sources": 1,
+   "aliases": [
+    "labor department"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Department of Justice",
+   "date": "2026-12-16",
+   "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5",
+   "source": "Forbes",
+   "src": [
+    "159148d2",
+    "f42343e8"
+   ],
+   "sources": 2,
+   "aliases": [
+    "justice department"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "City of Alamogordo",
+   "date": "2026-12-16",
+   "title": "City of Alamogordo reports ransomware cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQW8ydHVrbE9NRXZIa2NibzlqUEdLRDZBc216T2gyNnQ3WWVpX01CN0RQTzZDRnBOeFl6aGp5WDJMS1NTd0FFZDhGNHhoSXBqQWRmMHZ1WnFTWjc0OWFYRVEzc3NoUU1KaUNiODQ3WmJ3czBLRVd4enpTUUlSTllTQnY4YzAxdmtaSU0w?oc=5",
+   "source": "KVIA",
+   "src": [
+    "0468e06f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CEENTA",
+   "date": "2026-12-16",
+   "title": "CEENTA Data Breach? Attorneys Investigate Hackers' Claims",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FNWhxcWhBNk9pdU8xeXY5bG92aU9fbG40a201cWQ1elpqZUoyeDdvdEtUeHlqcVp4MGY2c1dDb2hHT2Z0UzVnZjRXcUZFMnRLY20ybmxBQkZ6N253Z2hzeXZmeGIxYTJ0eXNCazM1Wi1TYlBHbjVzbQ?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CCS Medical",
+   "date": "2026-12-16",
+   "title": "CCS Medical Data Breach? Attorneys Investigate Hackers' Claims",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14bmdKYzcwZ1RwcG1IdVdMVHZkdV9ibXJFb3JXMzVzZVJlRmVzLVoyWlRUSWxrUmF0cTJfZXpmd3dKMFBwNW9hUGtyemgyZTlJUmJ4MUpXNFdGSUc0ZzFZSnJQMDRKNXZUdUNlenViMGRwaTltbDkyc0pzeXU2OHc?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Brunello Cucinelli",
+   "date": "2026-12-16",
+   "title": "Brunello Cucinelli Hit by Possible Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbm1lVUlZc2JVeWp4OS0wSjBnUVdBdVd5VTlMRnBUaC1IOGVhMkhZRWsyQ2w4dEVwT1lBVVdGbFlNejN3RHRCcDJFcjhoTENybGdCcXFBVFA0VnNGRGNxelE4VElCX1ZKdE4xWDRtd2tuYkd1azZzUkpHTEtBZlBBR05pdEtwcUJtbVhHNEl2TUdTcGx3UHc?oc=5",
+   "source": "WSJ",
+   "src": [
+    "c861d37b"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -176,6 +530,54 @@
   },
   {
    "type": "breach",
+   "org": "American College of Education",
+   "date": "2026-12-16",
+   "title": "American College of Education Data Breach Exposes SSNs",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42QkVra0FCdVRtR0RGZnh3eHBGVHJQdmVpc0lZdFVCS1dURUNyR183MHNoRjJ6VlcxRDJscFZaNkxDTzJ5dmVfaHN4WVhVN09ZSVdCWVBzRkNlSXpuZWU0?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Allstate Reveals",
+   "date": "2026-12-16",
+   "title": "Allstate Reveals Cyberattack Triggered Weeklong Tech Outage",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkhNeXhPYXVXMzVSeTFUWjZIWXRCNldJVEJTWW54YUJrWU44eDVTWXU3UEhTUHlXLTAwNGpHa1VFSzlsQnRFbk8zMkt0T3MtMjZ2bGh6cWdrYnpEM3NqTDNlYkRXRmZIY0lGVHo1NXV1VS1oUlYxTTVXbENWMF82S19Yb0VoLUdaUW1lZU1TNkY0WkZnOGJVeXl3aDlWeFRxbW1tNw?oc=5",
+   "source": "PYMNTS.com",
+   "src": [
+    "7b0c4959"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ACE",
+   "date": "2026-12-16",
+   "title": "ACE Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTFg4T3hEa1k5TkExSTc3Z2xJaVBZTHlaMVVCSXBsSmx1RW5OZjRYWDQxR0pVTk9TNDNWVkNtckZOX0JpNGYtQy0xZTlOMHRUc1drY1lYOUl5bTJVZU5MM3cwUUtSbUhMRWpEWHdOWQ?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Abbott",
+   "date": "2026-12-16",
+   "title": "Abbott cyber incident exposed information of nearly 28,000 Vermonters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDJ3dC1uMlJ1SUlLb2dPd0ozejdkLVlPZ3FrUy1ZTkM1c09xekRRTGZPeXR6bXVYaTRSVmY3eWtyVkMybU9CWGhpZU9ldlNEQWw0dE1FcmdFbXI4N1JRVk4xRjR1Q2ZHTV9SckhEdHF4d3I4UEFNZ0NpODc5OWZGX3J2V0hZaXdCM3pVelItelBNcG9YTnNxNEV5VXo3Ykk?oc=5",
+   "source": "WCAX",
+   "src": [
+    "15f72dd2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Woolworths",
    "date": "2026-12-15",
    "title": "Woolworths reports $180 million sales loss after cyberattacks",
@@ -186,9 +588,10 @@
     "94d83de3",
     "aadcce71",
     "dc060432",
+    "dd923e22",
     "ff3c7a00"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -211,9 +614,10 @@
    "source": "BleepingComputer",
    "src": [
     "29e1e635",
+    "38a56e37",
     "dc060432"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -351,7 +755,9 @@
     "178a924b",
     "1f262265",
     "2a8bf274",
+    "38a56e37",
     "510c89b1",
+    "7d10f35d",
     "915ae614",
     "a0e5efe6",
     "aadcce71",
@@ -359,7 +765,7 @@
     "c27f601d",
     "ecc69de2"
    ],
-   "sources": 10
+   "sources": 12
   },
   {
    "type": "breach",
@@ -455,9 +861,10 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWZOeTUwVDBUbDlVMnJSZkFRTktFM3VjNXl0d1h6VndoU3djczhKUWdoUElNdlFMNVJIMWtlaEx0MmJNSHIxMzh5TVgyS1J1NEpmYmdXU3ZCcy1UR3VXOEdHMHN5SnE2UXFmSUt3VVdrcjNZRHlFcjU5VjRxYkFXWHJISWNEU1p6QUFEN2ZmNTBHSkFmMzlmdl8xb05Kdk1SYmVVa0QzLU1jVGFxRF9FVWNJWW1DTGhSMHdBY3JrRVZEYUFwemRPbA?oc=5",
    "source": "CBS News",
    "src": [
-    "0aa55eb5"
+    "0aa55eb5",
+    "f31a9ca3"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -544,11 +951,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
    "source": "BleepingComputer",
    "src": [
+    "363f2bca",
     "38a56e37",
     "cfd6643f",
     "dc060432"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -583,9 +991,11 @@
    "source": "Insurance Journal",
    "src": [
     "430dbe4a",
-    "e1febdc3"
+    "dc060432",
+    "e1febdc3",
+    "e68aeba3"
    ],
-   "sources": 2
+   "sources": 4
   },
   {
    "type": "breach",
@@ -739,8 +1149,9 @@
    "title": "Principal Financial cyberattack aftermath drags into second week",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWDhuWmJlcHZEMnh3SzVBN3p3LXNxMXpiY2owMW1mSXNiNzljOHViMDNXczJYaExIWXNZWkIwZ2ljaFk2akREWDQzZ2o5dUZKZjBaSmFEdGlGOVd2UjZRaTBKSGQ3cVBuLWExRk5GRkdEdG12SnVsaDJiaVV5Y0trdEhoQ2lHN2FNeElScE5MVW8xSnpNbzZyeXZNQQ?oc=5",
    "source": "Cybersecurity Dive",
-   "sources": 1,
+   "sources": 2,
    "src": [
+    "7d10f35d",
     "fcec56b6"
    ]
   },
@@ -923,7 +1334,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 45,
+   "sources": 46,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -954,6 +1365,7 @@
     "d611c844",
     "db1b5e77",
     "dbeebd0e",
+    "f31a9ca3",
     "f669d6bb",
     "f7cab5c3",
     "fb772310"
