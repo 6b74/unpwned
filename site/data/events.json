@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-17T06:38:54+00:00",
+ "updated": "2026-12-17T13:48:10+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 144
+   "count": 145
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 32
+   "count": 46
   },
   {
    "name": "Google News: data breaches",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+   "state": "ok",
+   "count": 38
   },
   {
    "name": "The Verge",
@@ -111,9 +111,182 @@
    "src": [
     "0579afb0",
     "0bed775d",
-    "aadcce71"
+    "682c17f2",
+    "aadcce71",
+    "c27f601d"
+   ],
+   "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "PSG",
+   "date": "2026-12-17",
+   "title": "PSG data breach: client information accessed",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGUDlFLTNYTXZTai00UlZLY2kybjk1N1F5MnVrdnhoOWtXd2ZMdFhhNmdpdUVrOUFlVkl2N2tNTy1KQzJmWnExLWI3RzRzTFJIWml4akJ3ZG0wT0k4dW80?oc=5",
+   "source": "DNE Africa",
+   "src": [
+    "0583e057"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Poland’s Orlen",
+   "date": "2026-12-17",
+   "title": "Poland’s Orlen hit by cyberattack, halts gas trading",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVJybTNubDNjTVJXUjFoanlKLVl4X09SV2pPekFqeml4Z0pEMEcxc3hBbGx5djd5WUxvajBVaTVHSU1STjYzek4yelktQmlIR3p2dXl2cTIwdGtCU0tJRVRuVi10VUI5UXpWU3BoeXVRUGxjOXlRZEE4emk4SDVPT184WlBCdw?oc=5",
+   "source": "WSAU",
+   "src": [
+    "fa128189"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Orlen",
+   "date": "2026-12-17",
+   "title": "Orlen cyberattack disrupts gas trading, forces Polish refinery to disconnect IT systems",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmpUT2RMQjU4TGZ1TG90ZkI1OXVHaEZWVldXVUplZW12RU42N2pXOEZkbG5lRkpvM3hyOXlOU21pR0R2c1N6cC1JZmdaQ2MyRl9nemx4eURJeEg3bnhKZ1hDc0JEQUZDTzJJaE5wcGlQWFU0NDZ1dEF3c1FwWF9rdlJza282ZmFKbjd4NkV5Yk1sQU8wSDE0MkR3enhrYmVPcFdYSlY0RnZyUWp3aXdzVTZBMFpDMHYtM0xtYjBUbTZRZkpKbThPeGNKMNIB0AFBVV95cUxQOE5jYXlJMG1WcjBCNGJYWkNKbDBjX203dmMwZUpacndjcXJDZ05MSFQwYVBsTGctZkw3WXBRT3ZLeGNQbkl3MlVrZVd4aHRiM2pkR3R1blplRjcwXzFacmlLLW03ejZwRGs2bG9FQkdXUGxXWHlpanZzdmZ3UzlIbUZCTFA2M1JFaXlENUswS21PV2NGdXROVC1SRk5RbjdCS3FUa0l6Zk1nbTYxMUY3dmNEb0M4cVV2V1lVZ3hfVE5ySE91RXNGZ2oyZDVaZ2hp?oc=5",
+   "source": "Firstpost",
+   "src": [
+    "c00805e5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Microsoft",
+   "date": "2026-12-17",
+   "title": "Microsoft Flaw Exploited in Cyberattack That Breached DOJ Emergency Alert System, Stole Phone Numbers: Report",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkdpYng5QnlfWWdUdXFCRFpOcEFnb2xwcFhpalZZaW1ibVI0UzR5cVBsLWZraUtlX3BUSzNOWlNZSzY4SHJ3U1ZkVTdJQTBQNVhuQy1RNGVyVnlOOHVpQUVDckNERkVjNFRERnVsNzlKb1BjcExYYndycUJ2bmNjVVVGbEpkUk9s?oc=5",
+   "source": "Benzinga",
+   "src": [
+    "0970c87a"
+   ],
+   "sources": 1,
+   "aliases": [
+    "microsoft teams",
+    "microsoft 365",
+    "office 365",
+    "outlook",
+    "azure"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Linxo",
+   "date": "2026-12-17",
+   "title": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjFIODhhaTY2cVVYelY4RUI5MDBIUlV0US05U1NwVnltMENpRGVyczRaX01CTU5tb1NCbDFHVFBzbkZFXy1ac1VPQkdyMnYzQnI5RHM0N1ZZTmt4RHQwUGdwZW9WMjE2alZWTlZjMU9wRTFVMlQ4ZVJWMVBqR0cySnJ6TEVSODNLaTkwQzVicGNTa1lpYkd0YllEZFAyTHp6cVVRNWlCbnFjZkdYLTVERkpCaVp0MERfRzV1TEV3ZGxHV19HWTB1cEJ3?oc=5",
+   "source": "Plataforma Media",
+   "src": [
+    "34938fdb"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Dell",
+   "date": "2026-12-17",
+   "title": "Dell Is Down 49%. Is It a Buy for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd3VESjFvWmVhbTNTN2lZaFBBUm1NTnBvVDdUc1RNT3AtY3UxeWIwSnZuNzlvRzN4RXhfZjRWeWdONktSb0ttNUNQcmhLRzNjYmlucDltM285VTEzQ0dvRV8yLXVjWHdvekdJWUVNNEp0QUc3cnI5eWtiMTRDTDhEMlZWVGhXZw?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "61c1a187",
+    "9fda6320"
    ],
    "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Dedeman",
+   "date": "2026-12-17",
+   "title": "Dedeman data breach exposes emails and password hashes",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEVqcUYyeU9vS3ZiTVFabE5MbnhaVW0wd1ZoZVZ6T0loeFR1c3J3bE1heTJWeUk0S2ptUndCNkJGRHB4d2dJVHk2NENxNmRPRHBIWjdZUHU5aDhLaXJUUWxic3dPdVgtRXNPeUhMX2NqTFo2dUtnRlZWT2tyVUx5dVJYVy1hRlhSVWQxZ2VRSnN3ZzA?oc=5",
+   "source": "Bitdefender",
+   "src": [
+    "ba242807"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Claude",
+   "date": "2026-12-17",
+   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5",
+   "source": "Reuters",
+   "src": [
+    "056213ed",
+    "0e5d1c60",
+    "159148d2",
+    "a2573de1"
+   ],
+   "sources": 4,
+   "aliases": [
+    "anthropic"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Busters Towing",
+   "date": "2026-12-17",
+   "title": "Exclusive: Busters Towing confirms cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0WHRZdnBRMGtjRkxPb2o1UG9vRGhEeTZUZ1BNVXBDSGV3bkVhcTFYeVF4TDV1VGwzbzh2ZVdhMHpVTlp3eTBDVlVhZTNmMEpBaTZxRXFZaVR4MGQ4bUFZcU8xTTItOXJOVVpMckJpQno5UEVy?oc=5",
+   "source": "Bob Mackin | Substack",
+   "src": [
+    "2b718af0"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Andover",
+   "date": "2026-12-17",
+   "title": "Andover Says Cyberattack Notices Could Go Out By Month’s End",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd052SU42dDRobmIza0NxZjhtbExxVmRkXy1udXp0M3JUdzNkbS1PVHRSTDhlb09fWXVDS3JrNVZ2MlZjOXVEMXZJQ2p4TGZjWjYyNXBvSF9KVTdFMjFrS1hqWHpNb3ZqeFd2aDg1Sk92eDR4SjVGcTM0QXJlSGtlN3JaQ2UzcUQxUXNYLU1VOA?oc=5",
+   "source": "andovermanews.com",
+   "src": [
+    "9e603978"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Allstate AI",
+   "date": "2026-12-17",
+   "title": "Allstate AI Cyberattack: 3 Functions Hit Since Nov. 18",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3dSYkJpbnRXSmJpU0VHUFkta1doamlMRUk0b0JRMzljTVRxbXNmempZMzJWQXFZWnhwaURVeVdtMFRRRlh5N0s2VGZhaXlKalp2LUZ1S05fc2lQbWQyWTJMbnJKWGFlQUgxcmlSMm9FVUxybnVxanVOSm5HRTBXcDFxVHgyaWg0WlZOdl92RFZQTFpDQ3ZOVQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "AG Insurance",
+   "date": "2026-12-17",
+   "title": "AG Insurance discloses potential customer data breach",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0hiZktGTEFERzFpNVZQN0JINnNJVTN1N0s5TzdBVUxPVVMxWWx6bi01dVBpTV9WMWdOdnA5YlJRa1NITUVJSU15M2FFV2poS2hjQW9QZGI0NTlaUmhPUmYzWE1xYk5mU2p2Z2VmZzhxZi1pVm5WZlRESk10LUpRMjVB?oc=5",
+   "source": "Coverager",
+   "src": [
+    "949c7636"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Aena",
+   "date": "2026-12-17",
+   "title": "Aena data breach also hits car park customers in the Canary Islands",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUlBa2k2N2lJNW92eC1VT2pIcTV3M0xNSE9kTDg1VjU0aDBjRF91OVJ1WnpLVy0ydjZWbWhSUXFZOEx6RFNSbVZsS29JWkVrT2JzRV9EZGtRV0YwWHVheDdCMkNrTmM4aWN2ZXJ0S0pmOTRHbGVpUkJwcV9WaGl5Unk1c2k2U0xXMVlRRzhhQldaa2psNWhxSE9CbUNEX0NmODJ2LVpPUmxVZXV5YjhEcm9KcFZ1b0hBS21pRFUyVU1OVkJ3X1hac1RELWhrUC1GcERFeUJZWVd5dw?oc=5",
+   "source": "Teneriffa News",
+   "src": [
+    "e49e0fca"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -208,10 +381,13 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDhnNUZrR1YyeW44b2dKaUpVNEh6Y0VHc3dsNm9kcWcyYlFxQXpIb21fd2NJYUluM1d5UjRTVVpPU29PTzdTOC1UUEtXWDhsNXhRR3NKeGpkYWhrekZ5OC1MQ1E5YThqekNRLUxsbDNDQVQtUUpyZTJmbWtSY1JLTWJNTG5rUXlZejA2UGpaUdIBlAFBVV95cUxOYjdpWTRubVlvb2JtT2ZXQ0NKbUtwa0EwOEQ4bDJ6V01wUDN5YmdWOXNUZjdpdnhoRlBYTF9lMFNrOGhxY2JBWGc4czFGT2xmLVRiVC1rQXNkZXdMczIxTkJ3RDZETVI5bHJIYmZGRHdjaXdJY2JmZlpoNnEzeFFQX0plbFVLWVRhbnRLenhMM0xyLTFh?oc=5",
    "source": "CNBC",
    "src": [
+    "43a4d05f",
+    "9e39181f",
     "d2e237d7",
+    "f669fc3c",
     "fb772310"
    ],
-   "sources": 2,
+   "sources": 5,
    "aliases": [
     "charles schwab"
    ]
@@ -227,12 +403,13 @@
     "0579afb0",
     "0aa55eb5",
     "0bed775d",
+    "5f96794c",
     "6a2126ed",
     "80e0d647",
     "d092c234",
     "e19150aa"
    ],
-   "sources": 7
+   "sources": 8
   },
   {
    "type": "breach",
@@ -242,9 +419,10 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejNCeXRGQXpVU3BQVFNVd0JsZDU4Y0JRdjBZX21GTks2bTVpMmh0cGc1eHcwU2lIMF8waFEzUEVYUS1DTnFkczdqeWZhcVNEdEVDaG9ROElNbERvV0VFU0IxTWpxYV9IZWtTc0ttY0ZocE5Xb0dqTGV0ak1xdEZPeVNoakpfNWVE?oc=5",
    "source": "CT.GOV-Connecticut's Official State Website (.gov)",
    "src": [
-    "9dd7cdb5"
+    "9dd7cdb5",
+    "9ee71e3b"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -478,11 +656,14 @@
    "source": "Forbes",
    "src": [
     "159148d2",
+    "ad80d958",
+    "b9fa0999",
     "dafe4127",
     "dc060432",
+    "f20382f3",
     "f42343e8"
    ],
-   "sources": 4,
+   "sources": 7,
    "aliases": [
     "justice department"
    ]
@@ -584,6 +765,18 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "American Airlines",
+   "date": "2026-12-16",
+   "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "src": [
+    "2612f038"
+   ],
+   "sources": 1
+  },
+  {
    "type": "breach",
    "org": "Allstate Reveals",
    "date": "2026-12-16",
@@ -615,9 +808,10 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDJ3dC1uMlJ1SUlLb2dPd0ozejdkLVlPZ3FrUy1ZTkM1c09xekRRTGZPeXR6bXVYaTRSVmY3eWtyVkMybU9CWGhpZU9ldlNEQWw0dE1FcmdFbXI4N1JRVk4xRjR1Q2ZHTV9SckhEdHF4d3I4UEFNZ0NpODc5OWZGX3J2V0hZaXdCM3pVelItelBNcG9YTnNxNEV5VXo3Ykk?oc=5",
    "source": "WCAX",
    "src": [
-    "15f72dd2"
+    "15f72dd2",
+    "8382174c"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -804,12 +998,13 @@
     "7d10f35d",
     "915ae614",
     "a0e5efe6",
+    "aab8969f",
     "aadcce71",
     "adc9c0b7",
     "c27f601d",
     "ecc69de2"
    ],
-   "sources": 12
+   "sources": 13
   },
   {
    "type": "breach",
@@ -1306,9 +1501,10 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObzhvY2VEbFl5c1RyNTZDUlRmQVBqZnpkMldMNnZrOW9wUmc1VVlGNGs4d3FXRVV2VWtPU1V4dldRbU15a3Q1VlRPZXdKR2lYTzNyRnA4bEQ3aXNUT2luOXhzUWMxVTFZS0ROejlKaDdBVTExYXZBQVRjMUF0UUFiczdyTzBpMWZJclVfTXZHNlZFUUxVbDBjdW9KYXk0ZzVhc09TWVlKSFNEbzBEaF8yNTJJbTNJcmc?oc=5",
    "source": "Bloomberg Law News",
    "src": [
+    "cc445464",
     "fe6a1b15"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1379,7 +1575,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 47,
+   "sources": 54,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -1389,16 +1585,23 @@
    ],
    "src": [
     "01b11db1",
+    "056213ed",
     "0579afb0",
+    "09627198",
     "12d7d60d",
+    "1ae358f5",
     "1c348bde",
     "220a89d5",
     "2612f038",
+    "2a216d93",
     "2a8bf274",
+    "37057837",
     "423f11ea",
     "43a4d05f",
     "4b33783f",
+    "5a99e233",
     "6f714af6",
+    "74d1bcb9",
     "7728240c",
     "7bab8f57",
     "80e0d647",
@@ -1427,8 +1630,8 @@
    "sources": 34,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -1467,8 +1670,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -1779,9 +1982,10 @@
    "source": "WTNH.com",
    "src": [
     "7803a75e",
+    "9ee71e3b",
     "a1c9fe4c"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -4624,8 +4828,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
