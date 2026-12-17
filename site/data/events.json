@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-16T21:24:10+00:00",
+ "updated": "2026-12-17T06:38:54+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 141
+   "count": 144
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 34
+   "count": 32
   },
   {
    "name": "Google News: data breaches",
-   "state": "ok",
-   "count": 47
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The Verge",
@@ -70,7 +70,7 @@
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google Cloud status",
@@ -89,6 +89,32 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "US Justice Department",
+   "date": "2026-12-17",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "T-Mobile",
+   "date": "2026-12-17",
+   "title": "T-Mobile Outage in Washington DC: 12:45 a.m. Reports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXA0WFZlRjNHTjVCYko4bExrbzVCT1h2UFFGTjdTaEZxNlFDT2MybWdWVkMwWW54TFBVVHVFZkZOUnRMNTdRa0tUdjVpbHpvNFctU2RMZmZRSG1MVUI3R2xobGVLWGFhbThWd1AwakplcVBWOWg2TGktY0NWUlB1cXlWU2VCVUdVdXNLbFpR?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "0579afb0",
+    "0bed775d",
+    "aadcce71"
+   ],
+   "sources": 3
+  },
   {
    "type": "breach",
    "org": "Zendesk",
@@ -199,11 +225,14 @@
    "source": "Inquirer.com",
    "src": [
     "0579afb0",
+    "0aa55eb5",
     "0bed775d",
+    "6a2126ed",
     "80e0d647",
-    "d092c234"
+    "d092c234",
+    "e19150aa"
    ],
-   "sources": 4
+   "sources": 7
   },
   {
    "type": "breach",
@@ -379,6 +408,18 @@
   },
   {
    "type": "breach",
+   "org": "Hostelworld",
+   "date": "2026-12-16",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Homebase",
    "date": "2026-12-16",
    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
@@ -437,9 +478,11 @@
    "source": "Forbes",
    "src": [
     "159148d2",
+    "dafe4127",
+    "dc060432",
     "f42343e8"
    ],
-   "sources": 2,
+   "sources": 4,
    "aliases": [
     "justice department"
    ]
@@ -716,9 +759,10 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91djJxY2JMUElwOUVocFlrN2hBV0xISUF1ZGNJWmlDdGdFVkZicEhsLXZKYko3QlZIQld1a0ViaGs5eXNwWjI5S0ZFTXVUckpaWDFDOHRIYmM4RHZsNnJneG9zV2FMbUkxbUN0Z01oVHFydEFJY1Nj?oc=5",
    "source": "Claim Depot",
    "src": [
+    "ebe582c2",
     "eefa1f74"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -789,9 +833,10 @@
    "src": [
     "28ea1ac9",
     "2b1dfa61",
+    "ab1a1c54",
     "c0cf2dd0"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1334,7 +1379,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 46,
+   "sources": 47,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -1348,6 +1393,7 @@
     "12d7d60d",
     "1c348bde",
     "220a89d5",
+    "2612f038",
     "2a8bf274",
     "423f11ea",
     "43a4d05f",
