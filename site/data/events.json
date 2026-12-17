@@ -1,16 +1,16 @@
 {
  "_v": 1,
- "updated": "2026-12-17T13:48:10+00:00",
+ "updated": "2026-12-17T22:29:57+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 145
+   "count": 147
   },
   {
    "name": "GitHub",
    "state": "ok",
-   "count": 11
+   "count": 10
   },
   {
    "name": "Cloudflare",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 46
+   "count": 43
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 38
+   "count": 57
   },
   {
    "name": "The Verge",
@@ -91,6 +91,67 @@
  "events": [
   {
    "type": "breach",
+   "org": "Zones",
+   "date": "2026-12-17",
+   "title": "Zones Data Breach? Attorneys Investigate Hackers' Claims",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4eUNEek5FT0MzWHY3LXNfcmlmRzBQNWVzeTc2eUJLMGFQajNvSjVWLUR4WHEtNU9xbzBTV0djaVpXUEYtbmdjX05DOXI1S3NYTzR4YkxHMWFtMEhUR3RtNlBEcVRxVC1WNUtESnNUelNKZkJxYmVr?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Wimbledon",
+   "date": "2026-12-17",
+   "title": "Wimbledon, Liverpool FC and TM Lewin hit by data breach",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZmbTlhcTl1bkV0SjI3VlBuUG1DdFRJRWs4Z2NkVHJkTWVoVHpXLXg3cTY4RFE3LUlTdzBFNkpWSmhfdmlxYm54b3Y1Y0hmZ0hGbkZ3cXBoRVdYZzZpWUo5S3RpU1FwWDZ3Sm9ON1kteEhiTVd2SUNXVXQ5T000RjdJX3NXYy1BMURlR1RoSFZYRDlCcjY2dS1MT1lHaWpYaTJXQTliRmdiN25fNFZYWnRMZw?oc=5",
+   "source": "The Times",
+   "src": [
+    "2db62998"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Willful",
+   "date": "2026-12-17",
+   "title": "Willful says some customer info accessed in data breach",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVDA3YW53ZkZadDJQQW03S0M0ZzNudlgwVFlQRkpTWFc5Uk5UMFRsTzF0YlNTWUJyT0lUN0YxS3RYZENwdUh0bUMtZmE5US04amZPMWIzRzFMLVh2c2dGRlpqVGJwUzZkUzV5emhXejNMWWJ4TmpuZDFQNGF2QnhEbUx3dXdyUQ?oc=5",
+   "source": "Toronto Sun",
+   "src": [
+    "d136fdd3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Voya Financial Advisors",
+   "date": "2026-12-17",
+   "title": "Voya Financial Advisors data breach exposes Social Security numbers",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYzJSVER4QVh1SHczWnRrM2dzcy0wdF96WVRPR1d3cU54WExTdVpyN3AyXzlHaFdTWkNxUmdyUjhwOFFxMUxXWHlVaGVCcGhOUnAzZWczNVV6Skc4Y2tMMC1URkRzQXNIZkdIV1ZCaTVYS1BmNEV3VVdJQzE5czdiRElEazYzbjVWTldESmgyTmxSNC02dldUeExn?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d",
+    "eefa1f74"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Utility",
+   "date": "2026-12-17",
+   "title": "Utility Data Breach: What to Do If You Were Affected | GOS",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHhyTnRZX1UxTTlpSUx3Q0VqZkFLMUN4d28tQThfQUN0U3Jubmc3NW1jMmFUdWFCM3ZwOEhBQlJXUFJGQmZ4NDQ2LVpxSVZKNlNaTml3aHE4QnFESWQwWTJ3RjZVSExQVC1BYVlNT01tSllIcXJLVW90dTZseDltYUFpZWQ5bVVqNFcyVXdn?oc=5",
+   "source": "globaloilshock.com",
+   "src": [
+    "5015c611"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "US Justice Department",
    "date": "2026-12-17",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -98,6 +159,18 @@
    "source": "BleepingComputer",
    "src": [
     "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "TM Lewin",
+   "date": "2026-12-17",
+   "title": "Wimbledon, Liverpool FC and TM Lewin hit by data breach",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZmbTlhcTl1bkV0SjI3VlBuUG1DdFRJRWs4Z2NkVHJkTWVoVHpXLXg3cTY4RFE3LUlTdzBFNkpWSmhfdmlxYm54b3Y1Y0hmZ0hGbkZ3cXBoRVdYZzZpWUo5S3RpU1FwWDZ3Sm9ON1kteEhiTVd2SUNXVXQ5T000RjdJX3NXYy1BMURlR1RoSFZYRDlCcjY2dS1MT1lHaWpYaTJXQTliRmdiN25fNFZYWnRMZw?oc=5",
+   "source": "The Times",
+   "src": [
+    "2db62998"
    ],
    "sources": 1
   },
@@ -119,6 +192,18 @@
   },
   {
    "type": "breach",
+   "org": "Redis",
+   "date": "2026-12-17",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "PSG",
    "date": "2026-12-17",
    "title": "PSG data breach: client information accessed",
@@ -131,13 +216,50 @@
   },
   {
    "type": "breach",
+   "org": "Princeton Management",
+   "date": "2026-12-17",
+   "title": "Princeton Management Data Breach Exposes SSNs and Financial Data",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZldkTjlsMXRXOGlMMDdrbERpMkdEd0tRWnB3UG4tRHQzME1HbFBYN0p6UHJ6Yk1HeVExNnhDYWNNUTh2aEdjWUFDM25SMlNpeDRKQUlreFRKcUxpbEtBS0paNDNhSXNhNTh0OS1weHZZWHFrUmc?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Poland’s Orlen",
    "date": "2026-12-17",
    "title": "Poland’s Orlen hit by cyberattack, halts gas trading",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVJybTNubDNjTVJXUjFoanlKLVl4X09SV2pPekFqeml4Z0pEMEcxc3hBbGx5djd5WUxvajBVaTVHSU1STjYzek4yelktQmlIR3p2dXl2cTIwdGtCU0tJRVRuVi10VUI5UXpWU3BoeXVRUGxjOXlRZEE4emk4SDVPT184WlBCdw?oc=5",
    "source": "WSAU",
    "src": [
+    "e50fd78d",
     "fa128189"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Poland’s Energy Sector Faces Another",
+   "date": "2026-12-17",
+   "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODc4ZnUxMWhnQ083WkNQWHd2eENuX1ZLZDBOMTBzdTY3d3EweTY1UFhmNFpmWnQ3cm9VZUZtVVh2U3EybEhNZDVwc2ExNDFGcU5qWVJtTVNmQWhOdVJyMUJTWGozcnh5Zm9wX2M3djNQWDZlbFdpeEtiT1p6VE0yUGJsNUNpS1Z0SUdQQ29LdEZUX2VLLWxnVmE5bTJFVzdzbDFXbGZZaHcyNW9WdERENXZROGVISFlHYXJ3b3Rn0gHDAUFVX3lxTE1jUnhzVVNhWmJRVlBlbDE0VXRPaC1zbElOMk1uZ0V1TEhvMHFES202RzI2V01DMDB5SWtIaEFsSTdfUUNFLWhZR09UVFhWRWpRR2ZmRVFVRUlVbjZSd000V0dybGZuZ3ZLbV9GVWxSX2dfUFl6eTN3SmdSOXpfUFI5YVdkQS1nZmRuQzI4aWlubG50Rk1JRTBadzFQNTA2Q0cxRjNGdTU5T0Z1YnRkY05sa1NFenVnb0swLXdIWWF0QkwzOA?oc=5",
+   "source": "Security Affairs",
+   "src": [
+    "93b2fea5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Pearland Pediatrics",
+   "date": "2026-12-17",
+   "title": "Pearland Pediatrics Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEdnNnhrT1JJcE5HNnNXM1A4SWRqc3lXWHpCOWd2SE9kXzYyWTMzNHpSM2VNa29ieTVxY21Yb0l5ZFlxVGZ6ZEZsTnBzVXFSUHdPR2wyZkROOEc1ZWRLdXZHeU95aVpjaVAwbkFWRFFIREQ4VTdsd0pPMmNqdGtLSm1hOVo?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
    ],
    "sources": 1
   },
@@ -155,15 +277,40 @@
   },
   {
    "type": "breach",
+   "org": "Omega",
+   "date": "2026-12-17",
+   "title": "Omega discloses data breach involving third-party component",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHIwd3VGdE1obFQxZkJ6a21DYVpSc0o0NUhjY1VyWjUzMmdQZXNCdER5czdIdUxXWGl2NTQzcE5kMm5GSUVOSDNpdFRNTV9NU1QxeUdWR3ExMjlQZi1NWmM5VWpoY09LOGo2Rk1pOTl0LWNLb0ZmMmFNM1QxZFZud0prN1VaNkNzZHlLdmNaOVZiUnM?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Nova Scotia",
+   "date": "2026-12-17",
+   "title": "Nova Scotia says alleged ransomware group behind cyberattack has made contact",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVW9JUlZSYU81MjBvQkkwRk1YZjZOdjNuMWZTbVhjcElOTHNLYjA4bi13eWRrR2gtazVKRzd4U1BsYUZNcUdSLXdld3dwRlpQQWN6eEo4NDFwTkJnNExwdXF6cWFRREMtUm9NaVg0OTZ4eFhPeXc?oc=5",
+   "source": "Global News",
+   "src": [
+    "40499e19"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Microsoft",
    "date": "2026-12-17",
    "title": "Microsoft Flaw Exploited in Cyberattack That Breached DOJ Emergency Alert System, Stole Phone Numbers: Report",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkdpYng5QnlfWWdUdXFCRFpOcEFnb2xwcFhpalZZaW1ibVI0UzR5cVBsLWZraUtlX3BUSzNOWlNZSzY4SHJ3U1ZkVTdJQTBQNVhuQy1RNGVyVnlOOHVpQUVDckNERkVjNFRERnVsNzlKb1BjcExYYndycUJ2bmNjVVVGbEpkUk9s?oc=5",
    "source": "Benzinga",
    "src": [
-    "0970c87a"
+    "0970c87a",
+    "3c56e55f"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -174,6 +321,18 @@
   },
   {
    "type": "breach",
+   "org": "Liverpool FC",
+   "date": "2026-12-17",
+   "title": "Wimbledon, Liverpool FC and TM Lewin hit by data breach",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZmbTlhcTl1bkV0SjI3VlBuUG1DdFRJRWs4Z2NkVHJkTWVoVHpXLXg3cTY4RFE3LUlTdzBFNkpWSmhfdmlxYm54b3Y1Y0hmZ0hGbkZ3cXBoRVdYZzZpWUo5S3RpU1FwWDZ3Sm9ON1kteEhiTVd2SUNXVXQ5T000RjdJX3NXYy1BMURlR1RoSFZYRDlCcjY2dS1MT1lHaWpYaTJXQTliRmdiN25fNFZYWnRMZw?oc=5",
+   "source": "The Times",
+   "src": [
+    "2db62998"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Linxo",
    "date": "2026-12-17",
    "title": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France",
@@ -181,6 +340,70 @@
    "source": "Plataforma Media",
    "src": [
     "34938fdb"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Illinois",
+   "date": "2026-12-17",
+   "title": "Get Covered Illinois confirms data breach as cause behind system outage",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmxKSGR5eTlXMmdRMDAwaUNOWUdrVzRHYnY4cTJyaC1TajYtYlVLZTZEeWVGTUNaUk9CdnNPbHB2ckpUdGU5TUZ4TE5HcGp3SllrX1FYSzRXRnpKcFlVM2x5Z2ZvV2RxTnVsRk5DT0dTdzlaU01zMm50NXpEQ2YyYmlYd21wZUxDLVNyVXVOb1d6ZTlrTUtRWnZMTTRWUHZRdDZEMXBGR0ZfQdIBvgFBVV95cUxPaV81THZzbS1mSGpObWxXQ3dyYXdDX1pBVUplczhtTXA2aEVudEdvVGh5WmtwaUVfQ0JPS0F2QUY5T1NDMnlUejhWRENfNzYzQ1hwUndRZGphZFpFUkxPVFBhb292TkxMMEdyVElwNWdsUEFWWHhPYTI1dTluY2RXZTBPeEtBcDY0Q0Z0Y2xsaUpZTlFHWUttSlRjZnJWRmV0eGlpZzMzOE8zenpvTkpaMWRjVzc1bHVXUUFfRTNB?oc=5",
+   "source": "WEEK | 25 News Now",
+   "src": [
+    "382dd278"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Get Covered Illinois",
+   "date": "2026-12-17",
+   "title": "Get Covered Illinois confirms data breach as cause behind system outage",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmxKSGR5eTlXMmdRMDAwaUNOWUdrVzRHYnY4cTJyaC1TajYtYlVLZTZEeWVGTUNaUk9CdnNPbHB2ckpUdGU5TUZ4TE5HcGp3SllrX1FYSzRXRnpKcFlVM2x5Z2ZvV2RxTnVsRk5DT0dTdzlaU01zMm50NXpEQ2YyYmlYd21wZUxDLVNyVXVOb1d6ZTlrTUtRWnZMTTRWUHZRdDZEMXBGR0ZfQdIBvgFBVV95cUxPaV81THZzbS1mSGpObWxXQ3dyYXdDX1pBVUplczhtTXA2aEVudEdvVGh5WmtwaUVfQ0JPS0F2QUY5T1NDMnlUejhWRENfNzYzQ1hwUndRZGphZFpFUkxPVFBhb292TkxMMEdyVElwNWdsUEFWWHhPYTI1dTluY2RXZTBPeEtBcDY0Q0Z0Y2xsaUpZTlFHWUttSlRjZnJWRmV0eGlpZzMzOE8zenpvTkpaMWRjVzc1bHVXUUFfRTNB?oc=5",
+   "source": "WEEK | 25 News Now",
+   "src": [
+    "382dd278",
+    "6c418269",
+    "97673a29",
+    "f70b8406"
+   ],
+   "sources": 4,
+   "scope": "126 customers"
+  },
+  {
+   "type": "breach",
+   "org": "Gastroenterology & Hepatology of CNY",
+   "date": "2026-12-17",
+   "title": "Gastroenterology & Hepatology of CNY Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDZsdVFnaDBoS3VaaUNueHU3TmU2Q2d5R1NGV3VEa1llMHhmQVEtaUlZS2ZiLXFKOEdFMXhZaDBlM0NNTmRxS0FRel9hdm5zbVFTM0k2bXJFQW5yTzlnN0p0RGFRRlV3RjdSMXUxdkNzbVQ0MjExS28tRm1QbUNNTUNoQWV5ZHlxaV92UG9HWTkxdDQ0UEJMYQ?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fields Insurance Agency",
+   "date": "2026-12-17",
+   "title": "Fields Insurance Agency Data Breach? Attorneys Investigate Reports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWpuc0l3OEczdTA0bmtNS0JsdWFWZDZsNE5Kb25jUmVIT01iSlNCMEczZEQ0XzFWSkNzMV9zdUVvQThzRHJqU012VmtfUFRLaVJFRFotVURBRWhjWTcxQXB5ZlJQVHMweUd3Wk1lSkxEbjF5MDhTeXhLRlcxd3dvOFhtZ2xKMUFRazJDQlAxbw?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Delta Air Lines Facing",
+   "date": "2026-12-17",
+   "title": "Delta Air Lines Facing Data Breach, Price-Fixing Allegations Amid Litigation Surge",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWdzczNNU3UzOUpwMVVIVG9NdTY2UzZ4Z0diTGN3cnBXU3g4TGpqcHNkUjN0NE56d2E3QkpSNHNOQUxfNDB4UzBJN0RWVWpoYjNhSXJxTDN6cURjZGxzV293dUVOTWZYd0ZhMXFYNTA0V25Td3c4MHowNTBsaUJwa0RvNTNGYWdhWVo4dktrYVJsSEdiLUVqdDNrVVNROXBYTnZERndPVzZLYnBQSWduWlpRUl9CaHFmU1VjMlNTLUl4UUdkSUVHWTlhTQ?oc=5",
+   "source": "Law.com",
+   "src": [
+    "35d1832d"
    ],
    "sources": 1
   },
@@ -212,6 +435,18 @@
   },
   {
    "type": "breach",
+   "org": "CNY Fertility",
+   "date": "2026-12-17",
+   "title": "CNY Fertility Data Breach Potentially Exposes SSNs; Lawsuit Possible",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXhvcU93Q3BFT1hxNmJzeDZ3dW5YcnRISW43SVF1SlZfam5LV0F0TFZScl83SThKazUteEtfWjdnWUM0V3BIRmRaWTdSR3hCc3dwTGJXTzVSMDU4ei1xQnhxbWY4ZmZXV1YzUFVpWWhYaEh1QWtQdHpxVDVmN2JVcDlR?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Claude",
    "date": "2026-12-17",
    "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
@@ -230,6 +465,18 @@
   },
   {
    "type": "breach",
+   "org": "CDS Superstores",
+   "date": "2026-12-17",
+   "title": "CDS Superstores discloses cyberattack affecting customer data",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRFVEZ0d4MVZteXc0U19aTXN5T2k2UlUyVEdwdURCbmV0Sy1YWF9Mdy1ZdzBrTzdqYWRmUnBiRzNBaC1mX1VVRXBBRVcxUlhUa1ZTTHRsZjlfYnNXTnVqZTVhM0NKVkp5VllVTkEwSzZ1R0hIM2JuTVAtZUFhMXUtbnRDNWFSeE12dWd6UVJZaF91Y3FCUXc?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Busters Towing",
    "date": "2026-12-17",
    "title": "Exclusive: Busters Towing confirms cyberattack",
@@ -242,15 +489,98 @@
   },
   {
    "type": "breach",
+   "org": "Booking.com",
+   "date": "2026-12-17",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "src": [
+    "a000c5b2",
+    "dc060432"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Athene Holding",
+   "date": "2026-12-17",
+   "title": "Athene Holding cyberattack may have exposed personal data of many individuals",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "AT&T",
+   "date": "2026-12-17",
+   "title": "AT&T to Pay $59 Million to Settle States’ Data Breach Probe (1)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkx5c2hhRnltemxpQ0xCX09ZZXl1WE9fSzZ1NXIyTW5HT29sZDUzaFlNOU5lMnRHdC1Wb2JIWjRYWURmWlpZazlldDE4RGl0SFZIMzZDQ0t0NTh2VGVXQklwSUl3VURhZC1PSE94bXRiQmVhRVAtX1hUOTYtaHUxdkJuOW0tcjYxRWtnbmRNMUV2R3czTlBRY25YNi1tcWd5MklKU24wQnA0SklNT3drOXl3dw?oc=5",
+   "source": "Bloomberg Law News",
+   "src": [
+    "39ec5e1a",
+    "3d32085b",
+    "c27f601d",
+    "e35e6702",
+    "fe6a1b15"
+   ],
+   "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "Associated Medical Professionals of NY",
+   "date": "2026-12-17",
+   "title": "Associated Medical Professionals of NY Data Breach?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTkp3Z2RQaGhrcDBkdXMtU1RRVXJ0M0gxUUFWZ0VJSk9IWXJBLUlpcFVrenV4UGVELXAtYmw5SU93THpuWGE3MTRpRG9IUDRnZTBIMUlIRU5JMHBHeGZjajJfWWVCVjBwV1N4RWZZTHZ6R0pDejliVkpsZGV1N0RFV1pCTkVaOC1CRmxtVFkyVDNFUVJvaDkzZ3ZLdkVqNzlibUpJ?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ardian",
+   "date": "2026-12-17",
+   "title": "Ardian hit by ‘major’ cyber incident as hackers target finance sector",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEZoN0wyOU8wX1pFRWNkV2xvSmQwUHdydGJxcnZURGc1ZlgzZF9VZVRyZ1pvVGF1bERpaV9SOUttWGc2MUh0VS1waUpCeDI5dDJScFVyanRsVHZOME1oald5cDZlWlZIb2FCdklTYnRoOGltQUhWVFgtUnNjSVVpRENvNjdvRHluZVBKWmYxdjM5bzZiZ0xOSFItY1N2NXY1X3Z3cdIBqgFBVV95cUxQT3E3bkx6NGpMSHUzSDF6VjBnSURUUmlRODhKSUNJTGxqQ0IwMkxPYVU4bEdwNHgwRXdOVmdPZjlLTkpPNnlzcTlSSzZfNGVWc3JTS01pV3hBWkFsZFJRQ0dPQ1phVW1QLUxRajVNWk1RM1ZsZlktR3R0NFBOMEFPX1ZwNXJyRnZCX2haRDFjaHlfT0Z5RUgwa1htOW93cTUwMFh5TXRLMG5yZw?oc=5",
+   "source": "Private Equity News",
+   "src": [
+    "86ff6d60"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Andover",
    "date": "2026-12-17",
    "title": "Andover Says Cyberattack Notices Could Go Out By Month’s End",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd052SU42dDRobmIza0NxZjhtbExxVmRkXy1udXp0M3JUdzNkbS1PVHRSTDhlb09fWXVDS3JrNVZ2MlZjOXVEMXZJQ2p4TGZjWjYyNXBvSF9KVTdFMjFrS1hqWHpNb3ZqeFd2aDg1Sk92eDR4SjVGcTM0QXJlSGtlN3JaQ2UzcUQxUXNYLU1VOA?oc=5",
    "source": "andovermanews.com",
    "src": [
-    "9e603978"
+    "9e603978",
+    "fb8d87a7"
    ],
-   "sources": 1
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Amazon",
+   "date": "2026-12-17",
+   "title": "Amazon data breach claim: n0n hackers threaten to leak 102 mn records",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GdTM1NnNKRlBVZkU0WUpWMWpYVWt0ekN1SFNzRHJJWXdEQXo4LU5uTmlrYUZ6NU1yOURUeHBkWnAxNFdqNUlkOS1hN2JrVnQyQnNPdkpXTEtsMmtjamN0S0l0Rk1JNlktdGk3clRobF8?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1,
+   "aliases": [
+    "prime video",
+    "amazon.com",
+    "alexa"
+   ]
   },
   {
    "type": "breach",
@@ -381,13 +711,15 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDhnNUZrR1YyeW44b2dKaUpVNEh6Y0VHc3dsNm9kcWcyYlFxQXpIb21fd2NJYUluM1d5UjRTVVpPU29PTzdTOC1UUEtXWDhsNXhRR3NKeGpkYWhrekZ5OC1MQ1E5YThqekNRLUxsbDNDQVQtUUpyZTJmbWtSY1JLTWJNTG5rUXlZejA2UGpaUdIBlAFBVV95cUxOYjdpWTRubVlvb2JtT2ZXQ0NKbUtwa0EwOEQ4bDJ6V01wUDN5YmdWOXNUZjdpdnhoRlBYTF9lMFNrOGhxY2JBWGc4czFGT2xmLVRiVC1rQXNkZXdMczIxTkJ3RDZETVI5bHJIYmZGRHdjaXdJY2JmZlpoNnEzeFFQX0plbFVLWVRhbnRLenhMM0xyLTFh?oc=5",
    "source": "CNBC",
    "src": [
+    "0970c87a",
     "43a4d05f",
     "9e39181f",
     "d2e237d7",
     "f669fc3c",
-    "fb772310"
+    "fb772310",
+    "ffa83a39"
    ],
-   "sources": 5,
+   "sources": 7,
    "aliases": [
     "charles schwab"
    ]
@@ -403,13 +735,18 @@
     "0579afb0",
     "0aa55eb5",
     "0bed775d",
+    "38a56e37",
     "5f96794c",
     "6a2126ed",
+    "7b8ee684",
     "80e0d647",
+    "b1166d62",
+    "b8c69de2",
     "d092c234",
+    "d611c844",
     "e19150aa"
    ],
-   "sources": 8
+   "sources": 13
   },
   {
    "type": "breach",
@@ -592,9 +929,10 @@
    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
    "source": "BleepingComputer",
    "src": [
+    "38a56e37",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -656,6 +994,7 @@
    "source": "Forbes",
    "src": [
     "159148d2",
+    "38a56e37",
     "ad80d958",
     "b9fa0999",
     "dafe4127",
@@ -663,7 +1002,7 @@
     "f20382f3",
     "f42343e8"
    ],
-   "sources": 7,
+   "sources": 8,
    "aliases": [
     "justice department"
    ]
@@ -822,13 +1161,14 @@
    "source": "BleepingComputer",
    "src": [
     "056213ed",
+    "220a89d5",
     "94d83de3",
     "aadcce71",
     "dc060432",
     "dd923e22",
     "ff3c7a00"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "breach",
@@ -978,9 +1318,10 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaERhNjA4VkU0aC1Ub0R4VEhSZUNsZkt2VUFtN3RtQzlVRkRmWUxobWdlYjYxOVRhLUQ1MWptMHY4SmRBU1dreVdSWVBCOWtlZy1uMEJDU1BSZDlsNTJzOXp1clU4ZHFfcGd2aGt3eVlUYXlmVTQ3QTVKb1NKYzh2SWNQT3lEYm9weTA2WkVDVmVPeENfZU5uSE5KVTczZ2htMDlUdnFHZmJmT3dZcjhaYlFtWDlfU2JfTGM0?oc=5",
    "source": "Nebraska Public Media",
    "src": [
+    "429cfd58",
     "af07a0b7"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1575,7 +1916,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 54,
+   "sources": 55,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -1611,6 +1952,7 @@
     "a2573de1",
     "aadcce71",
     "c861d37b",
+    "d2beca54",
     "d611c844",
     "db1b5e77",
     "dbeebd0e",
@@ -1630,10 +1972,10 @@
    "sources": 34,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -1670,10 +2012,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -1929,9 +2271,10 @@
    "title": "DoorDash Sued Over AI-Powered Data Breach Linked to 274 Million Emails",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJDdlJsOFVJS0dIT2F3UFV3MHJBXy1xTzQzekdjS2xGSXZvdmxMZG9iY1A3WFQ1VHN0aHMyQ2doa0hZZzRiYWFpRkxhX0hsMzFPcTZLTUowQk5uYTAxUmRPRDhsRW5LVmZDbHZza0JfeGlSWk1TbXU0eWZUZmdXTUY2X29INmt0dmpB?oc=5",
    "source": "Law Commentary",
-   "sources": 4,
+   "sources": 5,
    "src": [
     "5edf5f4d",
+    "62632319",
     "c5f74d65",
     "f31a9ca3"
    ]
@@ -4828,10 +5171,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
