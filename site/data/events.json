@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-18T05:55:30+00:00",
+ "updated": "2026-12-18T13:24:00+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 147
+   "count": 149
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 40
+   "count": 44
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 52
+   "count": 51
   },
   {
    "name": "The Verge",
@@ -91,6 +91,19 @@
  "events": [
   {
    "type": "breach",
+   "org": "Poland's Orlen",
+   "date": "2026-12-18",
+   "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVBQ1c5LV9udURDdjQwS1pPclIyZm41bi1uX3gteUQtcG16RVJXdFJveU5uS1ROTHg3WGFCNS1FNUczNDhiRlhKbk4wUWthQURRMU96R2E4WlVXdzNzRzVIYzlLaHpfQXJtVzRQcDVZTUl2QjVVTEZxZnVNNFE2S3M3S0Q3TFF5bEVsdnFNY21SdExVV2IwN0hic0lVR2Q4ZFA0emRNemVUM2V6UTU1WVpDNk5UYVlKQWRaYVFB?oc=5",
+   "source": "Euronews.com",
+   "src": [
+    "b4120823",
+    "f42343e8"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Nevada Health Link",
    "date": "2026-12-18",
    "title": "Nevada Health Link says data breach affected about 41,000 consumers",
@@ -109,9 +122,10 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUhCWjU3b2RWOGRrUURZWVpySU9hVXVZdndhOWtyMjUwY08tNXlNdmtrSi05LXphOGs1ZHpqWGJpTXo2UEpIbmdCTmJBb1V2d2xHQUktY3ZDb1ZTekRBTFdyQnBvR2dXZUt1akdqQmhsSHBwdGE4YzEzdEt6X2w1TEw2b3p0R0drQ1JUeEcxTHVhWTR0?oc=5",
    "source": "Yahoo",
    "src": [
+    "cee9ea51",
     "f42343e8"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -126,6 +140,20 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "MercadoLibre",
+   "date": "2026-12-18",
+   "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEtlU2ZqVkpNOUd4VVZRMkh0LVZqOHFHeGFOUTJhRTRXQXhYQ05PSjJYOWFRMlNoVlRoVjd0bU9UcXdQS2hyQy1CUEJUNWJ1dTh4SDA0cGk3MXJwTUY2QnotemJ6MHNBMURkS0lhMlBqMmhKeURYeWEwS09mWUs0Z0FPRGxkNWwwS0JadFhKMzl2YllKcnFTQVV0VFJQYktzWGNFWmRpLVkwVzA5amNGdVhnc3JQY1NEQ2V3Wlh3X2g?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
    "type": "breach",
    "org": "Kosé",
    "date": "2026-12-18",
@@ -134,6 +162,30 @@
    "source": "Global Cosmetics News",
    "src": [
     "bc2ec1cd"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Hong Kong",
+   "date": "2026-12-18",
+   "title": "Hong Kong’s Cyber Incident Surge: What to Do Now",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1dZWTgwNk43VEFIY0k3YURvRGswN1VRM1BFZnk2QUZ6cktSblpzcy00SWN3OXVyUV9lRTh3ZXp6T1BXMEphUzVLOFJkMlE5WUJ6RlRZMWZhemhtQi02VTNWYWNockg4TDkyS2ZZdS1GNnM1NlU1OE04ZlF4UGQ3RnExdU1UZ0NUNWl4N09n?oc=5",
+   "source": "kpmg.com",
+   "src": [
+    "16f45acf"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "HHS",
+   "date": "2026-12-18",
+   "title": "HHS orders Kentucky radiology practice to pay fine, make corrections following cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd0FkbWdFcEpRYmJLYjFFblNQb2dVQkEzbEFtaDdiNXFvN2dXbU1VU0pFejlHUHVyT3J4MDdKN09pZy1idUJJNG95Zm43ZHpucURfamwzeTdmcTNlczFyTTAybFg2T2liM1B0czNmeGI2b1M2XzVIUDVPSGd4YW9YMzlpaGJ0VXRJU19vYWR0UWx2RVdwdEpzZVNpMGYzN3JoY3didDU2elFHVTZOR3h1X1d5S1lfenJTSGNnNFQ3d1VSSVl1NTJDRVFIb0ZtM0lXYWlCUF9CNGhPQllCeWVTZlIxczJ1VnR4MV9GLUpUQTZhcnlmYkE?oc=5",
+   "source": "Radiology Business",
+   "src": [
+    "1cf5759d"
    ],
    "sources": 1
   },
@@ -167,13 +219,38 @@
   },
   {
    "type": "breach",
+   "org": "Anwar",
+   "date": "2026-12-18",
+   "title": "Anwar Orders Stronger Cyber Defences Against Tens Of Thousands Of Monthly Cyberattack Attempts",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ2dta0V5T1hlT1czUkFNN292UTlyU1oyc2p1Yl96T0dwX2YwcEdjYnhPMHNwNXBQNWtwUDlnelp4NThOX01LNVhkZE9JSWdaUElwUzZRZHJKUGtPczhGSGRBQkJTMjNISjlfR3p3S1ZENzNWMjJPcVgzeDhhalJxRDl4STlRVkFOUkNDQm10eFBKQ3l3b0JRZEhnSC1fUmZ2NjkzRlpRZXQ0enhHRm5jRDgxNHlNOVhTVXVoQ2RNanNEenVSMEh6enZVQWtyZlVULUkyX1ZTUDVEMHlad0NudUtwVUtCYjlUb1E?oc=5",
+   "source": "NewsCord",
+   "src": [
+    "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "AMP",
    "date": "2026-12-18",
    "title": "AMP Says Third Party Data Breach Accessed Mortgage Client Data",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNam9KNk5PZmxsQzdhZzNUT3Nsam9HSURQYV9fcnNfeDFUd0tCNWRYcmtKS2dJWGtENmtvTXg5b2RacHUwSWhET25FcEdyRzZLV0Q4R2plZkJMZDI3N0laWmhEdTloZG5OaHpybUFmZFpTZXRDSkVLVUw4d1E0RVFVZDNOaFZteUFhMGZOMkdEWEw5dkVvM1B4dE94ekJuTWtCME9hUlF2YUpMTFNQbVdDdHFKTHRwN2JSUGw0MEp0dFhMY1BndWZJ?oc=5",
    "source": "Bloomberg.com",
    "src": [
-    "b1166d62"
+    "b1166d62",
+    "ece161ad"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "1Password",
+   "date": "2026-12-18",
+   "title": "1Password links November security breach to fake job interview",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
    ],
    "sources": 1
   },
@@ -246,9 +323,10 @@
    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
    "source": "BleepingComputer",
    "src": [
+    "c5c367ec",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -371,9 +449,12 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmpUT2RMQjU4TGZ1TG90ZkI1OXVHaEZWVldXVUplZW12RU42N2pXOEZkbG5lRkpvM3hyOXlOU21pR0R2c1N6cC1JZmdaQ2MyRl9nemx4eURJeEg3bnhKZ1hDc0JEQUZDTzJJaE5wcGlQWFU0NDZ1dEF3c1FwWF9rdlJza282ZmFKbjd4NkV5Yk1sQU8wSDE0MkR3enhrYmVPcFdYSlY0RnZyUWp3aXdzVTZBMFpDMHYtM0xtYjBUbTZRZkpKbThPeGNKMNIB0AFBVV95cUxQOE5jYXlJMG1WcjBCNGJYWkNKbDBjX203dmMwZUpacndjcXJDZ05MSFQwYVBsTGctZkw3WXBRT3ZLeGNQbkl3MlVrZVd4aHRiM2pkR3R1blplRjcwXzFacmlLLW03ejZwRGs2bG9FQkdXUGxXWHlpanZzdmZ3UzlIbUZCTFA2M1JFaXlENUswS21PV2NGdXROVC1SRk5RbjdCS3FUa0l6Zk1nbTYxMUY3dmNEb0M4cVV2V1lVZ3hfVE5ySE91RXNGZ2oyZDVaZ2hp?oc=5",
    "source": "Firstpost",
    "src": [
+    "202d7d23",
+    "30c1ab3f",
+    "340d24e4",
     "c00805e5"
    ],
-   "sources": 1
+   "sources": 4
   },
   {
    "type": "breach",
@@ -646,9 +727,10 @@
    "source": "BleepingComputer",
    "src": [
     "a000c5b2",
+    "ba242807",
     "dc060432"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -670,6 +752,7 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkx5c2hhRnltemxpQ0xCX09ZZXl1WE9fSzZ1NXIyTW5HT29sZDUzaFlNOU5lMnRHdC1Wb2JIWjRYWURmWlpZazlldDE4RGl0SFZIMzZDQ0t0NTh2VGVXQklwSUl3VURhZC1PSE94bXRiQmVhRVAtX1hUOTYtaHUxdkJuOW0tcjYxRWtnbmRNMUV2R3czTlBRY25YNi1tcWd5MklKU24wQnA0SklNT3drOXl3dw?oc=5",
    "source": "Bloomberg Law News",
    "src": [
+    "367e9e55",
     "39ec5e1a",
     "3d32085b",
     "682c17f2",
@@ -677,7 +760,7 @@
     "e35e6702",
     "fe6a1b15"
    ],
-   "sources": 6,
+   "sources": 7,
    "scope": "43 states"
   },
   {
@@ -877,7 +960,9 @@
    "src": [
     "0970c87a",
     "272a2308",
+    "39ec5e1a",
     "43a4d05f",
+    "5510cef5",
     "9e39181f",
     "d2e237d7",
     "e68aeba3",
@@ -886,7 +971,7 @@
     "fb772310",
     "ffa83a39"
    ],
-   "sources": 10,
+   "sources": 12,
    "aliases": [
     "charles schwab"
    ]
@@ -912,9 +997,10 @@
     "d092c234",
     "d611c844",
     "e19150aa",
-    "ebe582c2"
+    "ebe582c2",
+    "ece161ad"
    ],
-   "sources": 14
+   "sources": 15
   },
   {
    "type": "breach",
@@ -2087,7 +2173,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 55,
+   "sources": 56,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -2118,6 +2204,7 @@
     "7bab8f57",
     "80e0d647",
     "81bee307",
+    "8382174c",
     "94d83de3",
     "a000c5b2",
     "a2573de1",
