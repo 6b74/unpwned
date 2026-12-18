@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-18T13:24:00+00:00",
+ "updated": "2026-12-18T22:26:53+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 149
+   "count": 150
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 44
+   "count": 42
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 51
+   "count": 50
   },
   {
    "name": "The Verge",
@@ -91,6 +91,97 @@
  "events": [
   {
    "type": "breach",
+   "org": "Yotpo",
+   "date": "2026-12-18",
+   "title": "Liverpool FC and Wimbledon among entities impacted by Yotpo data breach",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmJ1T283MnhqWEhaVWNFWWs3VDV6VTczNC14cVExbVlSQ09QLTdxZ0RYRjRDSmUta24tZTRGMGVpUkNfY1hCcGtSd0NlZ1lMMFNKTzc1N0N6dl9NVk91MDFTcFFaWXNzMGcyT1RoRk41dWFlcjctRHFvMUtZZFBkZHdQZjNvSENpbDJyWmJqMl90RGxhc28wN1c3M3UyczllQjFj?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37",
+    "c27f601d"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "Why Micron Stock",
+   "date": "2026-12-18",
+   "title": "Why Micron Stock Is Down Today",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fckJOQktRUkRoVVc0a1ZLSUJYQVcyaS1ibFYxZ0xQa0dzUzF6NmRhdWMzWmY5bThLRl94eDZiYkhlZ0tJcTgtTzZSb2RHTC1rdE1UbE1GOVpaMXlpTGpXSEdRWXRXVDBfcFFv?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "220a89d5",
+    "61c1a187",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Vornado Realty Trust",
+   "date": "2026-12-18",
+   "title": "Vornado Realty Trust Data Breach Potentially Exposes SSNs, More",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTlWOTE5OHQ0WlFMcXktZGRGQVJUSGlLaUowLUlHdjBWa2otVm15dG1UVWdySkFpR0EtTkhIYWVXUDVVVHVXSFZueHBzM2pPUjh6cm9RYTRkMFZOY3Rab3NuS2o1RTRGMlBsaFliUXNYTXhqUVd2a0trcklJS0FncXNoaDNuZkRqN3NF?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Urologic Specialists of Oklahoma",
+   "date": "2026-12-18",
+   "title": "Urologic Specialists of Oklahoma Data Breach: 10K Impacted",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PQU5mNi1SWk5JUXdUanhXZEk5M2wzbTJmU1FDdnVTb3NTV3FqSk5vdjFSNjVrS0JBRnZjMHN4blJjZk5PbU9JSHBoSFlPVGRSb2lDZUxiV2lJblAxRDB6YVdhSHdxR01LQmV4VzNSUi1oNFNZMFE?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Urologic Specialists",
+   "date": "2026-12-18",
+   "title": "Urologic Specialists Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeE9vUmcxWFFqQjRsdTFCeE56UzJqR0tQOGdJR1VZNE9JZlVVQW9MbTdaQTlTV2Faa3ZkMFgzWWlHYVJwX1VVTm55akhNR2Z4SW5vRDdFRENfQi16SmRIODZRVkU5cC1FaVk3SzFHcDZVZ1FaaVFFdDJ4N2Nad0Y2eXhBOE5ZZw?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Spectrum",
+   "date": "2026-12-18",
+   "title": "Spectrum says Akron outage Wednesday caused by vandals cutting cables",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yTnNuWUZUeWJpdUlObDZhSlEtaFFQQndBRlM4UHVjdDFDVzRQWlU1OU43a3k0aHJHOWpMel9ObDlhWnRmakRHZTJyR1RZMDhLX01xUzY1MjdvZW1Bdkk1WFFza001elhZS0FYbEZsTUxfeTNoOEZqcA?oc=5",
+   "source": "Mahoning Matters",
+   "src": [
+    "30aec36b",
+    "f42343e8"
+   ],
+   "sources": 2,
+   "aliases": [
+    "charter"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Quest Diagnostics",
+   "date": "2026-12-18",
+   "title": "Quest Diagnostics says over 2 million people hit by October data breach",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVU5XM2dpUEFXMl81WnRsUzczdHhvRlNROWxPRWNwc25DSk5TeV8tcm15N0JRRGpNX1l6QlpmTzZRR2taMWQtSFZlNWRlUGI4ZXltbGZDNG1HZjNmVE9vSnR2ZjQwTlk5TjlSR2JmVWxOUFpwM0RTTUtDU0VoS2ZlandrVF9kLU51bmFSRXo2cE55TnRSS19mR0hjeXBvUHhBS1hDRWk3R3dRSW5mZUdtZ1JuaHBSZkJ3OWpDRDN3aHdoZHh5SGx4a2ZvM2R2Ymt4Y1k1M0JZQTU?oc=5",
+   "source": "TradingView",
+   "src": [
+    "5510cef5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Poland's Orlen",
    "date": "2026-12-18",
    "title": "Cyberattack on Poland's Orlen disrupts operations in three countries",
@@ -98,9 +189,50 @@
    "source": "Euronews.com",
    "src": [
     "b4120823",
+    "c6a8a6da",
     "f42343e8"
    ],
-   "sources": 2
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Omaha-Douglas County",
+   "date": "2026-12-18",
+   "title": "Omaha-Douglas County cyberattack: Attempts made on UNO systems",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0hRWUprYlBZUnN1aXJ4LUhGTHhVMlJUVlJVNU5CN3Y0MUw2VWlSM1Mzbi1hMXJ3NUd1cndqTzhCaVV1dEpYTmdyN0hfdl8xeVJPUXgyTVJlcENjc0lWLUNGUTlYbmRzYVV2UGE1UG44WmtkYU9CZllhV244SE9NNkh5ZWhZaWJJZ0JFMVA1MVlxYnZ5LUE?oc=5",
+   "source": "WOWT",
+   "src": [
+    "429cfd58"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "OhioHealth",
+   "date": "2026-12-18",
+   "title": "OhioHealth says data breach exposed personal information of millions dating back to July",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcl9nM2tMQ2RHMnZSR0s0dTVid1p5d28wUVBHZjRvVWFFSnhlN1FweTNDQzRsbmhVRzBjcjBoalhjVjRBVE95QXBnanVQei1rR3RrQldHZzBldzBXZXBvUHVRa1Q1eC1BVzYzUFR2cS1sTkFXWlZJcjExY19Oc1N5dTBrc05JVzJpVWR0eUp1WWtFQ1lUeXotT0NjM2dvdFFrUFNnd1U4LUpsbXJSaUZEaDRHbW5qMExsVlR2eg?oc=5",
+   "source": "WOSU Public Media",
+   "src": [
+    "1a183cb2",
+    "4195244e",
+    "547414f8",
+    "c83be721",
+    "e460d46a"
+   ],
+   "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "October 2026 Healthcare",
+   "date": "2026-12-18",
+   "title": "October 2026 Healthcare Data Breach Report",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDeE1fU3lySFNGc2JJWG02aVhsVDRJOUV2NzZEWDNFWDZCZEdERjJmZk9fcXJwN0dVcnVDRVJTNlBSOW4xQlpkREV2eUtLS0RGU1ZTQm5lTElTWElOamRfS05sYkU2VnNIZVluVUJyQXNYMUtyZ1NXR1h6eVo?oc=5",
+   "source": "The HIPAA Journal",
+   "src": [
+    "645acc58"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -110,9 +242,11 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVQ?oc=5",
    "source": "FOX5 Vegas",
    "src": [
-    "88fd837e"
+    "224bd84c",
+    "88fd837e",
+    "d484a4d2"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -122,10 +256,12 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUhCWjU3b2RWOGRrUURZWVpySU9hVXVZdndhOWtyMjUwY08tNXlNdmtrSi05LXphOGs1ZHpqWGJpTXo2UEpIbmdCTmJBb1V2d2xHQUktY3ZDb1ZTekRBTFdyQnBvR2dXZUt1akdqQmhsSHBwdGE4YzEzdEt6X2w1TEw2b3p0R0drQ1JUeEcxTHVhWTR0?oc=5",
    "source": "Yahoo",
    "src": [
+    "224bd84c",
     "cee9ea51",
+    "d484a4d2",
     "f42343e8"
    ],
-   "sources": 2
+   "sources": 4
   },
   {
    "type": "breach",
@@ -141,6 +277,20 @@
   },
   {
    "type": "outage",
+   "org": "Miami International Airport",
+   "date": "2026-12-18",
+   "title": "NBC 6. . Miami airport outage causes long lines, baggage delays amid holiday travel rush. A network outage at Miami International Airport (MIA) is disrupting operations, including baggage handling, leaving travelers facing longer lines and delays during the busy holiday travel season. American Airlines confirmed its baggage claim system was also affected but restored around noon. Airport officials are urging passengers to allow extra time. #Miami #AmericanAirlines #Airport #Delays #Travel",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5",
+   "source": "Facebook",
+   "src": [
+    "0aa55eb5",
+    "ca69cf99",
+    "cbe64890"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "outage",
    "org": "MercadoLibre",
    "date": "2026-12-18",
    "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
@@ -152,6 +302,18 @@
     "c9a4d6e0"
    ],
    "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Logan University",
+   "date": "2026-12-18",
+   "title": "Logan University Data Breach Exposes SSNs and Medical Info",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NUgzSE15eEd4b1lsZW1tUTk2aVJJYThGejdJTldFeEhyZHMzYmZWdFB3cWxuTlF3VG1CSnJHVi1HUWFkWVctckxsWV90djMycFUtZGhURy02dkY4cVhkd1VqNjZTM2NVSnVUTldFSXo?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -191,6 +353,18 @@
   },
   {
    "type": "breach",
+   "org": "Guitar Center",
+   "date": "2026-12-18",
+   "title": "Guitar Center Data Breach Impacts 128K: Payment Card Information Exposed",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJTXhDbmw3ZUk1TVdRMnpxU0R0TWRqSmVPXzR5Yl9wZV9lQkROS0xjZDByUnY1S1VJa19kM3NEc0hfSHVja3BJNFFrNnJfSVltM3dyVG5ISnpjUnBaTzFGOXhXOHQ0ZFl3NjdreA?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Department of State",
    "date": "2026-12-18",
    "title": "State Department takes systems offline over potential data breach: Report",
@@ -198,12 +372,25 @@
    "source": "The Hill",
    "src": [
     "94d83de3",
+    "c5b46132",
     "e35e6702"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "state department"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Columbia Eye Clinic",
+   "date": "2026-12-18",
+   "title": "Columbia Eye Clinic Data Breach Impacts 149,798 Patients",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVnRjczRIeXhRcWk4NWdRMnVxR09ZUUh3RFFObWRLOXgyOVBKdFQzRGVVLWJWSFZkY19aaW1GQUdJeU8wdmd0R3FjRlNUQkVQa2gzekU5ZHJkVWFTTHhKSEZqNXNLVTdwckxPWm04NXFxbEtC?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -219,6 +406,58 @@
   },
   {
    "type": "breach",
+   "org": "Coinbase",
+   "date": "2026-12-18",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1FMUnQ0QkRLeExSMTB2aVZrUlc4ZVVabUN6UkJuYU14c2txclFzdXp6ajNreVIyM0RsNWo2LVR4VmMxdGlxaG1RMnJUVWFhenBMNVhkalRXT1pFWWJqajNXVjhoeGM3WTZPM1ZWcU95RzNKaE9veEtkZmZ0TXR5UzMxS2ZydUNqOVM1UnlmZU80M0dMb1ZN?oc=5",
+   "source": "Decrypt",
+   "src": [
+    "220a89d5",
+    "47180395",
+    "a3e00432",
+    "b5c4e92e",
+    "e7e371f3"
+   ],
+   "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "Charles Schwab Acknowledges Thinkorswim Desktop",
+   "date": "2026-12-18",
+   "title": "Charles Schwab Acknowledges Thinkorswim Desktop Outage: Retail Flags Concerns Over Possible Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1pCUHFWbzNfYU5hajh4OE9BVXhpWGlJNVdGdlE5aGNBNUkteW56RE9xc3ZQTHVHVE1HSGRGdXdzc0l5TkZacTZMSi1UNERlZFNtdk1qbnBvVlNKdGFqemZsQlNOV3pVS2NseGNkaGo1SGJmRm1WbU5PUUxrQVZiclJpdTZYX2NTRF9ZclhzSXZYVzJlZ2Z3YnAtLWEybzZTWFR1MDAzdE9TZUZfY1ZpVE5tc1RmRXQxTGZsVEJ5OA?oc=5",
+   "source": "Stocktwits",
+   "src": [
+    "7b9d2921"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Buckeye State Bank",
+   "date": "2026-12-18",
+   "title": "Buckeye State Bank Data Breach Exposes Social Security Numbers",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ETld6YlJKbFhTMWxVamFPNGgxWWpwcWtkSmZGUmpSZnR3ZWZraWtPcjZoNzFxWGpVWjc0N1FNUEdqbGMzM1JrUHhzRTRFMF93em83V1cydXhmQl9CdlJCS0NzaFNZWWVHQkhMLVRzX0d2MVU?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Belgium Tax Authority",
+   "date": "2026-12-18",
+   "title": "Belgium Tax Authority Cyberattack Exposes Personal Data of 600K Citizens",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkV5THE0UmI4VU1sTXhQVllMUjZrU3VrME9ENkdDU0tDU3FpeWhXZU5hVTM1cjJKZHpnUHEyQ2tBYzJVRUVWMEJIaWJVWDk0OV9EQ2szMkJDYzZjaU9OcVNLZ1lldjlFOWJuZmpzRElSOTB3MkdUQ0lvUWpfcmR2VzdEUVFKdTNTYzM2T056QmFweEJXUU5kUkkxRnBSLUZO?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Anwar",
    "date": "2026-12-18",
    "title": "Anwar Orders Stronger Cyber Defences Against Tens Of Thousands Of Monthly Cyberattack Attempts",
@@ -226,6 +465,18 @@
    "source": "NewsCord",
    "src": [
     "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ann Summers",
+   "date": "2026-12-18",
+   "title": "Ann Summers data breach may have exposed customer purchase histories",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVUNfemNmbE1vbEo1RjA1RXdGOUNsSkZud3Vvc0J1X3lDUGNNMzZ2MkRNcklZVFRTaWJ4YmZqb1FaU3lCd09QX0tqWWpvQ1d3eUNfVVRpZkY0UDVxRTZiUWxmTjkyN1Qxamd6eXNwMFJMYnQzS0RYNkJNU3huQUUwZGFrWWhoX0NkaTJ5eWhDN1lhSTJBU0lwaDZTRQ?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
    ],
    "sources": 1
   },
@@ -452,9 +703,10 @@
     "202d7d23",
     "30c1ab3f",
     "340d24e4",
+    "ba8540f6",
     "c00805e5"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -726,11 +978,15 @@
    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
    "source": "BleepingComputer",
    "src": [
+    "03cbcb57",
+    "38a56e37",
+    "76ddb06b",
+    "7728240c",
     "a000c5b2",
     "ba242807",
     "dc060432"
    ],
-   "sources": 3
+   "sources": 7
   },
   {
    "type": "breach",
@@ -1184,9 +1440,10 @@
    "source": "BleepingComputer",
    "src": [
     "38a56e37",
+    "c27f601d",
     "dc060432"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1576,9 +1833,10 @@
    "src": [
     "429cfd58",
     "af07a0b7",
+    "e8ad95a2",
     "f369775a"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1700,9 +1958,10 @@
    "source": "CBS News",
    "src": [
     "0aa55eb5",
+    "43a4d05f",
     "f31a9ca3"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -2232,8 +2491,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -2273,8 +2532,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -5432,8 +5691,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
