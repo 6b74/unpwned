@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-18T22:26:53+00:00",
+ "updated": "2026-12-19T05:44:33+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 150
+   "count": 151
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 42
+   "count": 38
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 50
+   "count": 52
   },
   {
    "name": "The Verge",
@@ -89,6 +89,54 @@
   }
  ],
  "events": [
+  {
+   "type": "outage",
+   "org": "Steam",
+   "date": "2026-12-19",
+   "title": "Steam Outage Dec. 18: 5:25 p.m. ET Start, No Cause",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWTBNdDZQdVRYRE42UWFma1FXeXJmbEoySTF4RUpsWjdlTmoya3JhV3ZldldPSEVCR2ZoVzFTdXhuaWpJMDBFenNpdmJhR2J0QjloR0JCUG5YaDZJenJyU01STzBHTkdsRTJpakdpWk9YS0dCaHJ6OXlRWHp6Si1qekV6Ri1GWmtZZkllVQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Mobirix",
+   "date": "2026-12-19",
+   "title": "Mobirix Confirms Breach: 3 Data Types, 0 Victim Counts",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzlobnA5VldLWmowR3RJZEFLNk1QR3JqeENKV0FsUXc3SUk1dkRuZ0Y0aUtZTnVuQXdDR0s5RGxEaTltdWdXbHZCbXN2aktLNmhrb0xEQm1nNzJubXA4Ul9QYnhJazMwbERtSlhmSEs3WWpIZW0wUVd6Wi1IX1Z4WWdmQU1zZGM2VThZVQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Iran",
+   "date": "2026-12-19",
+   "title": "Iran Says It Is Breaking US Naval Blockade as Ship Attacks Hit Monthly High: who 5 outlets blamed",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc3Mzd1ozOVFfckhfd3JZaUhrZVQtQS1IQUVHZklRc042VXJlWS1veUo1TzJXOGgxbmVmYkZRX1QzZ3FtVG13ZmN1ZG8yT3N4X3lweGdnTGRrS0RjYVBRQU9nMlNvUElhN1dxWnJ2d215SG1wYkRjTGlpUUstbW1kWmxqR2FSa1lfdUgwX2tVNWxqdW5ZSjJ3LWk0bTM2TlM3RXJmZkFtanVaZzB2OUlBa0NMN0tFR05OSi1FYngzQ21vVHluNWpaNA?oc=5",
+   "source": "NewsCord",
+   "src": [
+    "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Belgium",
+   "date": "2026-12-19",
+   "title": "Cyberattack on Belgium’s financial service: data of 600 thousand people stolen",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUJ1UnZLaUNoc3ZvOFJUVUhXWnVtR0pENmRvNkx6SExiRjlVMG5vRzdURlp1X01oQlFlbXpyMlBwcVJMczRETHFXRmc2dmlJeDBZRm03eGl5enRJdVd4S1dTTFRmSEdJZ1Y1bkNtWUxKdjliZ0VXWXk4THZIXzZtWEdlUU1ocDh0VVh1R1l2SmdtZFlJQnFUdFBkTW9feWdR0gGfAUFVX3lxTFBLRVIwY3YyNllhcm1xNE44TlBicW9sdVZBRl9kWTdJR2puLVRVcTVFQjhlMHcxSGg4U0Nsa3lJXzBtY2dLZC1HMWRwakJSVV9fcERER0xOM1V3REpPby10TGxPVFRVWGhzSEZjbUp2SW4zSXdtSGRXZmo5aTBBMVJQYmxFdzhGZV9WTkxMczJRZ2RBaFNiUHY2b3plNTRjMA?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "src": [
+    "0c383608"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Yotpo",
@@ -169,6 +217,18 @@
    ]
   },
   {
+   "type": "outage",
+   "org": "Southwest Airlines",
+   "date": "2026-12-18",
+   "title": "Southwest Airlines’ hard-earned lessons from the nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYnVrWl9lR3hlTUJ4WnlzZnR2MlNmYmNyeTlYejh5b0VNVGJLZTlYdm5wMWJxaW1lVWVzRDc0WUJydnl4UG5xZjdSc3RsRkJsWmZTYW1zRmpQSlZoWU1tQ3dHYzU4RVItRkpHRjdpY29xcmJrZmltN1BzSFVmMHlKVlZLNXFhMGV5TURQb0lBaXJaWkNndGkwQTdpdjBkbEFDZUh1bVhSTQ?oc=5",
+   "source": "CFO Brew",
+   "src": [
+    "360ad292"
+   ],
+   "sources": 1
+  },
+  {
    "type": "breach",
    "org": "Quest Diagnostics",
    "date": "2026-12-18",
@@ -176,9 +236,11 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVU5XM2dpUEFXMl81WnRsUzczdHhvRlNROWxPRWNwc25DSk5TeV8tcm15N0JRRGpNX1l6QlpmTzZRR2taMWQtSFZlNWRlUGI4ZXltbGZDNG1HZjNmVE9vSnR2ZjQwTlk5TjlSR2JmVWxOUFpwM0RTTUtDU0VoS2ZlandrVF9kLU51bmFSRXo2cE55TnRSS19mR0hjeXBvUHhBS1hDRWk3R3dRSW5mZUdtZ1JuaHBSZkJ3OWpDRDN3aHdoZHh5SGx4a2ZvM2R2Ymt4Y1k1M0JZQTU?oc=5",
    "source": "TradingView",
    "src": [
-    "5510cef5"
+    "5510cef5",
+    "b8bb3690",
+    "dc060432"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -259,9 +321,10 @@
     "224bd84c",
     "cee9ea51",
     "d484a4d2",
+    "d7d38af1",
     "f42343e8"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -272,6 +335,18 @@
    "source": "Ticker News",
    "src": [
     "4023bd07"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Moraine",
+   "date": "2026-12-18",
+   "title": "Moraine confirms recent cyber incident was not ransomware",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGgxQU4zd1FsQ2E5UDk2elNzNGY0bVVuZ3ByeGxKUFUzeXA0bE41LWFnUnllU1VCcGdsaVIxQnNoMWVEVlM0TE9XQTQ2b0o5c0dnR3FWUFBXNFBaV2NsaS0xdnBOTE5ZSlZYLUlpR0V0N3plRUd0X2dFUm1QUWQtbFN4UHRwX0h0YVFGblZOZDFuSS1seDBYbVRWd9IBoAFBVV95cUxOYVlZQ2oyTDNxQ1NfTXpaS3RybnZJRmNCRDdxRzI0X3IzWFd6QTBZOFN4M0dQZ2ZoV1VVMGNReDk0dXFuei12QnZEdU1FSzFTXzZfRXQ3WlZ5MkZMZzJUOW42UzVhNEEwblozWWRqMHFFSFdFMnctLVBZQ2JsUF84cmFUSW9VMnkxNWN6b0ZlNGUydUZVUDd6UW42T0Jtei1m?oc=5",
+   "source": "WDTN.com",
+   "src": [
+    "7bc06a13"
    ],
    "sources": 1
   },
@@ -324,6 +399,18 @@
    "source": "Global Cosmetics News",
    "src": [
     "bc2ec1cd"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ID Verifier",
+   "date": "2026-12-18",
+   "title": "Coinbase Drops Au10tix After Data Breach at ID Verifier",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdTaTRhNXZ6VDFPQTdBMDZxNEItejdNN1B1cUlMX1UyQkJiMmplT3BjNFpDeF9tYS0yOHZmX09VQ1dmNzI5eVZGU3RVX3Vfdm00N2hQYXk5ek9EdzNpd3dQZ3dWRUwwZTZSMVVGOFlmeF9MWHVrVjNreXBIR3JITFhSR1ZHRzBGWkM2NE1aT2NUeVVack80?oc=5",
+   "source": "CoinMarketCap",
+   "src": [
+    "ed25f803"
    ],
    "sources": 1
   },
@@ -615,9 +702,10 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYUl5SlpmVF8tMWdXWFpNVE80VFljTHY5bWZ0SXJXVGVwMnNwcGNfX2lraFAwUnZDMVNDZXpLVGtXMngxVnRJN09HbnVNQjhoWG5iZUx3Wm5ONHFRRkIxcmxONWV0b3hINEVhaEFNY1Jtc280eW1LajVhVkxyRzA?oc=5",
    "source": "KSNB",
    "src": [
+    "429cfd58",
     "e8ad95a2"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -861,9 +949,10 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYUl5SlpmVF8tMWdXWFpNVE80VFljTHY5bWZ0SXJXVGVwMnNwcGNfX2lraFAwUnZDMVNDZXpLVGtXMngxVnRJN09HbnVNQjhoWG5iZUx3Wm5ONHFRRkIxcmxONWV0b3hINEVhaEFNY1Jtc280eW1LajVhVkxyRzA?oc=5",
    "source": "KSNB",
    "src": [
+    "429cfd58",
     "e8ad95a2"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1008,7 +1097,9 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkx5c2hhRnltemxpQ0xCX09ZZXl1WE9fSzZ1NXIyTW5HT29sZDUzaFlNOU5lMnRHdC1Wb2JIWjRYWURmWlpZazlldDE4RGl0SFZIMzZDQ0t0NTh2VGVXQklwSUl3VURhZC1PSE94bXRiQmVhRVAtX1hUOTYtaHUxdkJuOW0tcjYxRWtnbmRNMUV2R3czTlBRY25YNi1tcWd5MklKU24wQnA0SklNT3drOXl3dw?oc=5",
    "source": "Bloomberg Law News",
    "src": [
+    "277985ac",
     "367e9e55",
+    "38a56e37",
     "39ec5e1a",
     "3d32085b",
     "682c17f2",
@@ -1016,7 +1107,7 @@
     "e35e6702",
     "fe6a1b15"
    ],
-   "sources": 7,
+   "sources": 9,
    "scope": "43 states"
   },
   {
@@ -1958,10 +2049,18 @@
    "source": "CBS News",
    "src": [
     "0aa55eb5",
+    "2a216d93",
     "43a4d05f",
-    "f31a9ca3"
+    "4e5a8751",
+    "991756c1",
+    "a2573de1",
+    "e2b95f90",
+    "f02ab1aa",
+    "f31a9ca3",
+    "f42343e8",
+    "ff6bd6d7"
    ],
-   "sources": 3,
+   "sources": 11,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -2207,9 +2306,10 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR2xxZHIxc09JY1V0OUJUUTRubkJNQXNkZmV4S0FKVW1qb0RsRkMycHlXWEloZzdqS1M2MnZLMTJleGV5bTZkenZqZlpld1VTMVllNmx0cUdNVU5hZElIaFFmY1JuR3IxRjlZTUJPb0hDYWRubWxkYUNYUlprZFFOZTg2NWpkRTBqalVHVEtXajVzc1Bmb0wtakFfNWt5cnU3b3NtVkhiTkEyYUlFWS0xR2k4bXQ1LUxVOTBCV2czSkVXZmRUb29BemJhd3pUN2w4S09kWFJB0gHbAUFVX3lxTE1GemQwVlVJMjN0cWtwRkJCcW52M1Y0em9sdDI4N1c3d3RxVkFCSnRDc1lmNm9fcEdEYXZjd1lmSTUxRlZLb2VmMlhGY1lfTmkzbXo3X3VaVUhaTzdyZDlyZ21lUHl3RHBWSkJXTU4yMjZoc1RNQlZNVzh6YUJjcTlIYUJkM3I3Z3JPclF2ZzJCTjNtNVExaDhKSm5JQkRYbDd1V09sUzFidk1FWGJiOGh5UC1uNmpkUGtsY25sbEtYb2FyMURlWlFaT3hYWG1oY3ExUWFpSXRoc2xmYw?oc=5",
    "source": "FOX 7 Austin",
    "src": [
-    "8ab50c12"
+    "8ab50c12",
+    "d17afca7"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -2432,7 +2532,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 56,
+   "sources": 58,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -2453,6 +2553,7 @@
     "2a216d93",
     "2a8bf274",
     "37057837",
+    "38a56e37",
     "423f11ea",
     "43a4d05f",
     "4b33783f",
@@ -2465,6 +2566,7 @@
     "81bee307",
     "8382174c",
     "94d83de3",
+    "9ea7aa31",
     "a000c5b2",
     "a2573de1",
     "aadcce71",
@@ -2825,8 +2927,9 @@
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
    "source": "SecurityWeek",
-   "sources": 11,
+   "sources": 12,
    "src": [
+    "38a56e37",
     "510c89b1",
     "8382174c",
     "c27f601d",
@@ -2842,11 +2945,12 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTY0b2hNdndYa1Y2VGFEZUU2MzBkeEhTcjJlaHI1Y1dYdGtZUjRfTkU2UmprVnNiU0oyNzJXUURqOF9GQXlOaEhKRUdRYS1lQWVhRFg5eUcyMGtQbXkwNW5uRkRBSzMyVjk3WS13ZzJoMm4yNTRBM2dxRC0zNGpTZEdsck9zd0JKTXl2TXBoeS1nN29fcHFwOGhzZDBROEozS1hUMl8xOEU0Q0NkTjU0VmE5QdIBuAFBVV95cUxPcm9kY0ZrODFtOHU3aFFmSVJZcTZBbElhRVdpS0xlUnBBdTdsc2hjS25iYzYtZlkyaUd3YkI5elBybjFFMEZjSmpjTWR0X2ZLQ3NSeDlOTlhXT3IxMHFQNlo5cGxGZkJDUW4zQmNDSUNRMmhMbF9GZWhVdTFaNkZuanBNLWRFb2oxUnpadm9nNzdlblpvZm5LWDlWR3NnQTNrczI3WmZDUm9oazN0eW5QYTJVT3I3eG9a?oc=5",
    "source": "WTNH.com",
    "src": [
+    "20cc7196",
     "7803a75e",
     "9ee71e3b",
     "a1c9fe4c"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
