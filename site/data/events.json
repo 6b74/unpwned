@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-19T12:47:53+00:00",
+ "updated": "2026-12-19T21:42:21+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 151
+   "count": 152
   },
   {
    "name": "GitHub",
@@ -50,7 +50,7 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 37
+   "count": 38
   },
   {
    "name": "Google News: data breaches",
@@ -128,6 +128,18 @@
     "f650a81f"
    ],
    "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "Konami",
+   "date": "2026-12-19",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -2065,6 +2077,7 @@
    "source": "CBS News",
    "src": [
     "0aa55eb5",
+    "1070180e",
     "2a216d93",
     "43a4d05f",
     "456e3566",
@@ -2072,6 +2085,7 @@
     "76db6513",
     "991756c1",
     "a2573de1",
+    "b8bb3690",
     "e2b95f90",
     "f02ab1aa",
     "f31a9ca3",
@@ -2079,7 +2093,7 @@
     "f9ac2f17",
     "ff6bd6d7"
    ],
-   "sources": 14,
+   "sources": 16,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -2421,8 +2435,9 @@
    "title": "NFL investigating league-wide outage to coaches' headsets during early slate of Week 14 games, per report",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzJOS1Q2M21ha1ZUTnU2aHc1Tm5MNTNqSG9kUmtYY2lZU3JBclBpLU1oemhRejVvVWlCV05pQ0UydHVQQ3RTWTY3QXlGamQtdE16eUYxQi1HQTk0VXlxN29PN0hqbldSUDZKenFJLTJvLUtRaExyMzZHeHdIRS1XVUpxT011UDY0NFFpV3VpOVFLMmlfWnVF?oc=5",
    "source": "CBS Sports",
-   "sources": 5,
+   "sources": 6,
    "src": [
+    "25583c07",
     "831ce27c",
     "9d5b0689",
     "a00e3dd9"
@@ -2613,8 +2628,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -2654,8 +2669,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -5815,8 +5830,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
