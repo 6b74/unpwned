@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-19T05:44:33+00:00",
+ "updated": "2026-12-19T12:47:53+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 38
+   "count": 37
   },
   {
    "name": "Google News: data breaches",
-   "state": "ok",
-   "count": 52
+   "state": "fail",
+   "why": "IndexError: list index out of range"
   },
   {
    "name": "The Verge",
@@ -97,9 +97,10 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWTBNdDZQdVRYRE42UWFma1FXeXJmbEoySTF4RUpsWjdlTmoya3JhV3ZldldPSEVCR2ZoVzFTdXhuaWpJMDBFenNpdmJhR2J0QjloR0JCUG5YaDZJenJyU01STzBHTkdsRTJpakdpWk9YS0dCaHJ6OXlRWHp6Si1qekV6Ri1GWmtZZkllVQ?oc=5",
    "source": "shattered.io",
    "src": [
+    "0579afb0",
     "aadcce71"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -112,6 +113,21 @@
     "aadcce71"
    ],
    "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "LAX",
+   "date": "2026-12-19",
+   "title": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
+   "source": "ABC7 Los Angeles",
+   "src": [
+    "19a02352",
+    "aadcce71",
+    "e02c4f8b",
+    "f650a81f"
+   ],
+   "sources": 4
   },
   {
    "type": "breach",
@@ -2051,16 +2067,19 @@
     "0aa55eb5",
     "2a216d93",
     "43a4d05f",
+    "456e3566",
     "4e5a8751",
+    "76db6513",
     "991756c1",
     "a2573de1",
     "e2b95f90",
     "f02ab1aa",
     "f31a9ca3",
     "f42343e8",
+    "f9ac2f17",
     "ff6bd6d7"
    ],
-   "sources": 11,
+   "sources": 14,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -2532,7 +2551,7 @@
    "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUWtRVWFGZ2pEM2xyelhVOGdYMlRRNER1ZmhpN0VRMzBYUFktX1lpMmJ6Rlh3dWNjVzFjS1NFQkpUTHhBblZTQ0Y1dzFaTGxmVHJSR1FyMmFHeklBVVRUYURiSkM5bzRkSjdrRUltajdURVAxMHBnTklkM24zYk5JYmM1TXhfaFpjMk5RRHJnQ0E3UVVwd1FkNUdzbS1rdVRVSnJMb3N3WmgyalNPVGlQU0hEMTZ5cHNIRTFHV0hvOTI?oc=5",
    "source": "TechCrunch",
-   "sources": 58,
+   "sources": 59,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -2545,6 +2564,7 @@
     "056213ed",
     "0579afb0",
     "09627198",
+    "0a926715",
     "12d7d60d",
     "1ae358f5",
     "1c348bde",
