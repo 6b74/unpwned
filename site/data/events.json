@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-19T21:42:21+00:00",
+ "updated": "2026-12-20T05:40:08+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,7 +50,7 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 38
+   "count": 41
   },
   {
    "name": "Google News: data breaches",
@@ -1004,9 +1004,10 @@
    "src": [
     "220a89d5",
     "61c1a187",
-    "9fda6320"
+    "9fda6320",
+    "c9a4d6e0"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -2077,6 +2078,8 @@
    "source": "CBS News",
    "src": [
     "0aa55eb5",
+    "0c7c8543",
+    "0ed496c5",
     "1070180e",
     "2a216d93",
     "43a4d05f",
@@ -2093,7 +2096,7 @@
     "f9ac2f17",
     "ff6bd6d7"
    ],
-   "sources": 16,
+   "sources": 18,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
