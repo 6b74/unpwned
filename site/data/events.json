@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-20T05:40:08+00:00",
+ "updated": "2026-12-20T12:53:15+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 41
+   "count": 39
   },
   {
    "name": "Google News: data breaches",
-   "state": "fail",
-   "why": "IndexError: list index out of range"
+   "state": "ok",
+   "count": 40
   },
   {
    "name": "The Verge",
@@ -85,10 +85,220 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 488
+   "count": 489
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "South Korea's Woongjin ThinkBig",
+   "date": "2026-12-20",
+   "title": "South Korea's Woongjin ThinkBig Data Breach Widens to 16 Systems, Exposing Children's Information",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oM2I0ZGltLWxjSW5uRmlfQktvQXZqeWpQNEtnNUhlekJNTWR3M05udzlrcGYzU2ktR3pRc1FfbzFFY2JZNGUxMFpQUEowcV91a2tNQU1nanJnUGVrWHEtd3FRYWxfaWd1YkhaTmp2M2IwUmVjSGc?oc=5",
+   "source": "BigGo Finance",
+   "src": [
+    "f669fc3c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Online Services",
+   "date": "2026-12-20",
+   "title": "Australia’s Home Affairs Department Responds To Cyberattack On Online Services",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWU5FNjVmTFpJRWhMUjh5UDh6V2Vzbm1GN1BNS1ZhYzlSNVZETmw4d2tSUWpMem9EM0hqMmQ2RHhtTGVNWWlvaGE5MFJST3JuUlVXNk5Ta0VJa0w2VW0ySm92M2oxeXhtenpldmJBTFJaZnVCZFVCcUNaOURlbGxNdy1sYkt4NjF3czFZRm5YOW5adUpXaV95eC1lWEV0YWo1TkJOVVJmTFJTQ1gyYWt4aXE5LXl0Rnc2bW5idHlkWQ?oc=5",
+   "source": "BusinessToday Malaysia",
+   "src": [
+    "456e3566"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "MyRepublic Mobile",
+   "date": "2026-12-20",
+   "title": "MyRepublic Mobile Data Breach: Which Records Were Exposed?",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YXFsNm8tVnJtRVkyRDVVVi1pdjV1T2hiTzJ4WWxyckFOS2F5RU9IVWVTZXUyaGdpbk9RRzJNQXlha3VHcGtLdFlHSWtuTXFReVJtRXNFU2hpRmJCSzN6eVhaTkNlY1F2UFE?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Large Firms Surge Nearly Tenfold",
+   "date": "2026-12-20",
+   "title": "South Korea: Cyberattack On Large Firms Surge Nearly Tenfold In First Half Of December",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeTZoODByS1p6Smp3STE2TGlxbW1oaGhTNFFJZTB6b1FxcS1OSkxvRHFHZ2VHMFZYSDQ5Ml9qTEtnMlRwY2ZZN1o2U2lUS1lLNGk5Y3VGeU1FNU9CSmVlVllJRVpNZHlfaWI0YXY5dlluRjF2ZEJJTF9QMVBOTVRCR0R2cm12RVJyTjNWYnlHcVp6MDJ5b3lJRlZ6M3hoRllfWWxNbVZHalNieGxVR2t1M2VzeUxpT1BV?oc=5",
+   "source": "Sarawak Tribune",
+   "src": [
+    "8902b11d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KHNP",
+   "date": "2026-12-20",
+   "title": "KHNP Suffers Data Breach Affecting 17,000 Employees... \"Reactor Control Network Unaffected\"",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZU1EckIzbGlUUjE3czh6XzlqWGkyckZId2pwNWE0S0U1RnVDOWJtR0MtZFJFN2l1eFBISXY4RFg0cEN6cExZb0Z0NFFqUmJqRk1ETTVEektJM0lCbThDQzRTVkR1N3lnT1hEU0Z30gFmQVVfeXFMUHRZYUQxc3BNaDNzZmFOVjZPdUZVdHZSaE5NVjA5S3paVkxMbnRrN0lVZmJsQ3RReGl1YlJZNlFvQ1FJRmRXc1VrN2ZjLWFiT0cyQlFJUURqdFprR3poN1Voa1RzYWd3?oc=5",
+   "source": "SBS 뉴스",
+   "src": [
+    "5dccec21"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "IKEA Yotpo",
+   "date": "2026-12-20",
+   "title": "IKEA Yotpo Data Breach: 7 Data Types, Count Unknown",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ikea Singapore",
+   "date": "2026-12-20",
+   "title": "Ikea Singapore Reports Of Customer Data Breach Involving Third Party Vendor",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2NqRlNfaFVGaEFrSjc5UHdGLWl0VmpPWndnU0NiX1o0b2Q3b1NoRHVNOGd4SnZjSkNNcnZOMUZwT2ZfUkZyQXJYa0U4UTl0SzNxa3J5Zzl0S1NsaFNOYVdFdHZ5Y1B3bGowZUlqRWF3ZHgzSnlFQmhBNXdycXJQNF8zYnAtaHd3bHRoM2ZHcTBhQ2V2SjBtSmo3RXp1aWdmZjA3bEVnZHBuYVN6b2JyQk1JcDJ1Z1hyaUZBMQ?oc=5",
+   "source": "BusinessToday Malaysia",
+   "src": [
+    "456e3566"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "IKEA",
+   "date": "2026-12-20",
+   "title": "IKEA customer info exposed after data breach at third-party vendor Yotpo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZUWUExT2ZKajFBWmVWOXVuMWotRU14cjZnX09iMEtQYUtYdHZCMTRKR2ZMQ0NqSGhhQ2czRjlFTDk4MFp4eWdMZThhaEZRcDdzMGZlUmRySVFkY28zRERkUWdoSlZZcnAtSURDT2ZyUkEyUEdTeGdTT0ZzeEZndUFGMHVYek03UW5veG5CV3FHcGpFaFhTTnhzel9Id2tVdmJRcHJtdmVvZ1ViMFBteFZR?oc=5",
+   "source": "The Business Times",
+   "src": [
+    "ba95f3bd"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Canada's Alberta",
+   "date": "2026-12-20",
+   "title": "Canada's Alberta says cyberattack may affect 350,000 people | World News",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVdqQUZ5UUJaU21VM2lrdU92QWZnbGdNT1FpbjJCMC1hN1d3LXZLZXlYMmtmRXpxUDJIZnllVXhRXzk5b1czazBab2NWWFRBTElKUEE2aVBRcUZ2dFh1em45Ylh3bkRqbUJ5RFdWYms4TTZxbkxDb21md284SDAyeDlhMEVid3dEalBLX3Z6emF1Q3dPRTJlSmgtdmktTmRMM2VSdW9GVmROalpET21zQ29kV3h5RXEzRlRxRjln0gHDAUFVX3lxTFBkdmNBMFg3dURZdW5vNjJ0ZXVnTnFwQXBHUnNiMlV3WEtQVlU0bHV1QmEyWUJSTFJ4eHVDZ0VRLWJ1NXhMd24xQ3VFcmxGWElZa1BKbS1GSmJxSlh0bDI0TnFPZ3pVYXl1VTZrTDk5UDcxZG9KbDFiUUZoYVBYaTNCYUJQN2NlNkpjVFE4bnpEZVBWSW1fSkJ1elpicFVaQ3J3OEx1Um5UZUtzYVlnTXJaX1VwRWFmWTJENzllYVhxaS1haw?oc=5",
+   "source": "Hindustan Times",
+   "src": [
+    "0de62a0e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "BCCI",
+   "date": "2026-12-20",
+   "title": "BCCI says funds secure after bank cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVhGQWRTMkJIVGIzekw5RlpRRVFxYzJSdTFTc2YzR01ESkc4VWczVjBMRDFYNmZaZHM2QkNtMXE5VUQwSlNReWhrOXdyakZ4SEhLNEVlWlBJVHo1OWlBa0ktMzBGSnNFeUlqMTFOQldnZ2RCSFBCbER6eU4yYWdYLXA2RWJHa1dDZ1HSAZIBQVVfeXFMUF9IbDBLMXJHYkhOTnFUbnNqeGI1R0tlbHlhMGhkZWpXanNSQ3A1dmtKTTdWVGZWZERjMDVoOU5wdFliblZUTlJGcVMzaWw0NHpucExJczRsQkxTdTI5bktKQk9OYUQ4Ylhtd0ZwbTVVQjdac0hZLUxnRk9HYU5INDlDMHJ1X3UySFpCN01VcEtoTFE?oc=5",
+   "source": "The Express Tribune",
+   "src": [
+    "196cf6b8",
+    "2d68f5cb",
+    "e1571d47"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Bank of Maharashtra",
+   "date": "2026-12-20",
+   "title": "Bank of Maharashtra Cyberattack: ₹92.54 Crore Siphoned",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZnh3NDBlS2tDeGtnU2FlWDgwN1AzMHRBaU82TG51X0Q2WmsyVU5yckRMcWNHclc4UVRuWnZFU25IOThMVmVSRG1NdVRMQWcteW9KQ0VUV3M3Zzk4cDdLdzJlVkdOYk1IZjVxN1BFR0djaUlyZlRpUjVibTNlUEdXVTBVLWE0Vm11ckJvMjZTcm5faTNJang5M1p6UQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "7943043d",
+    "aadcce71"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Bank of India",
+   "date": "2026-12-20",
+   "title": "Bank of India Detects Cyberattack Attempt on Kenya Mobile Banking App, Suspends Services - Gulistan News",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5YZmZlN3dVbUZ2MDRTWTBDTHF0UXFrYmtFRDl5dTFDZ09uUm9HSEUzczFxa0FkSkl4QmlZ?oc=5",
+   "source": "Howl.link",
+   "src": [
+    "107e5464"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia’s Home Affairs",
+   "date": "2026-12-20",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+   "source": "Reuters",
+   "src": [
+    "4b0f41f2",
+    "a2573de1",
+    "bd30efe9",
+    "db00da3d"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "Australia’s Department of Home Affairs",
+   "date": "2026-12-20",
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXVJajUwclhtSG14T0Z4bG1IdnJwcU0xSkFDbTVxb2Vlc0tMWlVzN2diazBHamdCNGlWZFRsM2pTWUozbm53YVV2TmhWSHl4Z3g0RTlYUVNTQ2pTMkhLQ1ZTLXFjdDFwX3B5S0NpOGxxMWFkdnJWZzdIWEZ0QmlnY2NQQnlJVUswVkUwQVJGQzFUTmE0Z2pyeElxVWo3X2dJVzE5c3pKY3pXRjJw0gGyAUFVX3lxTE5Jc1lHVTczSTNOTUs1ckE3Nllka3VTRlJZRW04UjhvakFYSWxDVktYd1FOUkZmT0tVdTZtOGhta1YxcV84WmtPdkJVYXRPbGlERkJDd3dneGpIcUdlZVhBRlRXU2pOdGZadVBST1FYQ1l6eXR5LWFkeWdQM1MwZC0wZXZudVRkTi1mMXFEMlRJdjRLblRQdjJPdEhybDJBWnlnZnVoakhrN1dGMVBDOVU5eHc?oc=5",
+   "source": "Al Jazeera",
+   "src": [
+    "e9e09552"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australian Home Affairs Dept",
+   "date": "2026-12-20",
+   "title": "Australian Home Affairs Dept. hit by cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjN0d21qVGRyUFQ1YzRmSmRXUXh0aUM1ZWNSeW8wX1lXelZOX1lHbEJaSnhRbTVZa3g1YUdjaE9IWng4ZzZJRlp5dFFyUFh1WFJvM0lkRTJ3NFptTjBTa2h0VXhFUnZEeW1lOE5sMUVobzM1OURaUnktRUFUS2JXWXkzUlNoVThiTWpSUlVISEJPM3V3Nmp6cw?oc=5",
+   "source": "Breakingthenews.net",
+   "src": [
+    "af134d08"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia's Home Affairs",
+   "date": "2026-12-20",
+   "title": "Australia's Home Affairs probes cyber incident amid nationwide cyberattack surge",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEdaMGNnLXMwV3BNUVdJMUNMb0MyODBxUUNsc2lDeE9TMi10UTJxalJrSGRMMklhekMyNFBCOXR0M2FNX2tNNm52d1RhRlJCWHJrck5iZmtueUdUa0VGTEdEYmlabEtKdzhhZk9QTjU4Y29NbnVFblJ3cnhQSVlHZTEzQlBSaDFPd0dKN3htdUZHSXZDWmNnUTVtQy1qNDhPdnRrVzhEWWN3Y3ozQlJ3S0hIOW1vZmMtTWhPYlF3aw?oc=5",
+   "source": "The Business Standard",
+   "src": [
+    "28eedad9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vimo",
+   "date": "2026-12-19",
+   "title": "Vimo Cyberattack Exposes Health Exchange Data in Illinois and Nevada as State Systems Reel",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEJLRktmUFVCT3VXa242aUdfLVZZTDdsY1hCZElNeGk4cG1iUVFmdVRUSVl3Y1ZCakk0X2Q2NXhqbjU4Y0hBa0V3a3ZBaEpVMVUzSHQyZnBySFloQUNEOUswa3FBNmcyN2pXQ0s1MDJBVS02bW1pOGx0b0szYmFPdFZLNEFTLVJuU0hCQmtzTnpfSHFXX0t2SmVrVWtoUVZla1lKWUxYTHhBc1ZFeXA5TktTSQ?oc=5",
+   "source": "USA Herald",
+   "src": [
+    "f85c4377"
+   ],
+   "sources": 1
+  },
   {
    "type": "outage",
    "org": "Steam",
@@ -101,6 +311,32 @@
     "aadcce71"
    ],
    "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Oxnard Union",
+   "date": "2026-12-19",
+   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOExra3Q4dFdtdTNOeVAxak9XdHFrcWJkLTVWYTQ2SzJraFJsVUNXM2pzbGw4VVRrRWs4Q0pVbVV6ZEN2dTVUSUdQR3pZejE3cl9NdEZralFiWkszNGt2ZUhVWjBLX0dwenlMU3dUU0JrcmhkM1N1MWVEejl5bm9mdTh3Y3EyYk5LU0ZQdTVpRVh5R3RUY0dJYzJhR1ZOVDdRUlRWWDZDdG1ScHZjSHdjaWlUVHlrNUJ6Tjg2enRsV1JGYmYzNzdJV2NWQjN4bnFwRVZ4NWNoOEE?oc=5",
+   "source": "Ventura County Star",
+   "src": [
+    "e17fa38f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Oracle",
+   "date": "2026-12-19",
+   "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdV9vdGVuRW5jU0pmTS1BNWJLVnNwbng5ZGRFcEpBbnhoelR2c0stV2RmN1FSTUJQVkZhdFRzWjZtMUd4XzVGWXZaXzU2YUJpM3VmZWdQd2Q3OE1kS29WdEZQWTlRMjl4ODVhQUdQd0lWZEQ1SGNHSVNaMXUxQXg3NHZCSGk?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "61c1a187",
+    "9249a21c",
+    "9fda6320"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -137,9 +373,11 @@
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "source": "BleepingComputer",
    "src": [
-    "dc060432"
+    "21433f50",
+    "dc060432",
+    "fb772310"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -162,6 +400,18 @@
    "source": "Українські Національні Новини (УНН)",
    "src": [
     "0c383608"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia’s Home Affairs Unit",
+   "date": "2026-12-19",
+   "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZhNTdsdGJ5V1VVYlZjREl6UE1td2JLSF9ubEFSaURmNGFjMzJmWmxzRHNMRmtEQUpNcC1aYnBrb2d0cHZycmFpWGN5MGFWczJiUHhHbF90MVk4a0tzMTBiUXFfVThTbFB1b1NwNDRrR3hpYnlUU19yUUYybXdfcmR6V21YZzlZSjBOSF9raFpTY3UtaEplZ1ZoWTg4T29tbTlhQ0NscTg2SXAzYVVxWGEzLVQ1Zw?oc=5",
+   "source": "Bloomberg",
+   "src": [
+    "ece161ad"
    ],
    "sources": 1
   },
@@ -1213,9 +1463,12 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3ROOTZDMURQTWViMzA1TjZZZXdiUTNvT0FmVW0zQ01HdExUQ3ZEM1dpQzJCUGRraGRmaHVQZXNVN0FMb1h3VFFYRGt5dUJ2VFhjRUVfMVlqdkZaRThfTlFvOFJuMzFFTjAyNkE0N3hudUtEOVN6akZsd0tuLXZGOVFFQnI5QQ?oc=5",
    "source": "Global News",
    "src": [
-    "40499e19"
+    "35cce5e3",
+    "40499e19",
+    "f6a52945",
+    "fa42411e"
    ],
-   "sources": 1
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1706,9 +1959,10 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
    "source": "Reuters",
    "src": [
+    "74d1bcb9",
     "a2573de1"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -2077,6 +2331,7 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWZOeTUwVDBUbDlVMnJSZkFRTktFM3VjNXl0d1h6VndoU3djczhKUWdoUElNdlFMNVJIMWtlaEx0MmJNSHIxMzh5TVgyS1J1NEpmYmdXU3ZCcy1UR3VXOEdHMHN5SnE2UXFmSUt3VVdrcjNZRHlFcjU5VjRxYkFXWHJISWNEU1p6QUFEN2ZmNTBHSkFmMzlmdl8xb05Kdk1SYmVVa0QzLU1jVGFxRF9FVWNJWW1DTGhSMHdBY3JrRVZEYUFwemRPbA?oc=5",
    "source": "CBS News",
    "src": [
+    "07d31857",
     "0aa55eb5",
     "0c7c8543",
     "0ed496c5",
@@ -2096,7 +2351,7 @@
     "f9ac2f17",
     "ff6bd6d7"
    ],
-   "sources": 18,
+   "sources": 19,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -2343,9 +2598,10 @@
    "source": "FOX 7 Austin",
    "src": [
     "8ab50c12",
+    "c4d666f2",
     "d17afca7"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -2631,8 +2887,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -2672,8 +2928,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -3201,20 +3457,6 @@
   },
   {
    "type": "breach",
-   "org": "Nestlé",
-   "date": "2026-12-08",
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "sources": 6,
-   "src": [
-    "1f262265",
-    "8382174c",
-    "dc060432"
-   ]
-  },
-  {
-   "type": "breach",
    "org": "DoorDash",
    "date": "2026-12-08",
    "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
@@ -3273,6 +3515,22 @@
    "src": [
     "dc060432"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Nestlé",
+   "date": "2026-12-07",
+   "title": "Added to Have I Been Pwned: 1,048,287 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Nestle",
+   "source": "Have I Been Pwned",
+   "sources": 7,
+   "src": [
+    "1f262265",
+    "437b8e6b",
+    "8382174c",
+    "dc060432"
+   ],
+   "records": 1048287
   },
   {
    "type": "breach",
@@ -5833,8 +6091,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
