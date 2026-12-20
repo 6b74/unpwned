@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-20T12:53:15+00:00",
+ "updated": "2026-12-20T21:55:58+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -9,8 +9,8 @@
   },
   {
    "name": "GitHub",
-   "state": "ok",
-   "count": 10
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Cloudflare",
@@ -19,13 +19,13 @@
   },
   {
    "name": "Discord",
-   "state": "ok",
-   "count": 3
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Reddit",
-   "state": "ok",
-   "count": 2
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "DigitalOcean",
@@ -34,28 +34,28 @@
   },
   {
    "name": "Twilio",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Zoom",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Atlassian",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 39
+   "count": 47
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 40
+   "count": 33
   },
   {
    "name": "The Verge",
@@ -91,6 +91,43 @@
  "events": [
   {
    "type": "breach",
+   "org": "Yazio",
+   "date": "2026-12-20",
+   "title": "Yazio data breach impacts 26.5 million users, exposes health data",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oUGpjLWQ4d1ZKa2x1QjY1cENKY0VQMUlLdUh3S3RPV29QSVJHeEJ3NGFGU09lUkhHRGhIbE5PV09TVFc3MV8wU1d5bVdEYlljcGFweXRXVlhvd1lTZldfUnlsdXJzU2JOUUJPLQ?oc=5",
+   "source": "CyberInsider",
+   "src": [
+    "bdf38f0e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "WellSky",
+   "date": "2026-12-20",
+   "title": "Is WellSky down? Home Health, Hospice and Personal Care still offline after a security incident",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakZrb19MSjd3X0VQLVBpRVh6djB5bG9PRllvRFBWZ0dsN2sxcHdjbW5UcVIzS1BsU3M5a2E1d3ZDQXQ5TzRFYWJ5cXJseE9hb3VQVHN6eFF3eEFTcTFCbzY1dHAxRndPQnJmb2lsUDZ1UnpfT19UajBNTl9oakRwYjZ2MWVCNy1CQWFzVjNNVXk1S1lQZlpNcXduZ3VjRi1yaUZWYXpIdzJ0Ui1Ra1E?oc=5",
+   "source": "Nacionale",
+   "src": [
+    "0579afb0"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Wells Fargo",
+   "date": "2026-12-20",
+   "title": "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVEdiMEVQRXN0Zk9Ma3NSMm1hS1h2ZzIwNEgtamFIZlRRdFFQTzgtb2xpVkJGcEt5MUpEeEhsN21UTlJacWRHTzVEYWNWMTJUVU5RbmhRM1BPb0RDOUJlWXBCQTNOYV9QLWg2X0UyT255dTU3b2szMlcxRWxSMFlqM3YycFc5bjRSaGJacTh3TQ?oc=5",
+   "source": "Yahoo Finance",
+   "src": [
+    "220a89d5",
+    "9249a21c"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "South Korea's Woongjin ThinkBig",
    "date": "2026-12-20",
    "title": "South Korea's Woongjin ThinkBig Data Breach Widens to 16 Systems, Exposing Children's Information",
@@ -98,6 +135,30 @@
    "source": "BigGo Finance",
    "src": [
     "f669fc3c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rolex Australia",
+   "date": "2026-12-20",
+   "title": "Rolex Australia Hit By Data Breach, Here’s What Actually Happened",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dTN6MkNfWlBLTm1EM3o2QUtwT1N1Vk1mOENOSjdQQmU4RHA5UkxrTVBOLURPM1ZMeGhqbDRLVE5ZN0lsamJPSThGOEF0NWxjNmQ5Q2tsaXBzdUgtLU1CZklFTGU?oc=5",
+   "source": "DMARGE",
+   "src": [
+    "66bd3ad4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Quest",
+   "date": "2026-12-20",
+   "title": "Quest data breach may have exposed patient information for millions",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkYwenJLWGNaeGZhMS1qaVltSUdjZEVRaENkLVZCUG9jUlFfNVdheExXRHhIRG9zdEd2R0dFN0czVnZqQUg4dWNtbXBKZEVCTU4tWUt5U1UxZFpNSFZVMW1aR21iNTRYSjZ0ejF2eWlvWVl5YzkyVUwyNGVQVHlFLVNRTUM0RE9YaVpQc0JUZVc0Y3FpbkFGZU9FQmhjTF95c1lhd0FR?oc=5",
+   "source": "Hartford Courant",
+   "src": [
+    "a0edb77f"
    ],
    "sources": 1
   },
@@ -124,6 +185,43 @@
     "33dbf29b"
    ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Microsoft CEO",
+   "date": "2026-12-20",
+   "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUwtanZPV2U3bXhpZEpFSTg1Z05aaXpXSnFNWTJmNHE0d1RkWWVUU2FBMTVpX3VaNXhYRG12eGpick9RLUUtNU13cm83M21pcTUzNG5iV2UtUmJHbTVKU3NSNDNObVFiZGhQamwxdGQ1SDB1TTNRMWhaQ25LcFNTbWtWb254bDB0OG5kT3dnTjdwWEZXS0FUOEU0RkFjZHItMTJVTU9PT2tPNEVXYVJ4b3RHclBFNUU?oc=5",
+   "source": "Anadolu Ajansı",
+   "src": [
+    "a000c5b2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Libya Telecommunications and Technology",
+   "date": "2026-12-20",
+   "title": "Libya Telecommunications and Technology Confirms Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UelBCZVlMNWp2VGVISlVpdnpSWU1HSG0wUnhUZWlRc2R6YUtYTWhrRmdMcS1paExPazZ2bW9ITXEtcmVpVWxfWWZDdzk2dVY1TV9wTjFPYUVSSFpYSEJYbWNPWjA1eEdfd0JJT05VN3oxUnhaaVhoRVppMGc?oc=5",
+   "source": "Libya Herald",
+   "src": [
+    "b190fb76"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Libya",
+   "date": "2026-12-20",
+   "title": "Cyberattack on Libya disrupts access to several government websites",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEpIbnhFMFBiQ3o1M3VGNzg5LXRpRU81M25ienB4N2RZSElkTlNvRUFWamdzMy1oZV9CVUVkeDZmbEZKOVhfbDdMMnNETEdSd3g0bDJROU9qV1owdGFucmNXQjFnR0dWV2lIOWZXVFVncTNFMWljcEhwMEhWUTc5dUlsTmxtU2ZXTmxIVlg5YWRaRWo1Yng0SGZ6c0pGTnlqTWxFblRlaWtPcEl2TXhPRHlteWk3MWYwQWtmcEx6S3BRWThFb0pIX3d3ZFhWU0hYdFlkQUp4VklIQUtjMUJF0gHkAUFVX3lxTE51R0xCLUxWWklqQllvcjJrMVZvbmduN0k5T2xFTllJNEVvOVJaVmJSU3hwZlNUc09UbDVuTEtaUHUwRnYxbURUU1pJb0p0S0x5cG9hRXZjeFNFZ2F2ckR4RGd0MnVHS29OOVFoVk9yMXlwU0xJd1JfZE43N2VQNDVPWVFyZVVGLVAzeUJHLUdKcEdJTDQzMnRBUWtLMTlMNWE5V1hBNV9ad0JURVg4UnF1X3FuSVZlTWFqNGx1TWpQOEFjMTZLYzlNM0t3bUpHQ2VralhpX29GT01UM1NIU3JIa0lwRg?oc=5",
+   "source": "The Times of India",
+   "src": [
+    "09627198",
+    "c00805e5"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -181,7 +279,56 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZUWUExT2ZKajFBWmVWOXVuMWotRU14cjZnX09iMEtQYUtYdHZCMTRKR2ZMQ0NqSGhhQ2czRjlFTDk4MFp4eWdMZThhaEZRcDdzMGZlUmRySVFkY28zRERkUWdoSlZZcnAtSURDT2ZyUkEyUEdTeGdTT0ZzeEZndUFGMHVYek03UW5veG5CV3FHcGpFaFhTTnhzel9Id2tVdmJRcHJtdmVvZ1ViMFBteFZR?oc=5",
    "source": "The Business Times",
    "src": [
+    "886d0631",
     "ba95f3bd"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Home Affairs",
+   "date": "2026-12-20",
+   "title": "Home Affairs Cyber Incident Forces Government Services Offline",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjRzdWRYUFJCbWttVEhxWmRKbS1QYWVhdms0RWxCb0JLOVdsMUh5TklqOC1HeDRydURMdGhqRVBaS0twZUV5WWE5N3AyejFYQnBmdUhYT0VTWUZCQmY4dUpidV9GTlBFR1RyRzhnRnVISlFRYkMtS2E4ZWZ5NmJrY1h5MENZbXpqUDY3OThPTEpxQ2FySkhrT2VHZEU4bTJlbHh3cjRudnNCNjAzVUQ0?oc=5",
+   "source": "Australian Cyber Security Magazine",
+   "src": [
+    "7c625a1e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Eurostar",
+   "date": "2026-12-20",
+   "title": "Eurostar warns passengers after third-party supplier cyberattack exposes booking data",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXhIR3pWc2tnQTVUYTNzQzA2WFlsbFhVZ3U4SHl1WnBHdmxVbU93LWp3MDVXVTlySnJSMllkZy1kbkhBMHdXLVJRdko1TE41MGI4ODdfX3F5UEJHTjRud3Z4ZXE3SkZuMGt2X0tkbXUtNG9sRDBjaENxWjdHMi1vMV8ta2xvRWNDSzBlZVVHX3BIaTZRUlZ6VUpjNHgxRDFUZDFYeVhERkFtZw?oc=5",
+   "source": "MLQ.ai",
+   "src": [
+    "76ab5761"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Early Settler Yotpo",
+   "date": "2026-12-20",
+   "title": "Early Settler Yotpo Data Breach: Which Orders Were Affected?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52eEpPSjh6c2daNGtzZUd1SWhtVFM5M3Z3SG91U0NjZmV6YUFYZDZoYUpTd0lSano3RWNLQ0IzRnVieDI0eEI3VWpEak9TOW5uRjZVZzNTejh3Y0RqbkRRbV9YVGNCR0VMVVh6OA?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Disrupts",
+   "date": "2026-12-20",
+   "title": "Cyberattack on Libya’s State Telecom Company Disrupts Government Websites",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdqbllmd2VQbENTaHp3ZzdGckFZVHlrYjNjczlwQXcyQU55ZDladmN3c1pHR1lWWm1FY3JWeC04XzFZNHJhMUVfZkY5RUFlVFgwd3k5LW9uaGxweGpiVzhXMzhyWEp0MEVsbzQ2TFQwMXYxR240SFJ6azR3Q0lrMFJESk84TV9GdXBBQzNlN3M2WG0tUkhrNg?oc=5",
+   "source": "StratNews Global",
+   "src": [
+    "101dce80"
    ],
    "sources": 1
   },
@@ -311,6 +458,20 @@
     "aadcce71"
    ],
    "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "Radar",
+   "date": "2026-12-19",
+   "title": "Radar Outage Prompts Brief Ground Stop at Los Angeles Airport",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0ZZYXJOYUFXNjFLTEJpMGNaYWIzUFQ1SkJDSF93YjJmRmVZdmswbDE2bEF6LTNuWGVsM0ozRjJRNEVGSFpRRkd1eHByUVBmVlFuYkxld3FKTzk4eDBRX2Q1WG90cFVqREdydDI2dWUwbDBjNlZVTzJYUFU2ZjN5X0RPUW5KZVE2SVpBNU0zVzZ5MHhiNWI2ZzN2NlhhVUxPT2FGbnB5dEhsWURJZTExclZR?oc=5",
+   "source": "Travel Pulse",
+   "src": [
+    "1732af31",
+    "491a05f0",
+    "987ac535"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -555,12 +716,13 @@
    "source": "WOSU Public Media",
    "src": [
     "1a183cb2",
+    "1d478cbb",
     "4195244e",
     "547414f8",
     "c83be721",
     "e460d46a"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1463,12 +1625,13 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3ROOTZDMURQTWViMzA1TjZZZXdiUTNvT0FmVW0zQ01HdExUQ3ZEM1dpQzJCUGRraGRmaHVQZXNVN0FMb1h3VFFYRGt5dUJ2VFhjRUVfMVlqdkZaRThfTlFvOFJuMzFFTjAyNkE0N3hudUtEOVN6akZsd0tuLXZGOVFFQnI5QQ?oc=5",
    "source": "Global News",
    "src": [
+    "281b5951",
     "35cce5e3",
     "40499e19",
     "f6a52945",
     "fa42411e"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -2339,19 +2502,23 @@
     "2a216d93",
     "43a4d05f",
     "456e3566",
+    "45f93275",
     "4e5a8751",
+    "5ae3cfb6",
     "76db6513",
     "991756c1",
     "a2573de1",
     "b8bb3690",
+    "b9bd9dde",
     "e2b95f90",
     "f02ab1aa",
     "f31a9ca3",
     "f42343e8",
+    "f944dec1",
     "f9ac2f17",
     "ff6bd6d7"
    ],
-   "sources": 19,
+   "sources": 23,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
