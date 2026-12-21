@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-20T21:55:58+00:00",
+ "updated": "2026-12-21T06:21:20+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -9,8 +9,8 @@
   },
   {
    "name": "GitHub",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 10
   },
   {
    "name": "Cloudflare",
@@ -19,13 +19,13 @@
   },
   {
    "name": "Discord",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 3
   },
   {
    "name": "Reddit",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 2
   },
   {
    "name": "DigitalOcean",
@@ -34,28 +34,28 @@
   },
   {
    "name": "Twilio",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Zoom",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Atlassian",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 47
+   "count": 31
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 33
+   "count": 35
   },
   {
    "name": "The Verge",
@@ -85,10 +85,267 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 489
+   "count": 488
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Voya",
+   "date": "2026-12-21",
+   "title": "Voya Data Breach Investigation: Edelson Lechtzin LLP Probes",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRmtsRU5jYlRSRDl1NTNvUklHbjl2cS01bmJEMU9sODMxbUtzd0FjQVBlWmhUVkoycllKRWttWkp6REFPZk1ZdWlSYnVWYXJUY3BBVTV5WE55ZnR1S3NfUFU3Y0tiVTdhMk5NQmtDdmtkLWU0VFc0NExsdDVva1N1RGFzcDNzdHlUdHNpNjk5aEpWejZPSTlQMjFGWEJ1UG12ak91M01UOWd1amVfdWpYWjgzcENXSFlhY3NJOHVoc09HaDM5RUhtM0ZVOWtERUlEV3lEdUtsTW1hSVpvMlh5WVplWTM4WWg0TFFqRWJ2UzhkOEoyVXhrVm9ITXdPUzBRVWI4dVJvR0tra2pqLV82bHItRUlXbVROM2h4Z1AzcVY3RlVoM3Z2aEJB?oc=5",
+   "source": "GlobeNewswire",
+   "src": [
+    "065db29f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vornado Realty Trust",
+   "date": "2026-12-21",
+   "title": "Vornado Realty Trust Data Breach Investigation: Edelson",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbng3SlV6QkdKYWd2aGY1ZnZoVnAzZzNMdVR3ajFMYnZrS2V2SEdSSjVLclJZSENFdWhtSDdodm50OHpvamVvSkZ1dkJmOGk2VHZYN19VMDBXRlJrb3MyMzlRbWNBQkQ2Qmo2SVpiMHdoaWRXT2VxeEZ1TWpXbWE0OEdPNlJvRU1KV0tzOEVvY0xRWG5RSDFFb0tmU01hTHktQ3B3Q3BlR2RMbGE3Z3dGMXdnRjlVV2Frdm1wOU5mRjkxaWJKMFF0NnNCSVNSVW5pWUN0REVlRUNMRWFoWUQ1OVFqWEsteG4tcUM5ZmRtTG1wXzRLSUFYeFZZa3NBT0ZjZ2RMUTl3dnJ5dTFfSjNMZFloSDM3dFoxaUliQXJGLTBUUWl5N0h2QUF3cVR1T1RGSTEyblRhOUw0VGh4V2kwQ0VtbXBYLTFsT2hjakNZeDlnOU9MTk9jZjNMSzV3LTA?oc=5",
+   "source": "GlobeNewswire",
+   "src": [
+    "065db29f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "T-Mobile",
+   "date": "2026-12-21",
+   "title": "T-Mobile service outage affecting Milwaukee-area customers",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2x0azYyWHVUQ1RTRjhtODB1VnlHYk9QYTlRUkVuY2RQWEhibnctOXRpSWJLRmZDRFpHVS1OZUl5OFZySkVVTzJmbExJSmNqdFNNS192OXZjOGdxbEt1dGJBYUNNRUhTM2Y3N0U0b3dlMlJCdFFyZXdQcVFtMFNlTDFDMFZST0FybEtzUWs4aGpBRW0yX1Zv?oc=5",
+   "source": "WTMJ",
+   "src": [
+    "b3806844"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sound Inpatient Physicians",
+   "date": "2026-12-21",
+   "title": "Sound Inpatient Physicians Data Breach Investigation:",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdi0ybFVhYXJyWWhCQ1lTUVZvb0dhWE1hTXlMeGJ5SkNjNUFTdVc3Tlp3N1hiWWdfNnpUMkM4RVdPZkc4RlNwaC13ZjZhNUZKZjB0TTNZTjZDdTBxQjFodW9iaEJxQ1JxcUFOc285SndHc0RCNDBKcWtzd3ptLU9IM2d0Ym9iUFBQc0xBMU9uODZvZmJPRWJ0WGRNX2hqQjA1dFowdk9na194bnNxa3lHVk1oRG1YNDlzTmwxS2pXRmZuT09nRktlaHlRX1NJS1NwdmM4YUFIb1lxeGJtZjRReThfUGhreUFnV0ozQWczNHJyMFhuMVdYRzliMTNtazFEZ01EOVZIUmNjSDRBdWMwZllXQ0g1VnpkNEc1MTBacnJTZTliYTI1NU5pS2NNWGc0U0Q5YXNUSnRGSVQ1ejVkM25OelMtWGJSaUFwc2t2U3lZclVo?oc=5",
+   "source": "GlobeNewswire",
+   "src": [
+    "065db29f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Singapore's Aspial Lifestyle",
+   "date": "2026-12-21",
+   "title": "Singapore's Aspial Lifestyle says app user data exposed in cyber incident",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSS1HWXRMcEkxSHZhdmM3dnY2amZHU21VREVhdUtUd2JOd2gxcllOSS1oNjVRRVlfakxja3RLQlhyaHlHX09jOHB5VFhoX1BwSzcwZ3NtNXYySjdSS1FiaUlJTWRRSEVRV1FtVzJGMTdBYlVYRVBMMl9ack1qejNuSk0zcjdYRXdHUWlXdzFKczVoMEs1LWN2eWp3YlU5RW9icVBsWVZpbWxzSGVwaThHWXB6SllsNEFEMFQ1YnJhbjU5a1k5djhNM2tidmNxbGYyLXFHTndqNy1XaW8?oc=5",
+   "source": "TradingView",
+   "src": [
+    "5510cef5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Seedly",
+   "date": "2026-12-21",
+   "title": "Seedly Data Breach Exposes Financial Records Nearly a Year After App Closure",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wbDBGRnA4WjlIUDlwd0tkZEZXbXNYSjdYOUU5X25ITWFkRzdRb2lKT1RtODFlbHAwS1ZvakhnV1VHNmpBR3pMeUhvQ0RIaERTUWo0RFRsdFhRNzRfNFVJNzJWTlRLanRNWHBMazlvbTgtYWM?oc=5",
+   "source": "Fintech Singapore",
+   "src": [
+    "711b09b6"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Satya Nadella's AI",
+   "date": "2026-12-21",
+   "title": "Satya Nadella's AI cyberattack warning: Is Big Tech making the world more expensive to keep safe?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3B6V0NLaFRvOXFlUUhGUUhsaEJOTXVaWFMzSEFoeE9UTV80Ny1HbVdMOXM4N1Bwa3lrTmo4OEJIc2l0UVUyVkpJTHJFX3ZqZ3JKZWU0OG1TU0hMbGFrcFhRVzQ5UjBuXzhLWWtIQktkWUdRTGhMYU10T280bWw0a0o3X0dEQVNMQ3dHLUFqN1hrSWhERm9fYVVmYnFCVFMyN241SkRibjY1dDg0VG15T1I1Zkc2Y3ByTEpYdFppTXVwbXJ2NUtiNkhGbk93Zw?oc=5",
+   "source": "Open Magazine",
+   "src": [
+    "add8d254"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Satya Nadella",
+   "date": "2026-12-21",
+   "title": "Satya Nadella warns AI gives individuals cyberattack power once limited to nation-states",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORG40b2hHMkIzRVlCTUpicUNuTjJqUjZHNXNnRjE4dllWaE1ycWthbmxHVjh5UThwazVQMUN6VmIyRUcyRnZNUUwwU1l0ZTdwOFdYMXA2MTVmYzgxZVpWQWF3Z25kQlF3SmVVcDN1S1h2aG9OTGVqeUpRY1lSVi1VN3dSUnNReVB1VURNbVdiNF9FampoMXY0Y1J0TTRUT0FGdUEzSU1tMDFfel9tOVhsdmd2S3ZqV0FIaUhULWd1YVE0R0QyNGNvVnUzVjEtY3RmeE9BOXFHbXlkQzRoNnVHWXNONjUzS2d2b2dtMmZwb3ZNUDhxd1RIeDJB0gH_AUFVX3lxTE9KYzRET01YeGU0VW96MDBSZlpjMjdDc3JBVFJYVkVfQUJNbHJlSUpqZWVxM3JaYTd1eExSY3pjZDNWWTctTENNVkZyd1BLTFB0NzcyX1h5SWxISTlCMExQdnFwaVJJeWdmYkpqcmhrLUdudkNNaFltSUQxQjZPMWRCMHpvRXRBc3lMZFJ5SG14SlNHTXpxdFVtMmh0T3JuZWNOSDBESUZuYTNrMzd0NThtMHNrdVBianIxdmhyenVzQVZ6eVZYdWRnVTFENmNKTVBtd0lFLWNac3dlaF91d1liM3hIUS1DbEZLOUxHUU9kVUFwNVVrRUo5ZXl4QU5rdw?oc=5",
+   "source": "India Today",
+   "src": [
+    "5a99e233"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rolex Australia",
+   "date": "2026-12-21",
+   "title": "Rolex Australia Confirms Data Breach, Warns Customers of Potential Phishing Attacks",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVDZEWGdXbE0wWENZak8waGJrR3VXazJ5SlMySHI4dERKNWtsYURTaFZDakJxamhUb3YyNTZ6MWhyRjJLXzBBLXlmMnpfOFRqZ1dGNG5vb09wczNQM0dFM042a3FiM1RQTnfSAW9BVV95cUxPSC1MS1A2MFNyOTVMb3h5bkYxWjdqaTF3cEt2OEl5OWlVVG1DeWk2OWJ5bEpEMWtqWDgwSWtwRlZSNEtSMXhycl8tOGpwd1V5dDcxYUtGSjhZd0FjZWVOSVhON2p6VGd5LVprUVNibkk?oc=5",
+   "source": "CyberSecurityNews",
+   "src": [
+    "0a926715"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Quest Diagnostics",
+   "date": "2026-12-21",
+   "title": "Quest Diagnostics confirms data breach affecting 2.45 million patients",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Omaha",
+   "date": "2026-12-21",
+   "title": "FBI talks to 3 News Now about cyberattack on Omaha, Douglas County systems",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcElZQ2trSV90cDRHMXpoc1FmNGtlMHpYZDNoeXJWdGNZVlo2eXVuTXM4ejlIYWRTWWlpbGVxaGQ0cHBPeXhNbG9jR2NHWHVwbTBrWmdSODNZYnNfNUdpT1RUblNLamlSVUVUTGJ1OHFqeExScGtzNHdDQWxpSTJRQ1AxbDBzNzBtUS00eUdGQk9TTmlHNnNVbzRnakQ5bHh3czRFdWtjajRESGVHLXJrakdlR3A?oc=5",
+   "source": "KMTV 3 News Now Omaha",
+   "src": [
+    "caf9a909"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "OhioHealth",
+   "date": "2026-12-21",
+   "title": "OhioHealth Data Breach Investigation: Edelson Lechtzin LLP Investigates Class Action Claims After Personal Information of About 3 Million Patients, Physicians and Providers Is Accessed and Copied",
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOX3FtZERRbmFmRlNqWTVKZjYxMFBQX1dFR3FLM1RUQVFNRTF3MUhmR2Jta1BRSC16dXRfM19RVmJrYklZNEtsMlExZlU4ODhYN2tURGRKT2NpLTRielJkSDRaRjg0VUlyYm0tbDUwRkNfSFZpM2FEMndDWmdZMVVFRHViNTRCTTBBTkU0OXVJTHpqb0IzY0c3ZEs5SUVuTVZtWFZXWnVPenk2R2tTeHlGNDVONFdrWGMtcHgwRnBOaEVYTnRpZVRjeVpNNXlWMzc2QzFnTXpycjdsSTl4UkxKMXI0dHA1UDlSdlZXa3owdmtmSEpHUjdoMV9uRnNrdGZhaWZaVk5nQ2daTVA0N3g4YV9Kc3lIdjFRUVhkMTlKMWpZOF9JUGZ1RG9zRHdnRjlxdUZSMTVMZzhkZVhmZXZsNDN3Q2JSdW8wOFJySDZHdERVeUI1N3pmUkMzNDQ0SDRLTTc0YmZDdjg?oc=5",
+   "source": "PR Newswire",
+   "src": [
+    "186e8eb9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Microsoft",
+   "date": "2026-12-21",
+   "title": "Microsoft warns AI is accelerating cyberattack risks",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWhPd0wyMmFrdDNuWGptVk9xVktta3ZMa2FRdVJBTmlfa3lZMkpVa0xtMUEtanlmRlQ1T3U3bFNJZmx0TG9xX1BTb0tFSnFOa2lyWU5kUXloOTRoX1ZNakpLRnFtZ0VIc2R5bTVFRWNpai1xM0pHZ08wS3JDTUV1Wm10YktZLWlUWmc?oc=5",
+   "source": "grafa.com",
+   "src": [
+    "25c91b18"
+   ],
+   "sources": 1,
+   "aliases": [
+    "microsoft teams",
+    "microsoft 365",
+    "office 365",
+    "outlook",
+    "azure"
+   ]
+  },
+  {
+   "type": "outage",
+   "org": "Meta",
+   "date": "2026-12-21",
+   "title": "Meta outage exposes D2C brands’ dependence on digital platforms",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT2RHQXIxdTdIZlJmand3by1yOFdPT19Sd3lTeUcxUzRnR1RQZWVad3NhN2JwUE1XM3NxV3c5MDJ2WnBObUdlRGs4eV8tUUc1cUx0QWhxVGV2Z2dNVkNkQnNPUU5ZS3VuZGJHOE9kZFFUc3JRMkxFbnVDSGpEMDNNYVlJUGJuTUNKaTdiOWI4V3VUYjJreFdaZXNVcUVJNTNqVV9hZko5TWgtSFUyNjJGMnBRcnZVeGVTUUhYd191NTV1WWQ5MGxWalJHWHbSAdIBQVVfeXFMUHN2clJBZnBlYUN2UWt2M1p2NEstdEtycnJVbEUzMlNlSlJYSGhJWWVGOGxSME5XYjlTVWF4a0hLYmd4VVRqZjJxM1ZXSTcxdkFtdjBzUS1qcFNqTFN1ZGdVMHNjd1lUNlgwSkZ2SlRxTUZnb29renlSWUU5UU5GMVhydzhiZXBaczkxQXpjV3B6bEJTT1lOSXV1NEQ2azJFSXZoWkFNRkJBQkNldUQ1ZXhha2tmb0ZIQkxVYnBvV1N6VU9rd0RZUXJybmZIMzl0ZlRR?oc=5",
+   "source": "The Economic Times",
+   "src": [
+    "2a216d93"
+   ],
+   "sources": 1,
+   "aliases": [
+    "facebook messenger",
+    "instagram",
+    "messenger",
+    "whatsapp",
+    "facebook",
+    "threads"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "International Paper",
+   "date": "2026-12-21",
+   "title": "International Paper Data Breach Investigation: Edelson",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNbjh6eFhNSHk1RzVZem1sUEhXVkhudjhBdVlWYnVvWWdxckN0U2UwQUYtQzlNb0docU4wTWtmUlRoV3ctMWFmOEItNHFpbnRWN3JLa1lqSXF1SnhNUDNyenRlNGVYOHFrNThTdTg2VVdfLU5KSmxNN2lhYTdTVVc4d2FLMXo5Umx0N1FFYTNQOW4xUVV3TnFYYmxuNE1BVmVnaFB5ZlRNOTJuNklVaUJHWWpYWFhnTm1PSVhKdHVaajdIM3A4ajViX2ZnVlVNT1d0TWstM0toNDMyMkZWVk9yZnZXaWZZZk1IVkc5eTZ1U0Vxam9GWXFNdUtSd3Bodm9vZnBtWFE5N2EwaXF3M2FuTElwWWhfZmxtc3g1cGR2dFNIalMxeU1PLWgzT3E3QTVuRldHXzVPNG4xdG8yM2RlRTBfaXhFYTdZa1R1YWJTNk84bDBHWUx2UkhsRDR6Rjl4Z0NlaXRYNHVHNWZ3?oc=5",
+   "source": "GlobeNewswire",
+   "src": [
+    "065db29f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Eurostar",
+   "date": "2026-12-21",
+   "title": "Eurostar data breach exposes passenger travel details",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkkxbDdVTFU1V0QwSHhmNnZGUmpUODJoU0NYcTZJek03T1R4TTUyc0liS1dnLTB6azdyLVNPamw3WHd5cnBsUXVWaDdCdHVxbHJRYV9VdXZqbTd1ZHdha2gyRjhqa1ZTcnotVUYta3N0bFRmUTUzNnhTWWhnRGZjSExn?oc=5",
+   "source": "Ticker News",
+   "src": [
+    "4023bd07",
+    "43a4d05f",
+    "f669fc3c"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Coinbase",
+   "date": "2026-12-21",
+   "title": "Coinbase cuts identity verification provider after data breach",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHo1Y2xMcUM4bjh4d0EtTS1Ia21pdXdLSTZ1RHhqTnRnZkowNnNHVGpENExsdnhZSWY2cnl0ZHctcVZqRTBodGlkY2d4aEktU012TFhoRTQ5ZU5EWlRKaFZncnVaNmdweGVucV9na1RqQXRkUnREVHNxdThsV2JrT3N1aEFZa1FxWDlwR1V3bFJRRzdUbTlJ?oc=5",
+   "source": "grafa.com",
+   "src": [
+    "25c91b18"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Canada AI",
+   "date": "2026-12-21",
+   "title": "Canada AI Cyberattack: 125,000 Global Affairs Files Compromised",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2h3OHVKMlZjU1ZaVjJVTTJRdk1ZUFE5VUVWVFk2UkRMcENWMWNDajRDWXc3LThkTDBEcGxQbTdwRnpaV2VEUjZCbmpkT1FaMXBJY21POW1lYmxXbVV2UndiaXNwX2RoT2luNEVDdGtuTXRKOEN4TmRYcm1ZR29mdGduUzVWNFh1M25TV19DTXo4TExPa29nOHJtS2llbzl6NDZwQncxcDRzZnhJSnU2c1U1T0ZXSWJkbUhsQTdrSHA?oc=5",
+   "source": "ClashReport",
+   "src": [
+    "cef40e24"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bank of Maharashtra",
+   "date": "2026-12-21",
+   "title": "Bank of Maharashtra cyberattack: Rs 17 crore frozen, BCCI gets full Rs 3.92 crore back",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUtHeGVXTjNwQ21LREctRWhxVDEwWFNYbExPaFZBSXY0MWhkNXg0cXhxcVI3UXMyUXVMZTlCbTlQc2J6cHdPRkpONU5SM09vc1hoUDBiYjJOMngyWkdncmJIQ3lLMHo4NVZFNDlmY2Z1eVpJaEdZZEVSVHlNclFnaU45eXZRdHNSS1NLRWNpcHYwbTBwT2FEM2UwLWZBNkZnTXFJdUthTEZkcUVCZlFYUGpnYkVqY0Q5aWfSAcABQVVfeXFMTWwtUkJQSF80SkJXLVlKOG1qVERRbnZQLUJHZkFzTFB0bFZvRWJzRDh2ckpVZzNNVU4xMUpCRjJiOGJMWkV2c3VQMFpyc2d1Q3Nyb082c0VNY3BkMGNhei1qeXR2YzhBYU9TU1ZmVDhHN05yOEw1MHNEZHI5cWtkNi1rbGUxbjVzWVRNRTkyNTRuUnM4clUzMHZISWZ0dk04OXdSSzZfRVc5S3l0WTVSQWdneWktSUtHNnVyeElfTXhJ?oc=5",
+   "source": "The Indian Express",
+   "src": [
+    "d2beca54"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Alberta",
+   "date": "2026-12-21",
+   "title": "Alberta says cyberattack may affect 350,000 people",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUNKVVEySG5ONTRXaks5TTRzWGdMZmhTRVdOWVVwcHlfcTJlVndxSlJDVFNmNnZXSEZaWFBmVXVrSjZXLUhGajFKRDhDbFVUT3U3cVJTQkpPMmRZVWF0Y2xHNTdmOUhTaVR3dnN4YmRtWnRVbzRLNnVpN2luR3FtamdtSmRUN0h1THA2dmZn?oc=5",
+   "source": "Daily Voice Of Asia",
+   "src": [
+    "281b5951"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Yazio",
@@ -194,9 +451,10 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUwtanZPV2U3bXhpZEpFSTg1Z05aaXpXSnFNWTJmNHE0d1RkWWVUU2FBMTVpX3VaNXhYRG12eGpick9RLUUtNU13cm83M21pcTUzNG5iV2UtUmJHbTVKU3NSNDNObVFiZGhQamwxdGQ1SDB1TTNRMWhaQ25LcFNTbWtWb254bDB0OG5kT3dnTjdwWEZXS0FUOEU0RkFjZHItMTJVTU9PT2tPNEVXYVJ4b3RHclBFNUU?oc=5",
    "source": "Anadolu Ajansı",
    "src": [
+    "94d83de3",
     "a000c5b2"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1544,11 +1802,13 @@
     "39ec5e1a",
     "3d32085b",
     "682c17f2",
+    "8ff0c9af",
     "c27f601d",
     "e35e6702",
+    "f42343e8",
     "fe6a1b15"
    ],
-   "sources": 9,
+   "sources": 11,
    "scope": "43 states"
   },
   {
@@ -3054,8 +3314,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -3095,8 +3355,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -6258,8 +6518,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
