@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-21T16:15:51+00:00",
+ "updated": "2026-12-22T01:00:06+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 157
+   "count": 160
   },
   {
    "name": "GitHub",
@@ -50,17 +50,17 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 24
+   "count": 29
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 40
+   "count": 45
   },
   {
    "name": "The Verge",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "TechCrunch",
@@ -70,7 +70,7 @@
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google Cloud status",
@@ -89,6 +89,66 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Carnegie Mellon",
+   "date": "2026-12-22",
+   "title": "Carnegie Mellon says an AI-assisted cyberattack hit its computing systems on 18 December",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SY1luWGtVVl9tU3ZGbWQxcnZjazhEREpURDNNRDhvdTlzT2p0T29yLUtlNHlnYnNLVzV0QU9EV2NJeHVlckV5Vnh6NWdRdktLRWw0OFFybDMwUEg5VnhLZldMbGdGd0xxMl9uQnE3WjVJdXZsb3pFSlpNR181UQ?oc=5",
+   "source": "CASRAI",
+   "src": [
+    "4ce1c11c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Zealand’s Trade Window",
+   "date": "2026-12-21",
+   "title": "New Zealand’s Trade Window says cyber incident exposed 2,443 user records",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNVdyanFnX1N3amZyWTEtTzR2Mk56RENHRWI3TDN5ZENmQU9ISlVkVlpEQXJMbXlFN2NudHYyWWdsNmd4eUFmTjM1NTBCclUxdTM5em16V0xhQ0Q3bjBWcm9XbFcxMWZVUWFCRno3S25RM0Jad1J1emxYYkhjNndOV2tFV21uZ0ZwTEwwMWp4ZEdPT1RYMGFn?oc=5",
+   "source": "SRN News",
+   "src": [
+    "b8bb3690"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Zealand's Trade Window",
+   "date": "2026-12-21",
+   "title": "New Zealand's Trade Window says cyber incident exposed 2,443 user records",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZWVXSWNyMm9IWUIwV2JpUmlhWDNoNEVaZXgzNW5pb0NjM2pPV2RPUU1GUGY0M0EzRmlxWWxQMnpPY3U3M1FTMW85T1I4WUlUSWJCZFVaMUhlczdfQUg4MGpGUWlnUG95QlJLUWZIcHRKV3NlZjNIdkxRMVB4emtnNjlHa19uajM2V1g4SVNLakVSa2VqcTJseWs3aENmamRfc2RuampzNHhOWTU1SkpGNWh1aHYxWHJmQWxLSFhKcTJ2QQ?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Yazio",
+   "date": "2026-12-21",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Wyoming",
+   "date": "2026-12-21",
+   "title": "Cyberattack forces several Wyoming government websites offline",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWVNeU1VV1J0d0ZyU2J5UEl1YmNZRzVEUFVLTlhhMTQ3eUZ5cHNnXzY5U2ZydUlmNVRYZXF3LW5jVm5zMmRiYXF6QVduaWJfUFgtcVpPLXg5cURJdERyMFcxSlZybXNkMmN1TGJoRks0UW9xN1NGWXJ2ZXdMWW5lZXE0TEJlX1BzOEQteU1mcGJiWmJjX3ZsR3YxdXJjQdIBsgFBVV95cUxNcUF1dU5mY3d2QXRlODRKeHFuVkJYMGJTVW5QUjJxRERMXzZmWnNnRUhpOGNWTUtfc25MaTVjaTl6QW1sTUpxZjV1QXZXaHpQNUs4YmowVlJpZE9KMXJaOVJya2psTldjMU1jVUJ3ekZzbzZucE5SUnVTbG9ZYnVndHNVN09JRzJ5TGgzcVFBbHhvbXZrOXYxS1VWN29UalFfVl9RWEFVU1B6b0dUME0xSl9B?oc=5",
+   "source": "KOTA Territory News",
+   "src": [
+    "1976bfba"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Voya",
@@ -114,6 +174,18 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "Verizon",
+   "date": "2026-12-21",
+   "title": "Verizon Stock Is Up 23% and T-Mobile Is Down 19%. Which Is the Better Buy?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcS1XUm5TOGxIbHRpU0h4MjY1QkZ2NUt1Zkg4ckFRcHAwS3ZZU05ZRzBvNmVxZm9oY1pZeThwWFVjRDBTMmdEaG1xOHF3YmppYVdmNjQwdDl0Rkw3VHVFUXdNT2dKUlJ1Vk1kOEJrNkFYZ0pKV19hTUZpcTJtMzlxeHM3RVdrQmpSYkJoRHdQcUlUakNOcFFobnYyYzEwaGw4WjdaT3Z4by1uQnhJaDhLOVNzNDQ?oc=5",
+   "source": "24/7 Wall St.",
+   "src": [
+    "12d7d60d"
+   ],
+   "sources": 1
+  },
+  {
    "type": "breach",
    "org": "University Hospitals",
    "date": "2026-12-21",
@@ -121,9 +193,27 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdldkcHlQSWt4TkdCV1FzWWtvZjlVNVBxUjlVSFN1V3JlSUFyNUJMTEJkNjNYSjRTRFRKQzQwbDQxZm9PLWZILUI3a3BQTXdscllWXzQwNXZ6M0YwVGdUekR3NFEzeGswcWVreHZRR3JIdzNEZDViaEthcExhY2hqdmgtWjNRcFpUOGtjY0R4SnNYeVJx?oc=5",
    "source": "Cleveland 19 News",
    "src": [
-    "07b1f861"
+    "07b1f861",
+    "1d478cbb",
+    "502da98c"
    ],
-   "sources": 1
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "U.S. Postal Service",
+   "date": "2026-12-21",
+   "title": "US Postal Service tackles cyber incident in wake of hacking group claims",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tDemlUS1NDZU96WDNoSWdzbzcxTUhyZDNCSnFMMVEydDlYZVNDTXVleUxtM2hHNWR5R1BiQ0JBY25BZnVoX0gycmVYWTl5YU1vVGxtdDdxOVdFYVVOZjdRTnhwTUxXYkNhMENUSXpOVHNqYUxxdnBHNHhndU9HWVhmSkl5U1JYdHhrNWhTZmZoRTAteXhCczVCRmZnLUhMN0owdGhFVmlBeTZ5QTFNUg?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
+   ],
+   "sources": 1,
+   "aliases": [
+    "postal service",
+    "usps"
+   ]
   },
   {
    "type": "breach",
@@ -199,6 +289,21 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "Schwab",
+   "date": "2026-12-21",
+   "title": "Schwab traders report zero balances and app outage following thinkorswim shutdown",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVZEUmpIVmlfOGhIYmwxRy01X3V6TEJfV3BuRTNILURHdHN2blJjTjBfbTN5bTZNVzRlX0NST0hhV2NBQy1xSUVkRk1yeVBzdllsQWZBMHV6OEZqckJXLWRuLXZaQkdvMmpHRzZxaS11LTR0UzBydnZNSXdZaUJWRA?oc=5",
+   "source": "Crypto Briefing",
+   "src": [
+    "2c8b4f7c"
+   ],
+   "sources": 1,
+   "aliases": [
+    "charles schwab"
+   ]
+  },
+  {
    "type": "breach",
    "org": "Satya Nadella's AI",
    "date": "2026-12-21",
@@ -237,6 +342,18 @@
   },
   {
    "type": "breach",
+   "org": "Rethinking",
+   "date": "2026-12-21",
+   "title": "Rethinking Cyber Incident Preparedness: What If Your Response Team Isn’t Available?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjk4RklnMGhKSGxUeHd6OVlSTlg2V1BNZFVPZmZvX1hhZG9qUzNFbnJWVV9CYXRucVU2UmZzamJSOWdkODl2YzJPVGRNVnZGOWtrbkdPRHh1bXh3cUtRTlhudjJwYTZKVmJYeXV1bFNVeWMyVE14cV8tdkJmbWo0V0tEUi0wTEtO?oc=5",
+   "source": "JD Supra",
+   "src": [
+    "93f99003"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Renfe",
    "date": "2026-12-21",
    "title": "Letter from a reader: 32 fraudulent charges after the cyberattack on Renfe",
@@ -255,12 +372,13 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
    "source": "SC Media",
    "src": [
+    "1f262265",
     "33dbf29b",
     "38a56e37",
     "8382174c",
     "915ae614"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -368,10 +486,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -391,13 +509,40 @@
   },
   {
    "type": "breach",
+   "org": "Kansas Gov. Kelly",
+   "date": "2026-12-21",
+   "title": "Kansas Gov. Kelly issues disaster declaration after AI-driven cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWhxekxXTUhPb1ljT3dFVi1EeklqdllLRWUwcW9TeXAtaWc0R09yc2R4RW93c2N2NkRiUXBNclQ1VFJDUGswR3BacndnT2gzTmk5LU92cXQwd1BQWDJqeG1vVExFdnZjR2M1NkF5TnhnSUJYVnlLdWY4ZE92QXZ5UGZ6cU5OUnd4N3oxR3RhQ1BXaU50T3M1YmpYNWFsclhmQVRTSDllUUp1NFF0Y0E?oc=5",
+   "source": "KSHB 41 Kansas City",
+   "src": [
+    "ab1a1c54"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Kansas",
    "date": "2026-12-21",
    "title": "Kansas cyberattack leaves some people waiting even longer for unemployment payments",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWJhcHNpVG10TEFQQkNRUE9Rb1NCVlJ6ZzZreVFRZzdqbUxSbmJyLW1idnhIakNZQm5Ham1WVjVieE9hNUM3YXc3TU1HUmRXV2phTjlfa3lFbk9ZcldKN1kwOGtUVlRWTkdCR2wzc1VUbTZqaWhBc3VQcDFaYkVLY1NsNGdzU0YzV1NkWVIteVRsNF82eDh2Unc2ODFkcEtDbzRXcXpiazMwWnVoZ3NSUFRpZGVYRzNKeV9MeU9KQ0plNDBjMmctNUp5Yy1fMlNkcHpXXzByNA?oc=5",
    "source": "Kansas Public Radio",
    "src": [
-    "388f9745"
+    "388f9745",
+    "b6223a4d",
+    "be0cce1f",
+    "e68aeba3"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "ISO Claims Services",
+   "date": "2026-12-21",
+   "title": "ISO Claims Services Data Breach Possibly Exposes Licenses, ID Numbers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRlNJai1LUFVoOFVXVW42WDVMQWZFWkFtRzl6RFZiUDcxVkNoek9HcVBZTjRmY0c2cXVmWGpqNVdPcFFpbDlUamFwaThCandfendORnVzQ0xYZ3V5eF82Tzg2THFkMndVdDZqZi1Gb3JSUTJTODhGelR3cENnQmZtMldRRmNhRXJPWVE?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
    ],
    "sources": 1
   },
@@ -433,9 +578,10 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXJSX3BMUWpsMnMtbXFTSGl2QkZnSlVkNGJJNi1HZGtyRVJseUY4R3I5N3ltNDlzcnQxNVJJTktiMFJVeVZVdVh6OTNveURYN3kyVjFnczEyN1NVX3dSb3FrcW8yeDdpS1pWQkFqUlZvTUR1T1BqaVBIeHFQUVNlQy05MFF2SzFsYzNyVE9nVHJoREVjbWR5VU9PMmtEUFJJMDNWQ2FSaFdBcmQxMFh0cDFnMHoxRURBSXc?oc=5",
    "source": "Türkiye Today",
    "src": [
-    "74d1bcb9"
+    "74d1bcb9",
+    "a000c5b2"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -446,6 +592,43 @@
    "source": "SecurityWeek",
    "src": [
     "8382174c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Gov. Kelly",
+   "date": "2026-12-21",
+   "title": "Gov. Kelly issues disaster declaration, executive order after KDOL AI cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3BFUUR4Zl9Nd2pvWFBhbkJUcEItRjJpZzg2S0JORldWZ0xvYjBLQUNkR01TeFFHd3llUWxfNWFkR3J4OGVEcThwbnE1d0tveUFQZWo4Xzh5dkt3ajNnTVNFNXcyakRRUXVXMExZTnBsTHVEUUdpUjVpY0ZFcUFIVDVYWm0zX2U4M0VOVy1NclhmMngyVWlHLXlQMndSYnhNLWhJTGx1WTY5XzBpTFBkYWY4RDUtQdIBygFBVV95cUxORkdiWF9meXpSTWh4NVgzdUlnUXhhd04zNkxVbnctM2ZfTW0xeEZBQW5LSGRtRDBoSWNTS2p6dTBTSllaUnAzemhoX1gxdC1fZ190dmNFNFRPR3haZzFYWTNzdnItSkpXTmNnM2tfX2NJNzNpTHptWGlzbHUyUzdLeVpVbkc2OTFSNGxCNlk5U3UyMERobHNRSjhKb2NwYThGeUpkRDJLNGFQNVNEa2lMSnlGNnJsdXE5azRJUDBhMVlsNjVUODRlQk1R?oc=5",
+   "source": "WIBW",
+   "src": [
+    "e157df90"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Georgia",
+   "date": "2026-12-21",
+   "title": "Georgia unemployment system still offline after data breach",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkpicms3NWg3U3p1cGNzbzViTDA5SUlnVGJqWjNYTzZybF8yNnl5OVlucWUwcmM2ODN0QlN3UjZrQ203ZVh1cjNGMkFyR1RsV2tyUy1Nb19VQWRIMTRnekx3UEVXeDlsZ0JWdzg1Z0F5T2thNDVsYWFwWHhfdGR3a1BCU0M3bWJDaFdrV0JvZm1rWVRVM1A40gGcAUFVX3lxTE9xM2ZrNE9yYS1Cd1RQY1VHdFdWLTNReGZnRVktU3JKRGNLeHp1d00wY2w1YlA4TFp1SGs1V2QtcEl2VDNvVlNBajlVUElSLVhMSFZsbGhMdi03cU16ODRldlF1azN2VVlOOWlkOFNlLWpxTWpyb1NhTWtJYjhXT0g4UE50NmlZRW9fZVBCSlJlZjhBeXpzTHRWdUR3Zw?oc=5",
+   "source": "FOX 5 Atlanta",
+   "src": [
+    "0aa55eb5",
+    "d2db8465"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Florida’s Olympus",
+   "date": "2026-12-21",
+   "title": "Florida’s Olympus Says Systems Restored After Cyberattack Disrupted Operations",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53UGw4dllDbk9jaWFiWDBWTDZFLVc0YmFXX1piek9TZS1yVWI4Wkl1NXM5S0R2MUpxc1pVTllhTy1COVVCVkc1VDhvV0JvZW50enFXdm10U1RLbzJ1RzJMZDFmbmZvU0xPSGNsRWRfaEZBdFlOc1ByTQ?oc=5",
+   "source": "Insurance Journal",
+   "src": [
+    "e1febdc3"
    ],
    "sources": 1
   },
@@ -477,6 +660,7 @@
    "src": [
     "0be82fc7",
     "309c857b",
+    "38a56e37",
     "4023bd07",
     "43a4d05f",
     "5da96d54",
@@ -486,7 +670,21 @@
     "f56975d9",
     "f669fc3c"
    ],
-   "sources": 10
+   "sources": 11
+  },
+  {
+   "type": "breach",
+   "org": "Erie County",
+   "date": "2026-12-21",
+   "title": "IT staff, cybersecurity specialists stop cyberattack on Erie County network",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2lBQjgtWEN2YllHbFRaTUFpQlpfLU92LWxnSXVHaXladmRXVHl4a3JPU2x1WndwSjhyVGNUZ1lSZTlISGFtRmJBOWtaNEtYck9IN1V6UzZ0aTVWT0p4SVNSckVOTnBJeENoMjY4cTU3MzFkemtIUDJXemlXZldZV0RfQVZkVVZoZUo0c3dtUnRDWFQwVFBRMTVHYXlWb253UUNEbV80anRBUUFxdFVQWV9RWG9iMXQ3d1ZrQlRvTlFsTkp3S0s2dnNORUpuR0tIOEFHWEhR?oc=5",
+   "source": "Spectrum News",
+   "src": [
+    "07c1a9ce",
+    "17a0db89",
+    "92ce8cad"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -501,6 +699,30 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "CrowdStrike",
+   "date": "2026-12-21",
+   "title": "CrowdStrike Says High Court Need Not Hear Outage Suit",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1ZPai1DWXljSFZ1RzRHM3BrSk5abEtLdjhxUU0tRjNURHo5SWpvSDhqMmhDV2tCTW5IWjJGc29HaFdmejh2Vmx2aE5ZU00xaENFMGt3bE1CVFdJZ3h4U3V2cDFqTS10bGVmZ2ZEVWl6SWxaT0k2WGs1bmxITWNpakR5YjdYUlF4YnhaeXo0enhkTHVUNThIYk1EX0hmWk9xTlJYYmpCQVRtbC0yM25r0gFWQVVfeXFMTmUzM3k4WnVNWkQ0VlMwUTF2bXBLUXAyUGUtcUlndXVLOEQ4eDgyaHBOOTdDc2tybF9zQjBEQlUzQW50c3hWNGhQUXJqamlYc09NLWJ1aXc?oc=5",
+   "source": "Law360",
+   "src": [
+    "0d7102ad"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Connecticut",
+   "date": "2026-12-21",
+   "title": "Connecticut unemployment system expected back online after nine-day cyberattack outage",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT05xYW5WMEhpSDdpYkpJblNTTmotTzdBLWpYLXZDZnhDenNWNmZzVnVZZFRkSFpkc0F1b202NGFCSnJ0R2VFLW1JNkpJSFFYQXo0RUtYZ0p1cGktNlJueEZUeXhpbV9UY3VvQWVlNFQ3cFprMXhjbUhCTm9NSUsxZUJLNlNKY29feUR6WnZHbWplZDFiMzlNMmdKRzRZRzN5RmtTNVVwU2dQNGdrQ2RnS0pjaEFMWHIxdE1R0gHPAUFVX3lxTE1XbDdSdjU4NjFEbE15a1lHS3ZzY2UtTlZoSnU0Y0JNbWViSUctMjgxV1BibFF1SHNRLWNjQjZWRThwYlhJTER3My1JM2Fvak5uckowNzRnMENfTzYwU3MwaGFEdG9JLUd3WFlySmZoMU0wUzdJTGY4THptVUtfeEZMM0JNNVc2RkNXWXV3a3hVM3F3ZHNTS3FIU2hKcURPTVJrOFM3UVM0NVdDem40NjlyTTlSZ3ppWWQ0a18zS0ZObnNtaWR3MGZXQ291MkYzOA?oc=5",
+   "source": "WFSB",
+   "src": [
+    "9ee71e3b"
+   ],
+   "sources": 1
+  },
+  {
    "type": "breach",
    "org": "Coinbase",
    "date": "2026-12-21",
@@ -509,9 +731,10 @@
    "source": "grafa.com",
    "src": [
     "25c91b18",
+    "9c49fb9d",
     "dc060432"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -527,6 +750,18 @@
   },
   {
    "type": "breach",
+   "org": "Carnegie Mellon University",
+   "date": "2026-12-21",
+   "title": "Carnegie Mellon University hit by AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWRUMDl6ak1RXzFGWlplMkc3Y05QSVBWXzhQVTJoSmNWMnhRU0o4S0VValpWRmZWQ1VYQXFSbXlQb28yZ3BpQ2E3UHFtd2o4c2ZFOGJFbE1vNFFING9CT3VRS0NobjBYcnZwb0RPMHlFeVlmZ1RnMmVya1BHNE13UjBKek9iNllabklMZUdZdk14MU1mOVUyTC1LbnctT3Zj?oc=5",
+   "source": "CBS News",
+   "src": [
+    "0aa55eb5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Canada AI",
    "date": "2026-12-21",
    "title": "Canada AI Cyberattack: 125,000 Global Affairs Files Compromised",
@@ -534,6 +769,18 @@
    "source": "ClashReport",
    "src": [
     "cef40e24"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Build Your Vendor",
+   "date": "2026-12-21",
+   "title": "Build Your Vendor Data Breach Response Plan Now",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkVhZFlHNjhFZlZwRmx1VWhSd0R6eVVMSk5NM0tFQUVmOE5BSmNRNVczSWRtc2FjLUxIaXdraFBSYWxDLUdBUmw3SEJXcWlHczctZHkyTUp2MUlWd2FDV09uaVI5YVVBbWRhdFVmVTFzOGdydUVhUUNJWHAyU2RaT0tWMXJJUXJKbUZVZGNfcGFFT2lGSUVPdlVzZlptWGRISFpEYzlLaDFEQVRNbW5qTWc2RXhVSDNab2wycXZtN0VjZHJ6VnFNVXJJZXRFX3pScWVwclpxVUU?oc=5",
+   "source": "NonProfit PRO",
+   "src": [
+    "1193e875"
    ],
    "sources": 1
   },
@@ -569,9 +816,10 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qOFN2R3RudmdOVkFpUGRLcUZRTWVuTFRMWnB2aGxXYnBNY2t0M2V4cFItbUlaTjJVVDA4QmpTa1RIb0FBUC1NZXY2ajVUME8xYnk2eHF3?oc=5",
    "source": "Fox News",
    "src": [
-    "6d0efbff"
+    "6d0efbff",
+    "ba242807"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -588,15 +836,49 @@
   },
   {
    "type": "breach",
+   "org": "Australia Home Affairs",
+   "date": "2026-12-21",
+   "title": "Australia Home Affairs Cyberattack Follows Wave of Major Breaches",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2tKY0lsZVNQWklyNTV1Unc4Y0FNeFdjY3JGU3ZqUmRLckJ3VjA0NEYxYUgwRjNqSWZ0Rm1Wd2s5eDdLVktxTHBGTGp4X1hBeUJnNjEzUUkycDh6aGF5Z2NoV0Q2S3JEMGIzRk0ycWxTbzVvXzl3ZVIzNnJiN0ZnVmZUWHdFZ05IZHlxdXVJMk16OGJVTWJFcm5oS3FjTVJ0YmUtZDQ1WUtmQS1zX0xHWkFBRk1kRTg?oc=5",
+   "source": "Security Today",
+   "src": [
+    "2655c11f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "AT&T",
    "date": "2026-12-21",
    "title": "AT&T agrees to $59 million data breach settlement",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pTjZEeUJxOEgydTVCeXpCX1RzM1hWcHRjYUUyRWZhVmRVanVIUzd2MTU3V2JYbmJvT1FPQmFvTlRLNXlmdlRqTlRjejJ6LTlqN193SUV5QkptRGFLUHhWZElRRE5jbEpoV3NEVFF4c08ybDdlQVFUQlMwMWhPQkU?oc=5",
    "source": "grafa.com",
    "src": [
-    "25c91b18"
+    "25c91b18",
+    "7b0c4959",
+    "c861d37b",
+    "dafe4127",
+    "ffa74bb5"
    ],
-   "sources": 1
+   "sources": 5
+  },
+  {
+   "type": "outage",
+   "org": "Arizona State",
+   "date": "2026-12-21",
+   "title": "Arizona State Is Down Four Receivers, And Its Best One Left Is A Former Husky",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaVpvRFZYNFA2cFRDLXFvVi15elZGLVF4ZTlYTTRPRUIyZU4tdlloYkM2aHhrZEhvSWNHeFFZMlNGZ1NDT1FOQzF1U3VHVTNCRktNejZaNTRKaGMyWDBFcW52bGhIcHB3d21iLVBsMV82bm5Ec2V6MmpkRHZoV1d0dTZQclpUaTRwcXByWV9qV2VSUWtPYzZmemtLbEJrVENIMHFVb1VJSGtoRjV3UTB0SVdSc0xPY0QybzZsSXc1M2Zha2xfdjRrbnEyRW82OWhnRGFMNmF5eVU1Y2tLTkhsRzBkMHBNY3lxbTRFM0JtakRCWGl3eTVIbWFmZUkxLXNERC1zeUdzbnF3N0tQVkNiZ0JaQ2ZzWXJnYm10NS1CTFhMVnlhNXc?oc=5",
+   "source": "WHAS11",
+   "src": [
+    "18b6d0cb",
+    "249335bc",
+    "2b920f36",
+    "a41d8e2f",
+    "c5e48370",
+    "d1f8efed",
+    "d4295b00"
+   ],
+   "sources": 7
   },
   {
    "type": "breach",
@@ -607,6 +889,18 @@
    "source": "Crowdfund Insider",
    "src": [
     "7b660c2e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Allstate Faces",
+   "date": "2026-12-21",
+   "title": "Allstate Faces Data Breach Action Alleging AI Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWI5blVrMmowU01WZW9tQndVbks2TllxM1RFWE54VmVfampRWE1UMlJCQzZKWXpyc0JCT0dsYWZKMkNLTS1HRW5MYnBObVd5amJZYnpmQUhFdGduTmFyVm1FNldXME1GZmY1YlhVbE9vbmVmUlE3NnBvUjdOVUp5UE5FQlljbmd5RDRyRFhRcm9HdG9KT3d6OG9UcUtPUdIBVkFVX3lxTFBvNjhOVUxyTTNFZWtlSHlucFBZVzItY2lkdXJIMklSTXZDdXZGTnhZMHgzb0FtLTVZMUJFYXBPSDZHQi1PYmwtMkRzYVNheUZrSXQ2dFRR?oc=5",
+   "source": "Law360",
+   "src": [
+    "0d7102ad"
    ],
    "sources": 1
   },
@@ -630,9 +924,10 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2xfSVp2QTRFSDdOSm1PcWlheXhMZmFMczZya2xmWF8zX0Z0aG45ZTl4QjBXZUN6ejQxWlY2cHdOM050TmtZQ3F1cFR0dlp1QVVlV1c1S0tuZTlMVFBEWmdvbHNkbG1meFVJQ1ZmNTNZSGE4cEt4UWtZN2lZdHhaRjVvR3dEMTBPT1Z5Yjh5WQ?oc=5",
    "source": "www.businessinsurance.com",
    "src": [
-    "3eeb3df3"
+    "3eeb3df3",
+    "8043d303"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -3612,10 +3907,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -3653,10 +3948,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -6816,10 +7111,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
