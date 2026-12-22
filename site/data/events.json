@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-22T01:00:06+00:00",
+ "updated": "2026-12-22T14:39:13+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 160
+   "count": 163
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 29
+   "count": 61
   },
   {
    "name": "Google News: data breaches",
-   "state": "ok",
-   "count": 45
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The Verge",
@@ -70,7 +70,7 @@
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "Google Cloud status",
@@ -90,6 +90,112 @@
  ],
  "events": [
   {
+   "type": "outage",
+   "org": "Xbox",
+   "date": "2026-12-22",
+   "title": "Xbox Live Reports ‘Major Outage’ Preventing Users From Signing In",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kT2FqUmM0RlRFVkFERFJTM0ZlQUR6Ui1ZN19IeEh4dnZFSk9tOUVRVkVGamtGbzh2RUMtNjFLV0EwTk4ybC1HOGF3QzBIS2I3ZHA4YzY5RTFPVXlES2hjRjZiZV9FWDFjUndYeXRNNVF3Z2pfS1N0VXVrdnk?oc=5",
+   "source": "Variety",
+   "src": [
+    "05716698",
+    "0579afb0",
+    "05da185e",
+    "0aa55eb5",
+    "0fbe2a58",
+    "1407d4ad",
+    "159148d2",
+    "159998c9",
+    "21e7a8ba",
+    "27fe5fe1",
+    "2a216d93",
+    "2b7de48d",
+    "34938fdb",
+    "37057837",
+    "3778446e",
+    "3958fb90",
+    "4a6dc62a",
+    "518b2483",
+    "5a2f4ac1",
+    "5d5fa0a8",
+    "684af69d",
+    "7db941c8",
+    "80e0d647",
+    "87afe163",
+    "8d5c57ac",
+    "9a83b641",
+    "9b9faf66",
+    "9c49fb9d",
+    "a5d3d5ce",
+    "c48995f2",
+    "c786a8a3",
+    "cac6f9d3",
+    "d36ebee2",
+    "d4d61f24",
+    "d737c134",
+    "d9e8db23",
+    "dafe4127",
+    "dde8dfbf",
+    "f31a9ca3",
+    "fb772310",
+    "fe4cb9bb"
+   ],
+   "sources": 41,
+   "aliases": [
+    "xbox live"
+   ]
+  },
+  {
+   "type": "outage",
+   "org": "Minecraft",
+   "date": "2026-12-22",
+   "title": "Is Minecraft Down? The Latest on the Outage",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnN5QjJUbEJrMmlndHMzaWsta2c0cHFYQkFpYTFZWFhtTE9vNWhqTmk5WUQ4bEg2QTdrNEFYbTVqNm44UDhBbC13b0Rtd1k2aDdDVC1CWFIyYjJTTzk1d0U4dkdmYV9YQkZzU0hGa1p2ZFJXU1E1bmdQbU5uZTY5ZQ?oc=5",
+   "source": "Men's Journal",
+   "src": [
+    "80e0d647",
+    "cac6f9d3",
+    "fe87bfef"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "outage",
+   "org": "Microsoft",
+   "date": "2026-12-22",
+   "title": "Microsoft confirms Xbox Network is down with details of full outage released",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjRyVTJvbTh1MUpCT2FDTE14ZmFiZW00N1JhckVQbzc5YnItLTF2bVBWdDQyVHFqeFJyRm95bjRPTGlkZEJfZEJRekRzcHdpQlRfeEpOT29yblU5VkFYU3RqdTQ5V1lJdnVqdzAxOUM4bDVWbS1xUjQtb01PR3N5VHNRWXZHOGduZVZCMjV2eGZpZmFleThKRzJESnlLMU4wS1Vv?oc=5",
+   "source": "LADbible",
+   "src": [
+    "0de62a0e",
+    "c00805e5",
+    "d4fc932d",
+    "e210d3fc",
+    "f669fc3c",
+    "f7cab5c3"
+   ],
+   "sources": 6,
+   "aliases": [
+    "microsoft teams",
+    "microsoft 365",
+    "office 365",
+    "outlook",
+    "azure"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Ivanti",
+   "date": "2026-12-22",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "source": "BleepingComputer",
+   "src": [
+    "8382174c",
+    "dc060432"
+   ],
+   "sources": 2
+  },
+  {
    "type": "breach",
    "org": "Carnegie Mellon",
    "date": "2026-12-22",
@@ -98,6 +204,18 @@
    "source": "CASRAI",
    "src": [
     "4ce1c11c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia",
+   "date": "2026-12-22",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c"
    ],
    "sources": 1
   },
@@ -488,8 +606,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -3909,8 +4027,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -3950,8 +4068,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -7113,8 +7231,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
