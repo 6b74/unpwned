@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-22T14:39:13+00:00",
+ "updated": "2026-12-22T23:33:47+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 163
+   "count": 168
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 61
+   "count": 59
   },
   {
    "name": "Google News: data breaches",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+   "state": "ok",
+   "count": 45
   },
   {
    "name": "The Verge",
@@ -70,7 +70,7 @@
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 2
+   "count": 0
   },
   {
    "name": "Google Cloud status",
@@ -102,47 +102,185 @@
     "05da185e",
     "0aa55eb5",
     "0fbe2a58",
+    "134cb3ac",
     "1407d4ad",
     "159148d2",
     "159998c9",
+    "1c761ed7",
     "21e7a8ba",
     "27fe5fe1",
     "2a216d93",
     "2b7de48d",
+    "2dff2e60",
+    "3332a9fe",
     "34938fdb",
     "37057837",
     "3778446e",
     "3958fb90",
     "4a6dc62a",
+    "4ba582fb",
     "518b2483",
     "5a2f4ac1",
     "5d5fa0a8",
     "684af69d",
     "7db941c8",
     "80e0d647",
+    "845a760f",
+    "869303cd",
     "87afe163",
     "8d5c57ac",
+    "98373860",
     "9a83b641",
     "9b9faf66",
     "9c49fb9d",
+    "a000c5b2",
     "a5d3d5ce",
+    "ac7007c4",
+    "b5c7439d",
+    "bb437a07",
     "c48995f2",
+    "c5ece5ee",
     "c786a8a3",
+    "c90f7370",
     "cac6f9d3",
     "d36ebee2",
     "d4d61f24",
     "d737c134",
-    "d9e8db23",
-    "dafe4127",
-    "dde8dfbf",
-    "f31a9ca3",
-    "fb772310",
-    "fe4cb9bb"
+    "d9e8db23"
    ],
-   "sources": 41,
+   "sources": 58,
    "aliases": [
     "xbox live"
    ]
+  },
+  {
+   "type": "outage",
+   "org": "X",
+   "date": "2026-12-22",
+   "title": "X Is Down for Everyone",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1aUVTTkQ1anowRGdVX25Hc29VVl9vTVNCQzE1cEtESGpRSERMYVdTcGtSLXN3NXQ0VkRNZ3BNSy0tSXJIbmJDcjhaWEhuWlJOUFRqVXNvbWdmMV85bDQ4?oc=5",
+   "source": "Lifehacker",
+   "src": [
+    "0579afb0",
+    "05da185e",
+    "159148d2",
+    "a249ca51",
+    "d761a106"
+   ],
+   "sources": 5,
+   "aliases": [
+    "twitter",
+    "x.com"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "UK Labour Party",
+   "date": "2026-12-22",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "source": "The Record",
+   "src": [
+    "1f262265",
+    "915ae614"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "SteelSeries",
+   "date": "2026-12-22",
+   "title": "SteelSeries hit by data breach: customers' personal information and orders compromised",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVpZUmowVS1SeVJXVkdXakwzZi1xM0xySWJ0MjVfZEt4VHFYNFBqYmNRak9jZTBTNDFvSVp3dkk2Z1dZSVhMbnJuVHVGVVRKaGw4ak9RTzVrUmxKRE1rcWhfQkxQbldrNTVObzRaeFZrSW9vb1M3T050Y1ZNSGU1WjQxRkxnMURjMjUyMy1R?oc=5",
+   "source": "French Breaches",
+   "src": [
+    "684e6296"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SailPoint CEO On Massive",
+   "date": "2026-12-22",
+   "title": "SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekFRUFNDTVJtOWJVTzRDQWVoVHVGVjFhWm1hZ1lVWWFjTHJDVHEwV1pHdEpxaGZJZWYxMS11aDNpcVBkeHMydmw2aHlNUFRaT1NYbmoxVTdrMVU1UV9rVGlDYVdDSW1QS2RwMlU5UjI4TXNFY2d1V1JPWnU2a3VPOGlGeURpcEt1YjQyLXQ1Y3l6YmNHWG9nY01oZXdnWlJDd1ZXQ1NjeVZVTW5mZUduTw?oc=5",
+   "source": "CRN",
+   "src": [
+    "4d960662"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rolex",
+   "date": "2026-12-22",
+   "title": "Rolex Cyberattack: What We Know, What Jewelers Can Do",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1h1by1mb24xUTFobkUyRXBRLXU5ZDk3Rzd0MkEzcVdyOUhtLWRseE8yVVg1U0cxVU9pbDU0TUJBWWJyd1RfQlBBZVpsb2RJYUg4eTl2NXpkUVpSbnV3SEJIVUhKaDhJU183blZqR0ZIU0taVFlJcDNRdjNicGRLXzNDQkhZYWVYbEkzN0V4S1FjbFQ3ZFJBa0x3?oc=5",
+   "source": "nationaljeweler.com",
+   "src": [
+    "fe6c7f80"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Queensland Health",
+   "date": "2026-12-22",
+   "title": "Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRaQlhjZHdYZ1R3Nm5ONkhEbTVPUFpfb3Nqd1BRaEFwMExEUllzdmlNQkJBR0ZZMk9IMlhIelNRcHFoRzV2bnZ3OGFLaDAwclZtSFphemtISWFfQ0VKZG1UeXZZeFJTSVYwcmRadlJYQjQ1aTdESExfMjBDRE4xWGhLSkFfUWhicGg0RjdJZnhfNzZtbDNFOHctM3JUVXFtTVNvUlo0VjRiVVprd3RnUGZVY1hRNy1H?oc=5",
+   "source": "Intelligent CISO",
+   "src": [
+    "951f7c3d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Premier Medical Laboratory",
+   "date": "2026-12-22",
+   "title": "Premier Medical Laboratory Data Breach? Attorneys Investigate Reports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUpTOVI3dGlRSW1jWUFjUVN5OVMxVEdfRVNEeEJQQXVSbTc4ai16YVl6V0FDdUVodnBzdVc1UEg0eXhJVk1fbTBOZ241STJrX2s1YUN5NnhWMVFoVm5relJMVXI0SUNrelRXbGF3S0VGUlBnZHJCRVBtWGlXbU5WSWlKc1VxajM1bUVNY0NfNEZIaTg?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Premier Care Dental Management",
+   "date": "2026-12-22",
+   "title": "Premier Care Dental Management Data Breach? Attorneys Investigate",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVg3VnhoUjRqdXh6bTQzQjRiM216Z1BoSTFjdzJnOVFSZTk0b1d3SlZjdFNyRGplV1g2UzBVZEUyNXdyMnk1MFJmeUNWZXJuZVY0WHU0VjB3elYtTXBjUkZuTVc3NFlZUkVfcDFKd3RFdUpmcjF2YVE0NFE2dVlRRHhjUHVYTDBFb2ZWdFUzQWJWbHRIY1ZWSw?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "PPC Flexible Packaging",
+   "date": "2026-12-22",
+   "title": "PPC Flexible Packaging Data Breach Potentially Exposes SSNs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEpaWEZsam5aSm4yOUZFV1R6V3AzRXV1MWV0Qzl4WGZ5WEVHZGxJbkFmUUxEM19pWS1SeGFNSEpZUTJDZzNTUDljdWg5U1luOTY1MFByS2xaZWFtQVhwWi1jNlUtaWd4NVdXa0FnU1hnYS0yUnYzS3VFbEhaSkpYWk4wWnRKSGd3dm5RcElR?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Omaha's Metropolitan Utilities District",
+   "date": "2026-12-22",
+   "title": "Omaha's Metropolitan Utilities District reports billing delays after cyberattack on vendor",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd1N0bVdIOHRSWms3cnl3bU1JdkhJQ1dQc2tXRGt5MHJ0NDJoSnp0cDNwZHBtSnVCWUVPdnpZeGlNNm5uZ2dpVG5TZjhsRG95V0VveXhwMHlLNDRUMU5rV29MTXg3WU5kQk1DWS1fRXNnM3F2Z01RZ3ZoeXBsNmhZMWNvQXdQLVBjcnl6cjNDaHZCTkNwTW9oQXlhaDFLbVF4ZVZNMFNldjhBUkZaaG5fRTZudXk3V2dFbkpRRi1MTllhS2QxQ2p4SzRyU0V6VW9VMl9IOHR2WTRXcHFx?oc=5",
+   "source": "Nebraska Public Media",
+   "src": [
+    "af07a0b7"
+   ],
+   "sources": 1
   },
   {
    "type": "outage",
@@ -168,12 +306,13 @@
    "src": [
     "0de62a0e",
     "c00805e5",
+    "c27f601d",
     "d4fc932d",
     "e210d3fc",
     "f669fc3c",
     "f7cab5c3"
    ],
-   "sources": 6,
+   "sources": 7,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -184,6 +323,30 @@
   },
   {
    "type": "breach",
+   "org": "M.U.D",
+   "date": "2026-12-22",
+   "title": "M.U.D. says billing problems caused by cyberattack on vendor",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQczJhcld5eU9mZjBtbmRxNl9wcTFZbXp3TDMtODV2dmR4d2lwclZFWlB5MnRoR0hITWZKVHdGMmg1ZDZXMlVZQWpTUVNBZHhlYThxSnpRamlJUlJ3ZU9vLUQxY0ZvcFNEam5ZODdTdjZkR1BKMXUzcEZ2SGtvVzJOcTB2VkZCaW1nX0ppUWhaVmw?oc=5",
+   "source": "WOWT",
+   "src": [
+    "429cfd58"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Lithuania’s Defense Ministry and Military",
+   "date": "2026-12-22",
+   "title": "Hackers Breach Lithuania’s Defense Ministry and Military Email Servers in Broad Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUkzbTJUMkpGUWNwYXNzNnpTQklUZkgxN2dlaFRBVGpYOXpNVDZKS0tVVnVmaThkQVhyeEtmQzZyM2JfVkNoSnVNZ1BKUEN4U0VTcUlsalpkX0Vsc2ExeGZmVDc5T1BQVzRDZk9ISUxQTkRPWURxSFdMYkFlZWFoSmU1LUtjR2prNlBxSjItTFhQM0hPUU1FdXNmZnRuWFl0UU1mdU9wRnpWaHVaNGp1Z19HaW5QNlNJMDFDbENHSU91NnBuaXRR?oc=5",
+   "source": "UNITED24 Media",
+   "src": [
+    "20be1b7a"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Ivanti",
    "date": "2026-12-22",
    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -191,9 +354,107 @@
    "source": "BleepingComputer",
    "src": [
     "8382174c",
-    "dc060432"
+    "dc060432",
+    "f669d6bb"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Illinois",
+   "date": "2026-12-22",
+   "title": "ACA Exchange data breach hits over 100,000 consumers in Illinois, Nevada",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0FwQU52Y29KWkVyMm5fb3l2MzVXRHBWLUI3LUlnaHp3UEt4US10VURrLThfUHhiX2dHTms5NE5od29CWmI2LXVrYXZKZ2lZVmlpNzhUMFJjcWZ0R3BoMWtzbWhjd0otOFFlV2htWURhM3p4RW9vZkZiOUxSMVFlSlRhT0dSRHc4clozRjE4UzlwODAya2ZpNzRpSWI2S3Z6ak5aY25sZ1Y0Zw?oc=5",
+   "source": "BenefitsPRO",
+   "src": [
+    "b617e822"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Gov. Laura Kelly",
+   "date": "2026-12-22",
+   "title": "Gov. Laura Kelly issues disaster declaration following KDOL cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeV8zZkNGRFQzVFBIdHd3RWRIblZ6ZF9TbFR4UktfR24tdzdHTDc1QXhHUkhtYWpmaFRuOFNzZ1JGZ29vNzNlaTQ1c09IRFVTR2NFQjA3MzVEMFNHSGF0U0tERWNCUVhreFVCWVZEU0JOTWdmS3RjdE90UjhtR1Y5RVdGZklnYnhKVGxwMlBlS2U0bGpNVHFnY3otX3c2TUF3LUxocmNvOTVldnJ1X0hCLW1Vd3JnNGxWd3dma2cxUzZzeXZSTFFJam1qOVptYmN5TkI2OUxPS3QwanoyQmhVRXQyNnJDSkhwRkZKcmJkTDRzV1RXZXNkOA?oc=5",
+   "source": "DerbyInformer.com",
+   "src": [
+    "65ad9ddf"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "GitHub",
+   "date": "2026-12-22",
+   "title": "Missing Code Scanning/Quality runs on some PRs",
+   "url": "https://stspg.io/zcn5640kpqlf",
+   "source": "GitHub status",
+   "src": [
+    "38168100"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Erie Insurance",
+   "date": "2026-12-22",
+   "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYmpGT2w2VWdRZTNWWVU3eE5jcG5fNkFwQkhrLTZpZWE4Q2dUZXNYbVhtUjFKVUpIa3MwNmYtbzNRc0tSSDM2eHJrUXBYeEFyMzVwNXNrNnQ1WDNPUHViT3M5ZFBGaWlRcmRJUVdmcHF4LWJuaG9r?oc=5",
+   "source": "Insurance Journal",
+   "src": [
+    "c27f601d",
+    "e1febdc3"
    ],
    "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Erie Indemnity",
+   "date": "2026-12-22",
+   "title": "Erie Indemnity reports minor disruptions after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUGl6ektGRHhHOE1JMnhuYVRpbUcta3FSMWtjdmFFQy1SdS1DS3hXajliT29nb2ZxOEdvTzJMVFhTUno3WXR1R0l2cDhIekVOSThPUjhZeHpQbDdYc2pJODB1NEl5d0wyUHlEOENkODdNY3IzQk9UQnBmVlI?oc=5",
+   "source": "DysruptionHub",
+   "src": [
+    "e68aeba3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Erie County Government",
+   "date": "2026-12-22",
+   "title": "Erie County Government investigating AI cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU0w4T1BvYWRuaHhfUFUyT0RERnNUTEJEckhWOFBpVEZSeVdqU3JMdUlEWmFXS0p2Y055QklSYTRxLW1SVXVDa2pxMERzbFZnbGZjVDM4TVNqQVpVc210NGVweTVfdTZUVUJnUmg1OC1TaFpzRkJwQ09GcjNQRFJyczV1WU1UWmtOVUNfN1FGaFjSAZYBQVVfeXFMUEtmOFFMMHFfV3VHRTVWbUNybVhldW9LQS13bUt0bjQtTTZtdmUzMEg3dDJicnJaS3lpd2NFNmZFemQtbGxKS09GTkU4cGpxMDBZXy1pb0tSTnNweWJyeUtQMUhrUWhzVTVkNHU4NmlpVGlQeXcyNVlqdngxYmh2WXdiUkZJVGFKR2Y2RXdOZC12OVl0MTl3?oc=5",
+   "source": "NEWS10 ABC",
+   "src": [
+    "c664174e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Customer Records",
+   "date": "2026-12-22",
+   "title": "PRIVACY ALERT: Coinbase, Inc. and Au10tix Under Investigation for Data Breach of Customer Records",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcDYwN0lpN2RSYjVsbUlxMkNRNG5YOXBXNGFnSDFSZFI5RzBCUkVoRk5rWlM3ZVdUSnFzY2pfYmRlWnNPR2c1by16VC1RN1R0Q1g2N0R4QmI1bFIxZE5ZUjNRb0xMcE9wdk1idXFjX0hrbUdQUmlnRTNYa1dJMDRDdVpxZGlpdko5M3l6cV91NXBzRXlyZ3ljbE1VRHRpN0lBVEdlM0NoelZOOUhBUi01RDU5djdoM0FLdDBKOUFBYUl3dm1lS3plSVkwNA?oc=5",
+   "source": "Law Firm Newswire",
+   "src": [
+    "6c687148"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Casa Pacifica",
+   "date": "2026-12-22",
+   "title": "Casa Pacifica Data Breach? Attorneys Investigate Hackers' Claims",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNvS0NUZGs4WXVjM29QUXhiRmh0elhBZENzbVZhNjlIN2x1OFdLclZsdEI3R2pCWDM0VUIyLUl5X3pEdnNiNmpHV2xWdDhCcjM1ZVU0NEJwbDk5RWlJeFFmZzhDTGZOa29uMHRwQnhxLXBkemt1eFRZMENMUlp5ZTJn?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -216,6 +477,72 @@
    "source": "SecurityWeek",
    "src": [
     "8382174c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Apple",
+   "date": "2026-12-22",
+   "title": "Apple pushes iPhone security fix for ‘extremely sophisticated’ cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGprNVdRT3BBVmpZbnY3a0pxU1ZKcnJiZkFZZmU4YXZ4VkVJWG9XTmpyYmFocW9zM0c4b2JSWEN3bjdNVDRUMnl6X1R6YmV3M0dGRVBySDRpdlIwQzRFejlzUDdJMzlyMGhoOTh1RjRJdlRRVXhaSDFZZ2swano4RnNoaw?oc=5",
+   "source": "Global News",
+   "src": [
+    "40499e19"
+   ],
+   "sources": 1,
+   "aliases": [
+    "apple music",
+    "app store",
+    "imessage",
+    "icloud"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "AlphaSense",
+   "date": "2026-12-22",
+   "title": "AlphaSense Discloses Data Breach Impacts Employees",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUGZ4Tm1kd3pUVnFDWW0wR2l3Zy1EN1NsSXdGSUFORktjMHVPVzd1X1hjRkR2Wkg0bVlzTl9ENGdpNEk3Z3d3am92RVJadGE4RFFIUWdqbzgtTVJCNlNaY0ZhZlhPZnVN?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ACA Exchange",
+   "date": "2026-12-22",
+   "title": "ACA Exchange data breach hits over 100,000 consumers in Illinois, Nevada",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0FwQU52Y29KWkVyMm5fb3l2MzVXRHBWLUI3LUlnaHp3UEt4US10VURrLThfUHhiX2dHTms5NE5od29CWmI2LXVrYXZKZ2lZVmlpNzhUMFJjcWZ0R3BoMWtzbWhjd0otOFFlV2htWURhM3p4RW9vZkZiOUxSMVFlSlRhT0dSRHc4clozRjE4UzlwODAya2ZpNzRpSWI2S3Z6ak5aY25sZ1Y0Zw?oc=5",
+   "source": "BenefitsPRO",
+   "src": [
+    "b617e822"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Abbott Labs",
+   "date": "2026-12-22",
+   "title": "Abbott Labs Patient Sues Over Shinyhunters-Claimed Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUlyV0FyOG5YeGhoUXVWS3Jwejh5VjhkMURvbDZKQnNCWHA4S00xTDNydEdqUnJsTUNORzZOSUFwZmlhVjFIY0EwczFqRjRZX0JjaERsNDloZzAtZTJuSFZTYXdfWFUwY0d4d2FTQ0lIV0Q3U2N5bnY3cnJPbEtFRHV0eTRRbm1RcjFxS1QwQWtXMkt4bVprWkZvWlpGNmZk?oc=5",
+   "source": "Bloomberg Law News",
+   "src": [
+    "fe6a1b15"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Abbott",
+   "date": "2026-12-22",
+   "title": "Abbott Notifies 14.5 Million Individuals About July 2026 Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NdGlhakVlYnQwRk9HUUlkQTl0d19yNUNvT0xvUDZHd0hQX0ZUa2VweVhvWXpzNFlVOFlkT0w2SWZnMWlIcHdtZHUwVkRNa3hNb2dhSmZzY2xfRDJkSnUyZmRKYXVrNmFkclpxYlpzV3F5elhpTmRmWQ?oc=5",
+   "source": "The HIPAA Journal",
+   "src": [
+    "645acc58"
    ],
    "sources": 1
   },
@@ -251,9 +578,11 @@
    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
    "source": "BleepingComputer",
    "src": [
+    "93b2fea5",
+    "ba242807",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -325,9 +654,14 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tDemlUS1NDZU96WDNoSWdzbzcxTUhyZDNCSnFMMVEydDlYZVNDTXVleUxtM2hHNWR5R1BiQ0JBY25BZnVoX0gycmVYWTl5YU1vVGxtdDdxOVdFYVVOZjdRTnhwTUxXYkNhMENUSXpOVHNqYUxxdnBHNHhndU9HWVhmSkl5U1JYdHhrNWhTZmZoRTAteXhCczVCRmZnLUhMN0owdGhFVmlBeTZ5QTFNUg?oc=5",
    "source": "Reuters",
    "src": [
-    "a2573de1"
+    "1f262265",
+    "58e443a7",
+    "7d10f35d",
+    "915ae614",
+    "a2573de1",
+    "dc060432"
    ],
-   "sources": 1,
+   "sources": 6,
    "aliases": [
     "postal service",
     "usps"
@@ -493,10 +827,11 @@
     "1f262265",
     "33dbf29b",
     "38a56e37",
+    "5a2f4ac1",
     "8382174c",
     "915ae614"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -518,9 +853,11 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFmbmhWSFA0Z1UwXzN4ekJmVXBCdE5FMWFISDZBY1AzTVczVmhSbnV2SkVnRHo0YjJnQi1ScHVCMmFWTlp0R3dPVUZTOG5YeWhJVERsME1XdUZwTXJ2SjdtaFNtUGtVUzI4QlAxc1NXTEJNNm1vNDJJdUdkeVY2R3kzVWV2bk1JUUhqWDJlajVwNGR2WWxkQk5VSTB1OEl6Qi1yTURZVQ?oc=5",
    "source": "WBMA",
    "src": [
-    "97def7f8"
+    "7c51db41",
+    "97def7f8",
+    "d9846e8e"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -580,9 +917,10 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWhPd0wyMmFrdDNuWGptVk9xVktta3ZMa2FRdVJBTmlfa3lZMkpVa0xtMUEtanlmRlQ1T3U3bFNJZmx0TG9xX1BTb0tFSnFOa2lyWU5kUXloOTRoX1ZNakpLRnFtZ0VIc2R5bTVFRWNpai1xM0pHZ08wS3JDTUV1Wm10YktZLWlUWmc?oc=5",
    "source": "grafa.com",
    "src": [
-    "25c91b18"
+    "25c91b18",
+    "dc060432"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -604,8 +942,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -621,9 +959,10 @@
    "src": [
     "03cbcb57",
     "8382174c",
+    "93b2fea5",
     "ff61c7d3"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -646,11 +985,13 @@
    "source": "Kansas Public Radio",
    "src": [
     "388f9745",
+    "a31f0f45",
     "b6223a4d",
     "be0cce1f",
+    "e1f9a946",
     "e68aeba3"
    ],
-   "sources": 4
+   "sources": 6
   },
   {
    "type": "breach",
@@ -709,9 +1050,11 @@
    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
    "source": "SecurityWeek",
    "src": [
+    "1f262265",
     "8382174c"
    ],
-   "sources": 1
+   "sources": 2,
+   "scope": "four states"
   },
   {
    "type": "breach",
@@ -759,9 +1102,10 @@
    "source": "The Economic Times",
    "src": [
     "2a216d93",
+    "b60ee8f0",
     "b9bd9dde"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -782,13 +1126,16 @@
     "4023bd07",
     "43a4d05f",
     "5da96d54",
+    "6f714af6",
     "8483812a",
+    "aadcce71",
+    "bd7400e0",
     "c0aa11f2",
     "c30cbc1d",
     "f56975d9",
     "f669fc3c"
    ],
-   "sources": 11
+   "sources": 14
   },
   {
    "type": "breach",
@@ -974,11 +1321,12 @@
    "src": [
     "25c91b18",
     "7b0c4959",
+    "c27f601d",
     "c861d37b",
     "dafe4127",
     "ffa74bb5"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "outage",
@@ -4025,8 +4373,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -4066,8 +4414,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -7229,8 +7577,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
