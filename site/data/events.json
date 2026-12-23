@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-22T23:33:47+00:00",
+ "updated": "2026-12-23T06:34:06+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 59
+   "count": 50
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 45
+   "count": 36
   },
   {
    "name": "The Verge",
@@ -89,6 +89,31 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Optage",
+   "date": "2026-12-23",
+   "title": "Optage discloses data breach affecting customer chat records",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb3h5VEhueEh0UUV1MlJkem5wVUxVMUY1ZHlHZEg5eDFSZVF1MDdFLWRzTXYwQUY1ZV8zVE9ralU3UjA5UGxEQ3U4SjVRUHI2LXdfczBwVGZ6akxtYXNMRmwtS3J0SU9DbFM1a0lTR0tyc3JGZkRrd1VVRmJJZVRid19uUzlueWQ3bWxQeUVnWDJPd2V1czNOakJPMjI5UXgyb3E1S1hB?oc=5",
+   "source": "Telecompaper",
+   "src": [
+    "367e9e55"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Omaha and Douglas County",
+   "date": "2026-12-23",
+   "title": "Data stolen in ransomware cyberattack on Omaha and Douglas County",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTNvWGpNM0ZxYTNMMGp2TVAwV0I4Vk5VaTUwQnEzbFZTLVlNamdRV21qZmt2WWlGYTU2UFMzS1E2a0Q2V0JManZvY0F5Si10RTF6c21LMi1UOU5hZzMtdF9CYkxLdFF3MnF6NUxOaXYxTlVRLU1NV1FkZ213TVN4ZllPNlBaaXg1bFpvaXJHdVE1aUUzVXdhbjRwSFBrWnRnbW1pUU9JZw?oc=5",
+   "source": "KMTV 3 News Now",
+   "src": [
+    "a7285f17",
+    "f369775a"
+   ],
+   "sources": 2
+  },
   {
    "type": "outage",
    "org": "Xbox",
@@ -136,6 +161,7 @@
     "a000c5b2",
     "a5d3d5ce",
     "ac7007c4",
+    "b3dbd963",
     "b5c7439d",
     "bb437a07",
     "c48995f2",
@@ -145,10 +171,9 @@
     "cac6f9d3",
     "d36ebee2",
     "d4d61f24",
-    "d737c134",
-    "d9e8db23"
+    "d737c134"
    ],
-   "sources": 58,
+   "sources": 64,
    "aliases": [
     "xbox live"
    ]
@@ -355,9 +380,10 @@
    "src": [
     "8382174c",
     "dc060432",
+    "e68aeba3",
     "f669d6bb"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -578,11 +604,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
    "source": "BleepingComputer",
    "src": [
+    "38a56e37",
     "93b2fea5",
     "ba242807",
     "dc060432"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -604,9 +631,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRmtsRU5jYlRSRDl1NTNvUklHbjl2cS01bmJEMU9sODMxbUtzd0FjQVBlWmhUVkoycllKRWttWkp6REFPZk1ZdWlSYnVWYXJUY3BBVTV5WE55ZnR1S3NfUFU3Y0tiVTdhMk5NQmtDdmtkLWU0VFc0NExsdDVva1N1RGFzcDNzdHlUdHNpNjk5aEpWejZPSTlQMjFGWEJ1UG12ak91M01UOWd1amVfdWpYWjgzcENXSFlhY3NJOHVoc09HaDM5RUhtM0ZVOWtERUlEV3lEdUtsTW1hSVpvMlh5WVplWTM4WWg0TFFqRWJ2UzhkOEoyVXhrVm9ITXdPUzBRVWI4dVJvR0tra2pqLV82bHItRUlXbVROM2h4Z1AzcVY3RlVoM3Z2aEJB?oc=5",
    "source": "GlobeNewswire",
    "src": [
-    "065db29f"
+    "065db29f",
+    "a37f203e"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -659,9 +687,10 @@
     "7d10f35d",
     "915ae614",
     "a2573de1",
+    "aadcce71",
     "dc060432"
    ],
-   "sources": 6,
+   "sources": 7,
    "aliases": [
     "postal service",
     "usps"
@@ -800,9 +829,10 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjk4RklnMGhKSGxUeHd6OVlSTlg2V1BNZFVPZmZvX1hhZG9qUzNFbnJWVV9CYXRucVU2UmZzamJSOWdkODl2YzJPVGRNVnZGOWtrbkdPRHh1bXh3cUtRTlhudjJwYTZKVmJYeXV1bFNVeWMyVE14cV8tdkJmbWo0V0tEUi0wTEtO?oc=5",
    "source": "JD Supra",
    "src": [
-    "93f99003"
+    "93f99003",
+    "cc28e0d6"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -829,9 +859,10 @@
     "38a56e37",
     "5a2f4ac1",
     "8382174c",
-    "915ae614"
+    "915ae614",
+    "eefa1f74"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "breach",
@@ -867,10 +898,11 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcElZQ2trSV90cDRHMXpoc1FmNGtlMHpYZDNoeXJWdGNZVlo2eXVuTXM4ejlIYWRTWWlpbGVxaGQ0cHBPeXhNbG9jR2NHWHVwbTBrWmdSODNZYnNfNUdpT1RUblNLamlSVUVUTGJ1OHFqeExScGtzNHdDQWxpSTJRQ1AxbDBzNzBtUS00eUdGQk9TTmlHNnNVbzRnakQ5bHh3czRFdWtjajRESGVHLXJrakdlR3A?oc=5",
    "source": "KMTV 3 News Now Omaha",
    "src": [
+    "429cfd58",
     "a7285f17",
     "caf9a909"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -944,8 +976,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -1051,9 +1083,10 @@
    "source": "SecurityWeek",
    "src": [
     "1f262265",
+    "38a56e37",
     "8382174c"
    ],
-   "sources": 2,
+   "sources": 3,
    "scope": "four states"
   },
   {
@@ -4375,8 +4408,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -4416,8 +4449,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -7579,8 +7612,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
