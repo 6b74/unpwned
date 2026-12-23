@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-23T14:22:55+00:00",
+ "updated": "2026-12-23T23:31:55+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 169
+   "count": 174
   },
   {
    "name": "GitHub",
@@ -50,22 +50,22 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 48
+   "count": 44
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 43
+   "count": 42
   },
   {
    "name": "The Verge",
    "state": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "TechCrunch",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Engadget",
@@ -85,10 +85,22 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 488
+   "count": 489
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Yotpo",
+   "date": "2026-12-23",
+   "title": "Yotpo Data Breach: What to Know If You Got an Email Alert",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1hjNzE1NFlDUzNqcFY0RmxlcDMySV8wYUlxR3ZIM185WG1ZOUVGdERnOTFzSEc4OThSc2xkOHhmTjRtLWtQVHdrdHZxUUlSZV9BSlpJaklqT1c3YU91cnA5RVplbWM5QjREQjFDSnRNOUdBbWsxV0RqMXUzeHY3SkNNbndBX2Q0a0xaN3VtSkViVXVURHgwYVRHaUFOTnBMajVVTmpYbjBtbGZWNUNEODh1MG1SQQ?oc=5",
+   "source": "Kiplinger",
+   "src": [
+    "6f476010"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Voya Financial",
@@ -103,6 +115,18 @@
   },
   {
    "type": "breach",
+   "org": "Vimo",
+   "date": "2026-12-23",
+   "title": "Vimo cyberattack causes data breach affecting 104K users in Illinois and Nevada",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazV2XzlkSENBYW9mbW1zc09RX2U0QVFvUWJNU213MEhSM2FqeWNZN2NwaFY1N084MEU0MzJJelowdG13RnVXUkdYd2p4eVN3di1lMXZfeEVKZkZBVVhKNV9DdlhEeDhHSElpcUIzcE1ybnF3UGVpRDZxS3VJYWdiaFFxUkZGY3diMTh0YVNkYThJdk9qNE51SQ?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "United States Postal Service",
    "date": "2026-12-23",
    "title": "United States Postal Service investigates potential data breach",
@@ -110,6 +134,18 @@
    "source": "SC Media",
    "src": [
     "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Stryker Investors Allege Misleading",
+   "date": "2026-12-23",
+   "title": "Stryker Investors Allege Misleading Cyberattack Recovery Claims",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXZYX0VNQ0VJckN0Njg0Sklzc0g4b0FrMWFWV3JHZEY2X3lMZmZuRGRPNUR0eWY4UlJTdDE0TDQyc2RDTk5mb3hINDlNMGxWMHFNNlEwYktOaW5fRHFZYUlGd25BRlN6SEk1aTJzYWRwbHAxNHFmbXd0MmhRZHRLd3Vrbk9LWFIzdkZXaHZaMjZLb0FVdV9LWmlIWGRTcF9md1poaHhJcktBUGll?oc=5",
+   "source": "Bloomberg Law News",
+   "src": [
+    "fe6a1b15"
    ],
    "sources": 1
   },
@@ -152,6 +188,18 @@
   },
   {
    "type": "breach",
+   "org": "Portugal’s Largest Bank",
+   "date": "2026-12-23",
+   "title": "Portugal’s Largest Bank Hit by Cyberattack Ahead of Holidays",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTVFLUtXbWNFak5xTWFLVFE3amtMNlJ1d29JMHVvZTFSVFhsZlFvQXJjZ3pTeVMxYXphR2VfSkVUUHhFR1ZRSGstTFNzQUExdVVmSzVPUEw1c1lRa01LVDRDUVN3a0E0TWJ1T2FGYnNjWjY0TDlsQzJZUUlaZC1iYXREYU94Vm42Wk1NeDhnLTBXcmZrX0FueWhB?oc=5",
+   "source": "Yahoo",
+   "src": [
+    "f42343e8"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Optage",
    "date": "2026-12-23",
    "title": "Optage discloses data breach affecting customer chat records",
@@ -189,6 +237,54 @@
    "sources": 3
   },
   {
+   "type": "breach",
+   "org": "Officials Address Westfield School District",
+   "date": "2026-12-23",
+   "title": "Officials Address Westfield School District Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpVc044Wnp6Um1KZ1BrOEdrLTZ0dHA0R0k0bXdOTnlwem1TV0lsV29YSlJpOEhBRF9lRzJSZG5uQ2pmcXdXM1R3aXJQUGdWUUpEZk5zN2VKR0hMbXkwaWxva0VHb1Z6Z3lKY0RJaUY5WjREakw5ZjZSdVp2U0FRcTlUX1M2ekg1VVo0d2g1TloxVy1vNEZqeXJPbUROMktTWG9ZNEdCdGZDTGVoNzI0MFRmTGhRd04tVjlySWRmdDA?oc=5",
+   "source": "TAPinto",
+   "src": [
+    "e383fbcf"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "New York",
+   "date": "2026-12-23",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Nebraska",
+   "date": "2026-12-23",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Israel Innovation Authority",
+   "date": "2026-12-23",
+   "title": "Israel Innovation Authority hit by cyberattack, sensitive data potentially exposed",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GWnRlRk9GRUk0eTVtdmMyWk1ZcGw4WHFhT2ZVOFBnS0xZZ1VtcGdPaVFWM3VUZUoydEZqb3NfTGFjTjJWWUt5NVlyM0tMUWpUMDJiMEJ5aklSUDhaN3pkaG4ySWlkMy1nMUE?oc=5",
+   "source": "CTech",
+   "src": [
+    "43774fcd"
+   ],
+   "sources": 1
+  },
+  {
    "type": "outage",
    "org": "Intel",
    "date": "2026-12-23",
@@ -201,6 +297,30 @@
     "c9a4d6e0"
    ],
    "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "HRO Insurance Agency",
+   "date": "2026-12-23",
+   "title": "HRO Insurance Agency Data Breach: PHI and PII Exposed",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52SmlXdVVPUC0wcTQ0MGJUZjFnMnhvNEZOUmJMTk9jZEdLZm1NQy1MaFZfSWVIMWdHbkoyT1BrOXYtaFFIOEdyNVBPSF9JZDJxQTF2WklydWR1QWduN1U3ZEV6ZVZxcWlPTjlRbngxdEFJV1pVdXc?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Guitar Center Black Friday",
+   "date": "2026-12-23",
+   "title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTk1NnowX2VGQlhzYkVwTWhDdVdvX2dLeGw3R2hDR3NGcDNiZGVKcUJUaHUtRTBzQV9GZFFEeGZBVjlVNWJIZlZWYmNBd0hId2RrdzJEdm11UjR0bWxGck5yaHh5eWl1aTJ4d3ZRS2dLbGphTGlnOG1zSGEyd09zTU9PY3E3VTNteWFvcDQxN3VwOHV2Uld6YUNwNk1qZEV1YlFoYU5aQXJjQUtjYUhWcmNRdGtCNEZFVFZselV2MTNiYUY1eXNsaGg5WQ?oc=5",
+   "source": "TechRadar",
+   "src": [
+    "03cbcb57"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -223,12 +343,16 @@
    "source": "Citywire",
    "src": [
     "0ecd3ab7",
+    "1f262265",
     "272a2308",
     "5bfae9f7",
+    "816ade58",
+    "915ae614",
     "bd912730",
+    "c5b46132",
     "cf5f67a0"
    ],
-   "sources": 5,
+   "sources": 9,
    "aliases": [
     "fidelity investments"
    ]
@@ -266,6 +390,67 @@
    "source": "shattered.io",
    "src": [
     "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Compass Housing Alliance",
+   "date": "2026-12-23",
+   "title": "Compass Housing Alliance Data Breach Potentially Exposes SSNs",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdWlfcUVJWl82anhNWjc4TVFVZHItWmJ4WHo3N0pIOHg0M2VXWU9FUDl1RGNJdHQzY00tVUxnQjU0SF83eG1BYVdoV3NhQ2dNYmcyUU04V2FlUzI5bGhxRW9lY1B5N01PdXVpT2FZQUZXem10NGV1Ylp3ZVV0MDR3dnN2enJJTHZjb1dNUFpLdEk?oc=5",
+   "source": "ClassAction.org",
+   "src": [
+    "510c89b1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Cloudflare",
+   "date": "2026-12-23",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW5QbE11al9jREFwRjVPaDN0eldlWDEzT2tMbm91UWNrNHYwVGVJVUh2SGdkSDhuSjZpWEJuNUwwUmp2VVBITk9la3dsVXRxV1NsTS1KdGxvajlFSWVEQ2l4U05wSlljdjQ5Z3AxLVlObVd2dGRxYmxhYTJ5N3FwN2pkaS1kdm8tM1BrUTNkTndWc2EwQWtsa0pnM1k0dVN6YkF6ZHZFWDlyTEpsTWdwOUZEX1dCRkM0Uk5nZFQxTF9xdWR6WG04RQ?oc=5",
+   "source": "TechCrunch",
+   "src": [
+    "2a8bf274"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "City of Omaha",
+   "date": "2026-12-23",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Casio",
+   "date": "2026-12-23",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "src": [
+    "cff1bd81",
+    "dc060432"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Barbour",
+   "date": "2026-12-23",
+   "title": "Barbour Discloses Customer Data Leak Following Cyberattack on Former Vendor",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbWc3N00xWnBTOFhZZmNDZF9uRE43NVoySWZrZ1duX0NORi1ja1U1Nmc3dVVMd09ubk9uOVVpSnZlS3Npd3VQcnJQcjZRbi05ZUdIbDJjSnNlRkpvZXhnYWk4cVN4SHJNNUQxSzBnaWNYSk5rLUFhOFZnSWlTZEJRUmVTdWlIenBoVE5hV2E5MmpjNVlDXzNNNFdCS2tmNlVtaGRXeXgzX1lkcU9lczZqam9DRkpGZTFzc1E?oc=5",
+   "source": "Modaes",
+   "src": [
+    "52375779"
    ],
    "sources": 1
   },
@@ -315,20 +500,20 @@
     "9c49fb9d",
     "a000c5b2",
     "a5d3d5ce",
+    "a753e002",
     "ac7007c4",
     "b3dbd963",
     "b5c7439d",
     "bb437a07",
+    "be5db011",
     "c48995f2",
     "c5ece5ee",
     "c786a8a3",
     "c90f7370",
     "cac6f9d3",
-    "d36ebee2",
-    "d4d61f24",
-    "d737c134"
+    "d36ebee2"
    ],
-   "sources": 67,
+   "sources": 72,
    "aliases": [
     "xbox live"
    ]
@@ -485,15 +670,18 @@
    "source": "LADbible",
    "src": [
     "0de62a0e",
+    "2612f038",
     "6d8e42a2",
+    "a0f11e91",
     "c00805e5",
     "c27f601d",
     "d4fc932d",
     "e210d3fc",
     "f669fc3c",
-    "f7cab5c3"
+    "f7cab5c3",
+    "f921b54b"
    ],
-   "sources": 8,
+   "sources": 11,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -586,9 +774,10 @@
    "source": "Insurance Journal",
    "src": [
     "c27f601d",
-    "e1febdc3"
+    "e1febdc3",
+    "fcec56b6"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -843,14 +1032,16 @@
     "04964caa",
     "1f262265",
     "58e443a7",
+    "72f7f1d4",
     "7d10f35d",
     "915ae614",
     "a2573de1",
     "aadcce71",
+    "c27f601d",
     "dc060432",
     "f20382f3"
    ],
-   "sources": 10,
+   "sources": 12,
    "aliases": [
     "postal service",
     "usps"
@@ -937,9 +1128,10 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdVZEUmpIVmlfOGhIYmwxRy01X3V6TEJfV3BuRTNILURHdHN2blJjTjBfbTN5bTZNVzRlX0NST0hhV2NBQy1xSUVkRk1yeVBzdllsQWZBMHV6OEZqckJXLWRuLXZaQkdvMmpHRzZxaS11LTR0UzBydnZNSXdZaUJWRA?oc=5",
    "source": "Crypto Briefing",
    "src": [
+    "220a89d5",
     "2c8b4f7c"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "charles schwab"
    ]
@@ -1020,9 +1212,10 @@
     "5a2f4ac1",
     "8382174c",
     "915ae614",
+    "d17afca7",
     "eefa1f74"
    ],
-   "sources": 7
+   "sources": 8
   },
   {
    "type": "breach",
@@ -1061,10 +1254,11 @@
    "src": [
     "429cfd58",
     "a7285f17",
+    "af07a0b7",
     "caf9a909",
     "e8ad95a2"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1137,10 +1331,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -1380,9 +1574,11 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT05xYW5WMEhpSDdpYkpJblNTTmotTzdBLWpYLXZDZnhDenNWNmZzVnVZZFRkSFpkc0F1b202NGFCSnJ0R2VFLW1JNkpJSFFYQXo0RUtYZ0p1cGktNlJueEZUeXhpbV9UY3VvQWVlNFQ3cFprMXhjbUhCTm9NSUsxZUJLNlNKY29feUR6WnZHbWplZDFiMzlNMmdKRzRZRzN5RmtTNVVwU2dQNGdrQ2RnS0pjaEFMWHIxdE1R0gHPAUFVX3lxTE1XbDdSdjU4NjFEbE15a1lHS3ZzY2UtTlZoSnU0Y0JNbWViSUctMjgxV1BibFF1SHNRLWNjQjZWRThwYlhJTER3My1JM2Fvak5uckowNzRnMENfTzYwU3MwaGFEdG9JLUd3WFlySmZoMU0wUzdJTGY4THptVUtfeEZMM0JNNVc2RkNXWXV3a3hVM3F3ZHNTS3FIU2hKcURPTVJrOFM3UVM0NVdDem40NjlyTTlSZ3ppWWQ0a18zS0ZObnNtaWR3MGZXQ291MkYzOA?oc=5",
    "source": "WFSB",
    "src": [
-    "9ee71e3b"
+    "7730e89a",
+    "9ee71e3b",
+    "d22f4dff"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1518,6 +1714,7 @@
    "source": "grafa.com",
    "src": [
     "25c91b18",
+    "778dad0f",
     "7b0c4959",
     "c27f601d",
     "c861d37b",
@@ -1525,7 +1722,7 @@
     "ed8490da",
     "ffa74bb5"
    ],
-   "sources": 7
+   "sources": 8
   },
   {
    "type": "outage",
@@ -2651,6 +2848,19 @@
     "c27f601d"
    ],
    "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "Stanley Black & Decker",
+   "date": "2026-12-17",
+   "title": "Added to Have I Been Pwned: 4,571,203 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#StanleyBlackAndDecker",
+   "source": "Have I Been Pwned",
+   "records": 4571203,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -4572,10 +4782,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -4613,10 +4823,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -7776,10 +7986,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
