@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-23T06:34:06+00:00",
+ "updated": "2026-12-23T14:22:55+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 168
+   "count": 169
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 50
+   "count": 48
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 36
+   "count": 43
   },
   {
    "name": "The Verge",
@@ -91,6 +91,67 @@
  "events": [
   {
    "type": "breach",
+   "org": "Voya Financial",
+   "date": "2026-12-23",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "United States Postal Service",
+   "date": "2026-12-23",
+   "title": "United States Postal Service investigates potential data breach",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2RuLUJFU2lrLUZDWnV5ZC1DTVd6Y3VaMzg2eloxRXN5S2IxNFl0RHR1bWNMc3FZSnpxOGl5VVZ2Zlh0WXRxWkZvWlJscDdaY1FybURidHVFc2hHaWhkNmpDM0xKRk9OdURBZWcxODU0R010NHNxUVlFZExSSFdyaTMzbm1uQ213NkVvVERoLUNMa1dSRzFlcg?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Sompo Japan Insurance",
+   "date": "2026-12-23",
+   "title": "Sompo Japan Insurance reports massive data breach involving third-party provider",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37",
+    "c27f601d"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Sompo Japan",
+   "date": "2026-12-23",
+   "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOElZbEJManJuTFhZX2h0ZmRFMWFudmJMQWlzTWlZZmxqeDFEbHkweUFIZU10TmlsQ0c0MXlUOGcxWTZ1b2g3al85STVoVk05d1NMbENHcjVkN1NiaUhvc3dUaTVQMkdkVW15R0lCMS1hMmxaWFktM2RLUTFxRnM2UW11RFNSNHVyQjQyZWpoZHBYMm1uU0IzODBuOXlBd245UjF0bkJ3ejZneU9ucVViUmZIWEcwNnRaNTRpa3NoUGtvYWRP?oc=5",
+   "source": "Intelligent CISO",
+   "src": [
+    "951f7c3d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rolex Hong Kong",
+   "date": "2026-12-23",
+   "title": "Rolex Hong Kong data breach may affect 157,000 people, says privacy watchdog",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhjMUd6YjJvZm5yMks2dGx1WXR5clIyV0NzV2ZYSm5aMXp2dVkyS0FrNVBsZExhek9ZMEdBSkk0d0ZCcU1pMVVBSEp6WXpGcVVXY2g1eDQxeEMwX1ZSa0VBV0FCY2pTb2N6S1hGOUo2STVaLU1kcHlVbFFHWW1aOVJRT3VPS3hxMEgwNFByY3VfWkxhVXU0Szk5OFNoV2xm?oc=5",
+   "source": "China Labour Bulletin",
+   "src": [
+    "3b36f87d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Optage",
    "date": "2026-12-23",
    "title": "Optage discloses data breach affecting customer chat records",
@@ -103,6 +164,18 @@
   },
   {
    "type": "breach",
+   "org": "OnlyFans",
+   "date": "2026-12-23",
+   "title": "OnlyFans data breach notice posted online, impact still unverified",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWNvZjNWem8xc213U0ZDM2FfSEU0WEF4QzdBbmhlblNQbktCbHJEdTFtMDZNUzVUdERQSm4zY1RDNW5OOFZaRjJuczJMRWtuNld0bEpna1NJUnFOZTgyY3VEaFFlb3FmdVMxaXRZb2I0b1dHZDd6bkxNNUhFNzVsSGhhZ0k?oc=5",
+   "source": "Cybernews",
+   "src": [
+    "056213ed"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Omaha and Douglas County",
    "date": "2026-12-23",
    "title": "Data stolen in ransomware cyberattack on Omaha and Douglas County",
@@ -110,9 +183,91 @@
    "source": "KMTV 3 News Now",
    "src": [
     "a7285f17",
+    "caf9a909",
     "f369775a"
    ],
-   "sources": 2
+   "sources": 3
+  },
+  {
+   "type": "outage",
+   "org": "Intel",
+   "date": "2026-12-23",
+   "title": "Intel Is Down 22% From Highs: Why 2027 Changes the Math",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHljY2dVUFFqaloyTXRKWDB1aUxHZDdJZF9NYW9zN2xFalJJeExkV3ZKS1NYVUMtWEI4TzNULU1rRHpRdXlwSGgtNHlqV1dDbS1qUHFMT0I2OEtIS3lyYk1FZW9CcUFsQjl2TE9EUlJUVER0MDczbnlWZGJKb1AyVHFXSkFxcXlpenNVRWF4bjdLc2Z3TldIc0o4eThrUQ?oc=5",
+   "source": "24/7 Wall St.",
+   "src": [
+    "12d7d60d",
+    "220a89d5",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Fidelity International",
+   "date": "2026-12-23",
+   "title": "Fidelity International data breach exposes customer details",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQby1LMGlUbmJHTWZNV0lLcy1aVXhFQVpIdWFueTFEdE1uSjV1OTlhaUs1b1huVjhKU3R1bVZ4Ym5LdERIQ09IU3l6a3VMTXFhMHlsdm1rTWg3NTVFdWQxdWFuSXNBWXpOaGlxbkpOOHhEcnE3X2RRTGlLZThfcUNnZl9kZmtVU2dTWFVQZUt3M295STAzRjNlamhLbGZmWk1PNDFYdmM1ZEN4c3dDWXNHd01zajhFV1BlQmx1cG1UV1lUZ3RqazJlRUpORDI?oc=5",
+   "source": "The Times",
+   "src": [
+    "2db62998"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fidelity",
+   "date": "2026-12-23",
+   "title": "Fidelity's UK platform hit by cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkpZMjdrRG5xTS1iRzNvRmgzOWpmSUZlM3UwdnFLdUdYVVBKa2dsVDJRZVlUeEdZcFpXZ2tNbWVIajlkVjNXNUt0TzgxbmNkcWVad1J6Qms5bGpPdDVXZ09jME1pNklOQ0lEZG5MblRvbGZOV2FuWU10VG55aVdUaGlXWTVzNGlETkQtekxyUmRPTy1TdXo4Uw?oc=5",
+   "source": "Citywire",
+   "src": [
+    "0ecd3ab7",
+    "272a2308",
+    "5bfae9f7",
+    "bd912730",
+    "cf5f67a0"
+   ],
+   "sources": 5,
+   "aliases": [
+    "fidelity investments"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "EU Commission",
+   "date": "2026-12-23",
+   "title": "EU Commission cyberattack: What we know so far",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEdqMDRsbXo5R0xCd1Z1c1Z5aGx1WDltaVEtT3FYa0pEbjBoUDRxYnBjQjRhM0hyVldMQzVKajQ5VUFONWctMDg0QnVxeTR6Vlo3MDdhMXlpR0p3RGoyWXlkNHVpRXFxbWI1M3BPLTdDRTY4N2Z4Mm9iRldYQ3BOMk0zSnUxdjc2YlRZbDYtallVQkFWckE?oc=5",
+   "source": "pandasecurity.com",
+   "src": [
+    "af150191"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Discord",
+   "date": "2026-12-23",
+   "title": "Discord users reporting problems, outage with messaging platform",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdl8yMmVaM2hMNElKZVJ0VHIzMWJUTlM1VmdBUGZhWnE5RFFfb1NZY1NPcjNOd21uNTJ2LTFWTS1fbjFJMUJkSkZLNkM0a3hmQXVmOUNqLXBCaUx3U1RwM3VKV2RDc3J5TTZjclBoQUF5aDVEZ0ZiSEZ5VG9rS1pCMG8zdUJJSHVieFM3d1lqYUdPMHF5UHBVbjAtX1ZlYWVQQ1V0Y1FLcDhMSWJpMjJRbEF4Z3hHVTVNQm1B?oc=5",
+   "source": "Daytona Beach News-Journal",
+   "src": [
+    "5ec83fa3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Dicker",
+   "date": "2026-12-23",
+   "title": "Dicker Data Breach: 62 Microsoft Tenancies Targeted",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX19XS3pROU1ueUVyNTBUTVJaZ2tOX1dma2FvNUZkQlVsc0gzVFhEc25ULW81RzhiWU1WU1ZaelVhczZKTTZBdE1DX0w3ZUw2b3FCVmR3akl3MElNNVhwdnlfWEx0Z29wdm1KaXRnOUNURHgyMVlfWmttQ1VLU2FEODJOMkNFTWhGZFFSSzhPemw2YTM3eUpaX1FhYkl3OGtkaUpF?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
   },
   {
    "type": "outage",
@@ -173,7 +328,7 @@
     "d4d61f24",
     "d737c134"
    ],
-   "sources": 64,
+   "sources": 67,
    "aliases": [
     "xbox live"
    ]
@@ -330,6 +485,7 @@
    "source": "LADbible",
    "src": [
     "0de62a0e",
+    "6d8e42a2",
     "c00805e5",
     "c27f601d",
     "d4fc932d",
@@ -337,7 +493,7 @@
     "f669fc3c",
     "f7cab5c3"
    ],
-   "sources": 7,
+   "sources": 8,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -604,12 +760,13 @@
    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
    "source": "BleepingComputer",
    "src": [
+    "159998c9",
     "38a56e37",
     "93b2fea5",
     "ba242807",
     "dc060432"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -682,15 +839,18 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU0tDemlUS1NDZU96WDNoSWdzbzcxTUhyZDNCSnFMMVEydDlYZVNDTXVleUxtM2hHNWR5R1BiQ0JBY25BZnVoX0gycmVYWTl5YU1vVGxtdDdxOVdFYVVOZjdRTnhwTUxXYkNhMENUSXpOVHNqYUxxdnBHNHhndU9HWVhmSkl5U1JYdHhrNWhTZmZoRTAteXhCczVCRmZnLUhMN0owdGhFVmlBeTZ5QTFNUg?oc=5",
    "source": "Reuters",
    "src": [
+    "03cbcb57",
+    "04964caa",
     "1f262265",
     "58e443a7",
     "7d10f35d",
     "915ae614",
     "a2573de1",
     "aadcce71",
-    "dc060432"
+    "dc060432",
+    "f20382f3"
    ],
-   "sources": 7,
+   "sources": 10,
    "aliases": [
     "postal service",
     "usps"
@@ -884,11 +1044,12 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFmbmhWSFA0Z1UwXzN4ekJmVXBCdE5FMWFISDZBY1AzTVczVmhSbnV2SkVnRHo0YjJnQi1ScHVCMmFWTlp0R3dPVUZTOG5YeWhJVERsME1XdUZwTXJ2SjdtaFNtUGtVUzI4QlAxc1NXTEJNNm1vNDJJdUdkeVY2R3kzVWV2bk1JUUhqWDJlajVwNGR2WWxkQk5VSTB1OEl6Qi1yTURZVQ?oc=5",
    "source": "WBMA",
    "src": [
+    "645acc58",
     "7c51db41",
     "97def7f8",
     "d9846e8e"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -900,9 +1061,10 @@
    "src": [
     "429cfd58",
     "a7285f17",
-    "caf9a909"
+    "caf9a909",
+    "e8ad95a2"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -950,9 +1112,10 @@
    "source": "grafa.com",
    "src": [
     "25c91b18",
+    "951f7c3d",
     "dc060432"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -1084,9 +1247,10 @@
    "src": [
     "1f262265",
     "38a56e37",
-    "8382174c"
+    "8382174c",
+    "ba242807"
    ],
-   "sources": 3,
+   "sources": 4,
    "scope": "four states"
   },
   {
@@ -1328,9 +1492,10 @@
    "source": "The Indian Express",
    "src": [
     "206f7ef5",
+    "a9c37bb2",
     "d2beca54"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1357,9 +1522,10 @@
     "c27f601d",
     "c861d37b",
     "dafe4127",
+    "ed8490da",
     "ffa74bb5"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "outage",
