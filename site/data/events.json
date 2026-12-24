@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-23T23:31:55+00:00",
+ "updated": "2026-12-24T06:44:58+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 44
+   "count": 45
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 42
+   "count": 39
   },
   {
    "name": "The Verge",
@@ -89,6 +89,42 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Tehran",
+   "date": "2026-12-24",
+   "title": "Belgium/Iran • Behind the Belgian government's reversal in blaming cyberattack on Tehran",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ2JuR1dQUFBMNlVHWmY2d3Y4cTNPT0V1M1NEbTdLTE9yVG1SVTZpSlI0TXZ3SEdDcHpLUVVnU19GTk9kc3RodkJqWmlWN0RvV0NYTkRIVTRLbmFGY0Eybkl5X0lER0JDNzBaekNnZGlsaVVYQjBnY3VxcUJQdklvUzdVVHlHNUN6d2l1eWFoUUc1SnRBaXNtMTFldER6YzF2MnVia0ZnazZBb0NSQ3JCTmE0ZDZYVThNQUtxNkNqZG5veDRBNTM1RXd4RGJhWXBEbzQ1dDFqX2ZvZHRDdnZsaA?oc=5",
+   "source": "Intelligence Online",
+   "src": [
+    "cf377855"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "South Korea’s Banking Federation",
+   "date": "2026-12-24",
+   "title": "South Korea’s Banking Federation Reports Data Breach Affecting 59,000 Loan Agents",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BcXJ5a1dfaHVRTTNWRUkydDhmeDdmRzh1YVBUSzZiUlNwZWNkSE94ZjNHT1FQNnJnMGRRQzZZSUVQelU0YUxHM1pSRzdSN2ZXeDY1ZkZ3MHZqelBiRGV2eFVySXRUUGcyYTMzV1ZVaWlET2Z4?oc=5",
+   "source": "Businesskorea",
+   "src": [
+    "4c7efa38"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Renault",
+   "date": "2026-12-24",
+   "title": "Renault data breach exposes customers' contact details and vehicle registration numbers",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSmtHLTBVeXRobjQtVE9UTVN1bnVwM2hyZmhIWFRjejk3eGtoamRra2pRUnVvZldOUkFpTDNPSFZnckFISEs2XzFKc1JheDJlQlF5elVZVXdKSXFBbHdGemJSczBsTTEwX1ZuSUhBaXZxVlZUM1NPUmt0VXJyNVlHVzFfdDNzZ0F1OFlQbS1fYzNfLU1teFFCQ1BjYmhldlNEQk5RYjlrdmFYZk1yU3NvQVk4a1JUM1UydjF0c3MxVERqQ2h2RnItSEkyWnFjODg?oc=5",
+   "source": "Escudo Digital",
+   "src": [
+    "4471b978"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Yotpo",
@@ -145,9 +181,10 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMXZYX0VNQ0VJckN0Njg0Sklzc0g4b0FrMWFWV3JHZEY2X3lMZmZuRGRPNUR0eWY4UlJTdDE0TDQyc2RDTk5mb3hINDlNMGxWMHFNNlEwYktOaW5fRHFZYUlGd25BRlN6SEk1aTJzYWRwbHAxNHFmbXd0MmhRZHRLd3Vrbk9LWFIzdkZXaHZaMjZLb0FVdV9LWmlIWGRTcF9md1poaHhJcktBUGll?oc=5",
    "source": "Bloomberg Law News",
    "src": [
+    "3e82874f",
     "fe6a1b15"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -182,9 +219,10 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhjMUd6YjJvZm5yMks2dGx1WXR5clIyV0NzV2ZYSm5aMXp2dVkyS0FrNVBsZExhek9ZMEdBSkk0d0ZCcU1pMVVBSEp6WXpGcVVXY2g1eDQxeEMwX1ZSa0VBV0FCY2pTb2N6S1hGOUo2STVaLU1kcHlVbFFHWW1aOVJRT3VPS3hxMEgwNFByY3VfWkxhVXU0Szk5OFNoV2xm?oc=5",
    "source": "China Labour Bulletin",
    "src": [
-    "3b36f87d"
+    "3b36f87d",
+    "a145957d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -274,6 +312,30 @@
   },
   {
    "type": "breach",
+   "org": "MySchoolWorx",
+   "date": "2026-12-23",
+   "title": "MySchoolWorx cyberattack disrupts private school enrollment",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd2JLSmZXaTRwU0E0Qjhvcm9Mb2hYUm0tVmh4bE5NdjRFVGY0Z2JqZEFrU09UWk1yTlZPbkd4aGE2QW1iU3FvUWVFMFN0YnVFMExtS09MN0hTUG03TC1wZ19qNDZHcDVBR0c2WEM2U2d1dENOdm8xdA?oc=5",
+   "source": "DysruptionHub",
+   "src": [
+    "e68aeba3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Itch.io",
+   "date": "2026-12-23",
+   "title": "Itch.io discloses data breach affecting accounts from 2015",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkFySDhzWDdXMWNUeFhkcFljY1NKUElPR1llRG90QnZrdF8yd0dNaGdCdHlzckhzQjhNcjA3V3o0VWR3OE9nNDhmT19ZYmRNLUtvSHR1bjN0TjNldnBmR05zbmtITXR2cnJRU0JhUEF2aUNkR3E2dG5OSktIQUt4MHVPbXQ4ZDVoM0hvcVVUVW43Zw?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Israel Innovation Authority",
    "date": "2026-12-23",
    "title": "Israel Innovation Authority hit by cyberattack, sensitive data potentially exposed",
@@ -348,11 +410,12 @@
     "5bfae9f7",
     "816ade58",
     "915ae614",
+    "b770f0fa",
     "bd912730",
     "c5b46132",
     "cf5f67a0"
    ],
-   "sources": 9,
+   "sources": 10,
    "aliases": [
     "fidelity investments"
    ]
@@ -377,9 +440,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdl8yMmVaM2hMNElKZVJ0VHIzMWJUTlM1VmdBUGZhWnE5RFFfb1NZY1NPcjNOd21uNTJ2LTFWTS1fbjFJMUJkSkZLNkM0a3hmQXVmOUNqLXBCaUx3U1RwM3VKV2RDc3J5TTZjclBoQUF5aDVEZ0ZiSEZ5VG9rS1pCMG8zdUJJSHVieFM3d1lqYUdPMHF5UHBVbjAtX1ZlYWVQQ1V0Y1FLcDhMSWJpMjJRbEF4Z3hHVTVNQm1B?oc=5",
    "source": "Daytona Beach News-Journal",
    "src": [
-    "5ec83fa3"
+    "26221170",
+    "5ec83fa3",
+    "7601a487",
+    "b5a71e3a",
+    "ba716077"
    ],
-   "sources": 1
+   "sources": 5
   },
   {
    "type": "breach",
@@ -413,9 +480,11 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW5QbE11al9jREFwRjVPaDN0eldlWDEzT2tMbm91UWNrNHYwVGVJVUh2SGdkSDhuSjZpWEJuNUwwUmp2VVBITk9la3dsVXRxV1NsTS1KdGxvajlFSWVEQ2l4U05wSlljdjQ5Z3AxLVlObVd2dGRxYmxhYTJ5N3FwN2pkaS1kdm8tM1BrUTNkTndWc2EwQWtsa0pnM1k0dVN6YkF6ZHZFWDlyTEpsTWdwOUZEX1dCRkM0Uk5nZFQxTF9xdWR6WG04RQ?oc=5",
    "source": "TechCrunch",
    "src": [
-    "2a8bf274"
+    "2a8bf274",
+    "b50759d7",
+    "c00805e5"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -438,9 +507,10 @@
    "source": "BleepingComputer",
    "src": [
     "cff1bd81",
-    "dc060432"
+    "dc060432",
+    "fb772310"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -451,6 +521,18 @@
    "source": "Modaes",
    "src": [
     "52375779"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "American Airlines",
+   "date": "2026-12-23",
+   "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "src": [
+    "2612f038"
    ],
    "sources": 1
   },
@@ -513,7 +595,7 @@
     "cac6f9d3",
     "d36ebee2"
    ],
-   "sources": 72,
+   "sources": 74,
    "aliases": [
     "xbox live"
    ]
@@ -1333,8 +1415,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -1442,9 +1524,10 @@
     "1f262265",
     "38a56e37",
     "8382174c",
+    "aadcce71",
     "ba242807"
    ],
-   "sources": 4,
+   "sources": 5,
    "scope": "four states"
   },
   {
@@ -1574,11 +1657,12 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT05xYW5WMEhpSDdpYkpJblNTTmotTzdBLWpYLXZDZnhDenNWNmZzVnVZZFRkSFpkc0F1b202NGFCSnJ0R2VFLW1JNkpJSFFYQXo0RUtYZ0p1cGktNlJueEZUeXhpbV9UY3VvQWVlNFQ3cFprMXhjbUhCTm9NSUsxZUJLNlNKY29feUR6WnZHbWplZDFiMzlNMmdKRzRZRzN5RmtTNVVwU2dQNGdrQ2RnS0pjaEFMWHIxdE1R0gHPAUFVX3lxTE1XbDdSdjU4NjFEbE15a1lHS3ZzY2UtTlZoSnU0Y0JNbWViSUctMjgxV1BibFF1SHNRLWNjQjZWRThwYlhJTER3My1JM2Fvak5uckowNzRnMENfTzYwU3MwaGFEdG9JLUd3WFlySmZoMU0wUzdJTGY4THptVUtfeEZMM0JNNVc2RkNXWXV3a3hVM3F3ZHNTS3FIU2hKcURPTVJrOFM3UVM0NVdDem40NjlyTTlSZ3ppWWQ0a18zS0ZObnNtaWR3MGZXQ291MkYzOA?oc=5",
    "source": "WFSB",
    "src": [
+    "473a6ab3",
     "7730e89a",
     "9ee71e3b",
     "d22f4dff"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -4784,8 +4868,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -4825,8 +4909,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -7988,8 +8072,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -11474,19 +11558,6 @@
    "url": "https://haveibeenpwned.com/PwnedWebsites#CardingMafiaDec2021",
    "source": "Have I Been Pwned",
    "records": 303877,
-   "sources": 1,
-   "src": [
-    "437b8e6b"
-   ]
-  },
-  {
-   "type": "breach",
-   "org": "FlexBooker",
-   "date": "2021-12-23",
-   "title": "Added to Have I Been Pwned: 3,756,794 accounts",
-   "url": "https://haveibeenpwned.com/PwnedWebsites#FlexBooker",
-   "source": "Have I Been Pwned",
-   "records": 3756794,
    "sources": 1,
    "src": [
     "437b8e6b"
