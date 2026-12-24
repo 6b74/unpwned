@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-24T06:44:58+00:00",
+ "updated": "2026-12-24T14:25:49+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 174
+   "count": 175
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 45
+   "count": 41
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 39
+   "count": 44
   },
   {
    "name": "The Verge",
@@ -90,6 +90,24 @@
  ],
  "events": [
   {
+   "type": "outage",
+   "org": "Yahoo Mail",
+   "date": "2026-12-24",
+   "title": "Is Yahoo Mail down? Thousands report Christmas Eve outage",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaHlMbmdsLWZLenQ3ekRsQ3p0U21QX2YwOUdSRVNpZVR0RmhMWU5Fejg1SGRjWDBFMUNmSHFWZG9OMC05eEluZjVzendDRUUtYVE2M2otUTM0cU15UXRZLXhnWFZBSWNXOGFsWGxDRmtCRndvanA3TlZ4bWNZSjRCZTJieTU4ekpXVllrUXVyNnNPYnNhLWNDWUZ3VWhFckRPRU9Na2sxTUI?oc=5",
+   "source": "Tallahassee Democrat",
+   "src": [
+    "0579afb0",
+    "206f7ef5",
+    "2a216d93",
+    "87afe163",
+    "bd30efe9",
+    "d4d61f24",
+    "e71d427a"
+   ],
+   "sources": 7
+  },
+  {
    "type": "breach",
    "org": "Tehran",
    "date": "2026-12-24",
@@ -103,6 +121,33 @@
   },
   {
    "type": "breach",
+   "org": "Taiwan Costco",
+   "date": "2026-12-24",
+   "title": "Taiwan Costco says 870 members' records accessed in data breach",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2clA3bmV1Vl9DRjNYUm8wNWVxeXVsZzlHRFRJY2hYUTQ4amNqSW55UnNYVzczbmI3emdxM2pkMmltOEhtUTRHcWd6clM1N0gxZ1B5TGZGYw?oc=5",
+   "source": "Focus Taiwan",
+   "src": [
+    "d873401d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Spotify",
+   "date": "2026-12-24",
+   "title": "Spotify outage on Christmas Eve: Company responds after thousands of users report audio streaming problems",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTnRFQ09BWGI0MTZPUC1mcGktclVqSmNoZlAxRE5qWU9yS3hLTWdRUkFQd3NMN2VSTlVIVzlEeFM5TTBaQS1RRnNrSUUxcFV1bVhfT0dhQXpKbUdzNkZXM3lxcjRSdjdNX1hIcWNSckNVRTdpZXlldklma3dsTTR5S24zRWtSeHVYTFpMSzhSc2I0aEZvbHFndXdCUTJNeTBMQmlQSk9fd2FWMUIxTWk4R2c3aEJwR1R3aXVvSExuZzktSEJ3R1FCNl94Z3FGWlVlWFBPZmR5YndOT1ZDNnBhTHA4MjFBX05aSFNNcGl3SDdEbmpVangwSkFzWGzSAYICQVVfeXFMTkN1cHdLUS1qcUR3elZWNmhQdy1YM3hCLWhsU01mc1NwRm1XUDFoZWNRaHJBS3BtaVA3ZzJiR2Y4MU5GMU9pcjdYTHJOb2tOMUZEblA1MFFoeF9rU1V0bEJqS3UtTkp0NXlEamJ2eUhYaFVUUDJRZ3A4RjR6WFVEYXNmWHhuMU5JbzhQa0pWREh0Wmljczh1NEU1YlAyR1F6VlA1X3JCdk9LSEdUQnBSSVBDZ3dNR1BLT1RqbHZHRkdIOVEzYk55RVhQenFYc2ZrdDk5LTlzT2JqNGFIUENiVHdLdmViNExYSGh2aWR4YlVVQ2FnbVRLdXlFeS14aEF3Q0FR?oc=5",
+   "source": "The Economic Times",
+   "src": [
+    "15cf2d2c",
+    "2a216d93",
+    "5c16a372",
+    "bfd8cb4a"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
    "org": "South Korea’s Banking Federation",
    "date": "2026-12-24",
    "title": "South Korea’s Banking Federation Reports Data Breach Affecting 59,000 Loan Agents",
@@ -110,6 +155,68 @@
    "source": "Businesskorea",
    "src": [
     "4c7efa38"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "South Korean Power Company",
+   "date": "2026-12-24",
+   "title": "South Korean Power Company Data Breach Exposes Classified Military Documents",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjhHZUhwZ3VBb05SSDdiV2hMZ0kxbFRqSWNxLVhzdVF0dTNTVENURWptWTB3Wl82S0t0Y0xaLWFYQXJyLXRLMzhncjhSNDdxT1lRdUpUR1B2SkpTaXJfOURuYThwRTAxTWRldTFpTjZ3d0VtQmJYaFAwdUY4Nzk5MVFZclY5blVIQ0FyUl9vLWlFVjhLbkR5Z0hSRzNfWFk?oc=5",
+   "source": "Arise News",
+   "src": [
+    "2444f6a9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "SoundHound AI Stock",
+   "date": "2026-12-24",
+   "title": "SoundHound AI Stock Is Down 88% From Its Peak Heading Into 2027. Buy the Dip, or Run for the Hills?",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGduVUs5SmlvSThOWFRFOU12TnR2VXdVaWMxWXJnYlY4MzM1Vy11NURvRnd2LVBwTlNIQTZQc3B0S2NXdTQzOEx3MDYyVjFNZEtUVU1pY0xVYkh2bkFrRkxYc0xYRGpSTmFnQkZUcTN4WkFiWWR5SkgtMGZHU245OXRRczhjR0xMMEVSSEdETTZ2NC0xNVYzWUw1RzN1TWFKdVF5cDQ0SGNvNDRQOTRTaS1aZnBqLUk?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Singapore’s NHG Health",
+   "date": "2026-12-24",
+   "title": "Singapore’s NHG Health reports data breach affecting 1.1 million individuals",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQWl9TUzUta0RmMGpUUDUtbnRLZVpJaFg3ZS1hckN4aUpveDNQZ3pJV0hHNC1xNUhUUWpyZ0NVRVBvNk5JcHlhNVd6Qnk0b0laaTByUHNyMTJRZ9IBWkFVX3lxTFBQWl9TUzUta0RmMGpUUDUtbnRLZVpJaFg3ZS1hckN4aUpveDNQZ3pJV0hHNC1xNUhUUWpyZ0NVRVBvNk5JcHlhNVd6Qnk0b0laaTByUHNyMTJRZw?oc=5",
+   "source": "MLex",
+   "src": [
+    "a46b99a2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Singapore",
+   "date": "2026-12-24",
+   "title": "Personal data of over a million people exposed by cyberattack on Singapore health group",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGVfS0Y4VmwzN3YxMjA0Z0h6MUIwQXBSZ01vYm1MUF9iYWd6U1IyeUZJUlFaZGoyNnNHZTBwNUtpUzZFT1FhQ1FtSDlpUHFmRU9yX1dTMTlnOHpIdEptZWtHNE40Z2NOdXp6N0lGd1h3RkgyUzdDSllLSnphZkRMRUhOWkt1ckVUOThkSDlRamtSaUg2dmhId2FrNzhUampVdXdlWEFTUlpxZw?oc=5",
+   "source": "The Independent",
+   "src": [
+    "87afe163"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ScyllaDB Cloud",
+   "date": "2026-12-24",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c"
    ],
    "sources": 1
   },
@@ -127,15 +234,261 @@
   },
   {
    "type": "breach",
+   "org": "Rebellions",
+   "date": "2026-12-24",
+   "title": "Rebellions Suffers Customer Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWmNZbUFMZmhqMnRyTTAwTDZSUW9yTTZmOG1BVTFSUVAwVVRWQTYwY05YWUV0UWNjNzVGM1dWMW9aRTVPS3BFS2cwbVJIUThCWW9NdFZDNm1lNTNKeWl6X0lvNUJoMjg?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "src": [
+    "3a32a640"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Power",
+   "date": "2026-12-24",
+   "title": "Power restored at RDU after outage disrupts travel",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xODZ3LUFLNjJucUFxNnJ5dThucHhmNDZ1Tm51QnZKTE95RTNhcXNCRnBpOC13M2xvT25hNWxMMTNHMWlPT05BUUVwUjc1MjFrRXNfTTJGUVhlblR5ZzFHN3gwN3h3UmNGTEZaUzk2T25WbTFfWXRJX1ZDRHd2RHPSAYQBQVVfeXFMT2VEXzdxX0NFdFJhcWtUREdFaTloX1loUkU3V1AzYkx0dUZ5UG5abGpVQ1E4U3pGd2lVSTVnaVV4X1dmSm82VVlNQm1ZMEJyUHJOT0xmVHo4M25zM0VrdUhOSFVRc2x4b0N2bnA5WFF0Zi1kWWRRQng2WFB1dDlQVlNGOFh1?oc=5",
+   "source": "ABC11 News",
+   "src": [
+    "0de62a0e",
+    "2b920f36",
+    "70413653",
+    "f5fdb0ae"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "NHG Health",
+   "date": "2026-12-24",
+   "title": "NHG Health Data Breach Hits 1.1M Patients: Check Now",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTi14NDNNSjBscmxnVHBWM2xPZUVBZThlQzdTZHhjWFRhVnd3NTQ3YVUzNEVQYkNNS1dqNC1UUmFKWklMdUFGSkF0ZGJZX21xMU1WV3lPYldRUHVLWjJpSEpjcWQ3OEF1cGdjajU1dDFYb3dyV2k3eGpJd0Mzc1c0aDByUWV3aUZVMjRlZzJBSVFTV2tqU3hqSnA4LVc2cmlMc1E?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "206f7ef5",
+    "aadcce71"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Matchworks",
+   "date": "2026-12-24",
+   "title": "Matchworks reports data breach, hackers accessed jobseeker medical data",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXo4Q09aX3VQTTQ4cjBGRHptUFVzeXBDOHlRcEhadWUtclZwdXpzUEN5VWxxNkRkMXBnRDJzc1RYUVBxMFlTU0kxUzNscUVoV2o4ZVBSUnhCVWl0R1VJY0MxZ0tZYnNHd28yU0pRSFRJU1p6bFpzZ0lvbE90SWR1RVNjMTk3Rll2NTgzVkJlTnhQcmFSMEoyTm51Q1ZIRktOblg4UzRIU2hhOEE?oc=5",
+   "source": "www.mojkraj.hr",
+   "src": [
+    "27b66a8a"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Lambin",
+   "date": "2026-12-24",
+   "title": "Lambin hacked: customer data threatened",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlZ6b3R3OTlqQkJyU09NTlpka3B1TkxYRFVBLUxqcUxnZFNIeDEyTElWMlpnZWlieGRnTlFJdDU0c051ZzlUME45WjBBblVUcE92elJ5N29hbHhJYVFnUjR4VTFNbkdzRGV4SFQxUDQ1R2ljMmRSMzJLTkZieGp6ekRQNzZGSDhOb0VianRWREN1WjBkREtqa0ZWQ1FjbXV4aU9Geg?oc=5",
+   "source": "French Breaches",
+   "src": [
+    "684e6296"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KonamiStyle",
+   "date": "2026-12-24",
+   "title": "KonamiStyle Data Breach Exposes 2,557 Registrations",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2dHg5Mi12anFjNjZjRWVXbTFVNXh0WTNBWUVkaGZOeTVaNWZCNDVhTTRrd01YYm5scnZRYXN0ZVBUd1ZVNGhVUm9nR3hESmkwd2pwVnY2UVFscWRacU5Zb05R?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KFC Japan",
+   "date": "2026-12-24",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KEPCO",
+   "date": "2026-12-24",
+   "title": "KEPCO Data Breach: 6 Military Files, 1.52M Exposed",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1RPNFdlWVVfRGFicTF5OWs2QU5GMEpwYm9WRndHQ0lVOXBIanh6a2VSQ25OUUszM3RMMlA4ZGUzZElubTNZUEhIUW5ZallVWklteTRodVVhNWNJQUM1X0ZCQXhJRkNwQkxKWlZvRndIZDdRUHJGemFSa01ja25va0ExNjJxMGpkVEFYdFZ2NklKZDVIQkNr?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Interdiscount",
+   "date": "2026-12-24",
+   "title": "Interdiscount hacked: customer data leak in Switzerland",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3VkcC1uVElPOGlmV25TWWZlcTNoSzZYcGJVTWJTMGhmQVc4elhpRUtHY0RhMmRWUDNZNnZ0c2E0clBUQnJReGtpV1lIUnlMUHMxLTRuZVZnWXJaWWFuU3VHQTBLcngyOWh0azZTX3RqbEYtX0RyWm83bk5xOEQ4X3FEVXFUeGJrWmM3T2N3WF9UY1JwNk1YY1ZmY3gyM0czcHRvckp6aTBKcEFRZ0QtN19IWFNUM2lGUmZ3?oc=5",
+   "source": "French Breaches",
+   "src": [
+    "684e6296"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "IKEA Hong Kong",
+   "date": "2026-12-24",
+   "title": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalFBa1l3Wm5sajRTYmVvWEVnRWRYdDBZc3pRWDVQUzBQZFpGdnNxUWZ0UUdyUUNIWU1YNTd4SE5PeHMzYkNwUE44S3lJN1NBOU9YRElnbjgtaWRRbkxfVTZ3bXJWUkZJSnBNZHdaUm04dGM5YkQzT2RmaHhySGlZemM5UE1JdkxWdURQUTZUU2NzZ1M0NUdQVEY4N3V1NEpl?oc=5",
+   "source": "China Labour Bulletin",
+   "scope": "000 customers",
+   "src": [
+    "3b36f87d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "IKEA Canada",
+   "date": "2026-12-24",
+   "title": "IKEA Canada hack: What happened and who was behind the data breach?",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlVZS2lJQVlBZURwb1hmUDFrZHc1RXdCQ3lLZFVKMC1ueWc2ekpUdUdLZlBYWXc2VGQ2d1NQd1JyUXZGQU9PM2Vid1ZZSGRvTl9Nald4bk9pcTY0cC1JZVpoTlB0VHhpZk9KLXJKZWpBaDF1VFNOS1NwYk12c3J2VllZSVhSeG1SMnR4VlRQTUFKVnhnejcxSVZPNlA0Rlc2Q1FyWS02T3lHdV9oLU1palpRRWRUdVpWZ04zNkk2Wm5lSloxVGhHU253M3pvMlJKNWRQUGpNZ0xWYUJIWGpPMF95VdIB6AFBVV95cUxPSjQxSDBfUXlCc0ZyMUVvci1sQUJseFBrWFpTaUd4aURUZlczZkMwTHZwRWg2RHNHelRwOUs2RW5XbWpQb0hvcVJoUFNIaDdyU2FMb3pxeVVtalBkSEVTZU5Ta2F4NHpWS2FHdThSdHJYekpfVTRGaml3ckpOdzFKZWV5WU1RQjhDNTB3UERPVGJiNlpqRVYzRUNJcVlJTzdaWTB1S3dvX3VBYmtaOFRKM0JEbXJzQkpoTVhfMWdfOFBCQWNmVXl3eE1mOExpa0s5Y3kxeElFNHpMQXc0cE41dkJfV2tobm9W?oc=5",
+   "source": "The Economic Times",
+   "src": [
+    "2a216d93"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Hong Kong 48-Hour",
+   "date": "2026-12-24",
+   "title": "Hong Kong 48-Hour Data Breach Notification: HK$8M Fines",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3htZ0NqNmxZVzlYRkRYeDUzZmtMaGVtNHVZNVBtb3VwNWt6X0VrNzAtNXhYa09GZFlKTW1Ucmo2U1MtbVl2TXRucjFWS3hnM2Nfbi1mU0lINTMzZFV6NmRTREQ0MnlHSlpLcnVBcmdtUktUSWRLSFczRHlFdFdyU0NSbzRQck1aSDZGRFdlbFR3dXdUWHZJWQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "HelloFresh",
+   "date": "2026-12-24",
+   "title": "HelloFresh hacked via AI: customer data exposed",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXJrSGxWSmVTWkEwNGpDZVZCcnBtZXhTLUp0RG5SbjU0dGRYNkREOE5mMjQ4THRiaVRHRjh3eEt0YTdvRUZMWWpGQVdBTEQ5ZGRvN2FnZ0ZKdWZwWk9xSFZQcHYwWXZ1cHl3RDEzQXNyalQwWEdVUmQ4a2sxcF9PdFVNSHZRVThhZzBobEJqVFVleW1vM1BhTVpMUl8tN1RkNjRpY2dSdm1GUQ?oc=5",
+   "source": "French Breaches",
+   "src": [
+    "684e6296"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "France’s Interior Ministry",
+   "date": "2026-12-24",
+   "title": "France’s Interior Ministry hit by suspected cyberattack targeting staff phones",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3p4dDhaa3ViaENZMi1UYmRTSF9WdGtPbkM4Y1dqc3BranRpT1hyUFhoZlA4dDRPNDRacG5DT294QVVXMWl6Ukp5T2FUQmVScTFVUjJFdE4wd3drUUpaVmlpcVl0dzhDZ2VNM3pqbUxDN2tBdVFGS2MyR0VaMURpaFFFd3BXOFhWSHI0SkxUQVM4cmpNaVdtbFAtc2R0THJiWjZORUt4dmtDYXNyOWY1UnlQX2lVS0k0NXc?oc=5",
+   "source": "Anadolu Ajansı",
+   "src": [
+    "a000c5b2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Endesa",
+   "date": "2026-12-24",
+   "title": "Endesa data breach: customers’ ID numbers also affected",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkt2TmU4ODZKRmxZdGlTbjYxXzZUVzluLUx0VXdNcTN6UjdrbHJqeXg3MTV5QllBNVBjajRsNTB0dDdzS3JyRy1MWV9CNGZZdi1VWXpCOThpeVROMFRQbGRFT3BycXdwZ0xycWF5UHcwYzJJbEVZMHBUbHo4R2xacUpSblg1TzNNYWpNSTVpTmp6a0k0cFNZbGowY3lFbUxEdlUyVy1ZWXpxRUYxVXJOQ084RXczUEZmNXVHRzhhb0RUY2lHRVRn?oc=5",
+   "source": "Teneriffa News",
+   "src": [
+    "e49e0fca"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DigiCert",
+   "date": "2026-12-24",
+   "title": "DigiCert Suffers Payment Card Data Breach",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uTDZJZk53M19VaGYzS2hxRGIwUUZwQURlYjZDTWhsU0pkdml0SDdHSXVjQXg3R1cyZ1pFd1JPQTNvTFRORDIxMU4zM0xiS3JSMURGelBjZlRXWTYwOW5ScTJFM3FEY0k?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "src": [
+    "3a32a640"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DIAS",
+   "date": "2026-12-24",
+   "title": "DIAS Hit by AI-Assisted Cyberattack, Personal Data Leaked",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY05MT2VmeUpRTll1SGNrVXVvaWl2S3djTmFyYXl3ZUpXdnhOT0xSMXBPQmlncDJ0ZVhGOG5hcUVEZVRocFgzU0FFRTFDV1BMSFlNT0VhX1lHR0VSLVR4Sy01alQ1aHpJTWlmWkNhc0YwMUFfemhVZzJhMFVQVWZBQXhnd0paVHdOZkk0RnJiRXhrUQ?oc=5",
+   "source": "tovima.com",
+   "src": [
+    "769d45b8"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CSG Forte",
+   "date": "2026-12-24",
+   "title": "CSG Forte Cyberattack Leaves Bill Payments Disrupted Over Christmas",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ya2pFZU40STNuZS1LTmFpUDlJQU1LSE5sS1A3TGtEWVhmSnFaQnFya3lkcVB6Z2ktNEVTVFVkWkExZXJIcGdVM25NbFlxTEpWVzhlTTZ1aUdMRzJ5ekpwMkUySlc5UDBXM3lwV2pIU1lPSGc?oc=5",
+   "source": "Newsweek",
+   "src": [
+    "d36ebee2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Coop",
+   "date": "2026-12-24",
+   "title": "Coop warns 1 million shoppers after Yotpo data breach",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMC1ZQmhOZzNsZERTSGZsaElvbERFQ3BHeEN5UkRnZjVSV1BVakt2Z2l6LTlpZXVYcGVnNV9jeHVpb1RmTVBmRE9uN2IzOWwtMnpxbHg1Y2QzbVZCREc4OUxTT1VlY2M?oc=5",
+   "source": "Hacked.com",
+   "src": [
+    "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Adecco",
+   "date": "2026-12-24",
+   "title": "Adecco investigates Falcon cyberattack following data breaches in France and Belgium",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMHhPVExhZkRJMnNKVUl6RHNidktKYTVjYmVkaVdhWGxpV0RVWkt5a2xlVnBDVXlZV0hYOGhQUjJrVktfMnM2WkRLanA4RzJIZ0lGVDczWWJiSGllLWJNUmo4cGYzUEVna3l4andIa2IxanRqUlJyc3lvY2U2dWtqVW9ETFZnQ252T2pva1cyMlkwWkpkWGVuVktxNlhqaHRfMDFRckE4UTY4cVRtVjI4ZnhJbTJqd2tkMmM4N2Y2TjNRLUloeXY3SkpJblRETm52VVE?oc=5",
+   "source": "Escudo Digital",
+   "src": [
+    "4471b978"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Yotpo",
    "date": "2026-12-23",
    "title": "Yotpo Data Breach: What to Know If You Got an Email Alert",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1hjNzE1NFlDUzNqcFY0RmxlcDMySV8wYUlxR3ZIM185WG1ZOUVGdERnOTFzSEc4OThSc2xkOHhmTjRtLWtQVHdrdHZxUUlSZV9BSlpJaklqT1c3YU91cnA5RVplbWM5QjREQjFDSnRNOUdBbWsxV0RqMXUzeHY3SkNNbndBX2Q0a0xaN3VtSkViVXVURHgwYVRHaUFOTnBMajVVTmpYbjBtbGZWNUNEODh1MG1SQQ?oc=5",
    "source": "Kiplinger",
    "src": [
+    "1719b8dc",
     "6f476010"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -407,15 +760,18 @@
     "0ecd3ab7",
     "1f262265",
     "272a2308",
+    "2a216d93",
     "5bfae9f7",
     "816ade58",
+    "87afe163",
+    "8e867250",
     "915ae614",
     "b770f0fa",
     "bd912730",
     "c5b46132",
     "cf5f67a0"
    ],
-   "sources": 10,
+   "sources": 13,
    "aliases": [
     "fidelity investments"
    ]
@@ -481,10 +837,12 @@
    "source": "TechCrunch",
    "src": [
     "2a8bf274",
+    "8e9ce447",
+    "a02c8902",
     "b50759d7",
     "c00805e5"
    ],
-   "sources": 3
+   "sources": 5
   },
   {
    "type": "breach",
@@ -506,11 +864,13 @@
    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
    "source": "BleepingComputer",
    "src": [
+    "38a56e37",
+    "ba242807",
     "cff1bd81",
     "dc060432",
     "fb772310"
    ],
-   "sources": 3
+   "sources": 5
   },
   {
    "type": "breach",
@@ -595,7 +955,7 @@
     "cac6f9d3",
     "d36ebee2"
    ],
-   "sources": 74,
+   "sources": 75,
    "aliases": [
     "xbox live"
    ]
@@ -1320,11 +1680,12 @@
    "source": "WBMA",
    "src": [
     "645acc58",
+    "7489a41c",
     "7c51db41",
     "97def7f8",
     "d9846e8e"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1413,8 +1774,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -1508,10 +1869,11 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXJSX3BMUWpsMnMtbXFTSGl2QkZnSlVkNGJJNi1HZGtyRVJseUY4R3I5N3ltNDlzcnQxNVJJTktiMFJVeVZVdVh6OTNveURYN3kyVjFnczEyN1NVX3dSb3FrcW8yeDdpS1pWQkFqUlZvTUR1T1BqaVBIeHFQUVNlQy05MFF2SzFsYzNyVE9nVHJoREVjbWR5VU9PMmtEUFJJMDNWQ2FSaFdBcmQxMFh0cDFnMHoxRURBSXc?oc=5",
    "source": "Türkiye Today",
    "src": [
+    "03cbcb57",
     "74d1bcb9",
     "a000c5b2"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -4866,8 +5228,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -4907,8 +5269,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -8070,8 +8432,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
