@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-24T14:25:49+00:00",
+ "updated": "2026-12-24T23:15:28+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 175
+   "count": 176
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 41
+   "count": 31
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 44
+   "count": 43
   },
   {
    "name": "The Verge",
@@ -85,7 +85,7 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 489
+   "count": 490
   }
  ],
  "events": [
@@ -98,14 +98,18 @@
    "source": "Tallahassee Democrat",
    "src": [
     "0579afb0",
+    "10d7244c",
     "206f7ef5",
+    "26221170",
     "2a216d93",
     "87afe163",
+    "b5a71e3a",
     "bd30efe9",
+    "c27f601d",
     "d4d61f24",
     "e71d427a"
    ],
-   "sources": 7
+   "sources": 11
   },
   {
    "type": "breach",
@@ -140,11 +144,25 @@
    "source": "The Economic Times",
    "src": [
     "15cf2d2c",
+    "206f7ef5",
     "2a216d93",
+    "35db07bd",
     "5c16a372",
     "bfd8cb4a"
    ],
-   "sources": 4
+   "sources": 6
+  },
+  {
+   "type": "breach",
+   "org": "Southold",
+   "date": "2026-12-24",
+   "title": "Southold restores online tax and recreation payments after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX05TUlQ5TmNDVmtHRWpXZGtXdF9nMjliRTRoNTZvZFR5dW01NkhlemM0ZW9fUGNsV1AwU2lsNVZXUDRSTXR0SEQwNmxSX0h0RnFDeXR3ak8xd0lCbnJIOU5KOXhlZ2RXRElQVnRVUC1qenF1ZkE0OFlmWlRCOEg0TXpJYlhtdmpWYkVzQmZVa182VU8yMVMtTnRCbDFLSW9JbVVTRGU2MWl5VWdmU2lZS29jeUo5SzA?oc=5",
+   "source": "The Suffolk Times",
+   "src": [
+    "81bd3c37"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -179,10 +197,11 @@
    "source": "The Motley Fool",
    "src": [
     "220a89d5",
+    "61c1a187",
     "9fda6320",
     "c9a4d6e0"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -193,6 +212,18 @@
    "source": "MLex",
    "src": [
     "a46b99a2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Singapore's NHG Health",
+   "date": "2026-12-24",
+   "title": "Singapore's NHG Health hit by cyberattack, personal data of 1.1 million people exposed",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjAwLVppczNPN2t0ak54R2JKVUVqSXhJeDBuTHlqdGlicl9GZnhsVW02WENtTTR2bDR3Rkc4elZKdFRZQUJvY0VzMWVmd2d0ZFhDSnpDMTZxZy1LMXlXNmJoZzZsLWhvNzA3SFZ3M3UybjNEaWhfdWxLT19sLUVWZU1mWkZPVmdkWjZTb0lxcXNiOGtBZHpSRnRVa3RnY3J1UEN0SEY4VlZfZ0Q3SHpUb1BBWDE5SWlTUnBYVGlENGExOGVFaWN2R9IBzgFBVV95cUxOalRheDk1WkdxSm5pUDR1cWxKOTI4QTEtYUFRT3hKekZTbE14MTNXbFJneU5iT2JWWXdMU0ZDMk1MVlZNczRYdXYxU1FDZl83REptV3o3c3JpOWFSby1vN0w0aXFlSWozcHQzR3ZYNzUyRW8zZFNhcS1lal95azdPNzltbzlYa0FNTFluWGc3THp4RnBDRl9wbzRGZjNiUTRxM01CR1g4S3I5TEw0dTZYXzh5NWpxNzhmdDhrSTYyeVB3WXExMXpQeWgxc3Utdw?oc=5",
+   "source": "Firstpost",
+   "src": [
+    "c00805e5"
    ],
    "sources": 1
   },
@@ -217,6 +248,30 @@
    "source": "SecurityWeek",
    "src": [
     "8382174c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SBI Flags Suspected",
+   "date": "2026-12-24",
+   "title": "SBI Flags Suspected Cyber Incident As Unusual Traffic From Few IPs Hit Insurer's Online App",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWZvUGpGanRuRzFtZl9LdGlINWNJZk03aXV2UkRMQlRXQUtLSFZRNHRQMHhfZXdaRVg1N1FKSGJDMmY4Y1RRQVY3cjVzYzI1NHliXzk0dUczSGJSa0Ixd1pObWR6MHRNa3l4c0F4QjM5UGp3aUdPdC14Yy1ISEZadE8xSkZkQ0V6QmVfVkVLeDYzbnFaTHQwVjlYWV9oOFZ4bnFoZUdQaFBvT1FCRnV0S0o4NlhOUXVGVWRTLTZGYzYxTHlESS0tQXN6TnRZUmtxOWQw?oc=5",
+   "source": "NDTV Profit",
+   "src": [
+    "a3e45d84"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ridgewood",
+   "date": "2026-12-24",
+   "title": "Ridgewood cyber incident disrupts services as village hires lawyers",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXFVa2pnaG5YaUZzMXhzc1J4aHV5cWRZUkd2ZlNlRHpRM1pycGc4YmxOdnQ4VE05RHJFWHl3WnF4bzBuWk00eGtxVHBiRE05WWF4MTB0XzF1X3ozRzgtSUlyQmxkNjdRRV96R1V4RzFMRm44ZWphYjRLRnZzYXh3SFVjbk5odFZGS0VmVmVmNnU2UVFCNnFCdHNFR2RjQ1pZbGV0NURPM21ELU13VkREVTZlclBHNVp2d2FCNFRyTWRSdkxFankzTEo2UlQ1TDdhNEJz?oc=5",
+   "source": "Bergen Record",
+   "src": [
+    "5f180156"
    ],
    "sources": 1
   },
@@ -261,6 +316,18 @@
   },
   {
    "type": "breach",
+   "org": "Ottawa",
+   "date": "2026-12-24",
+   "title": "Ottawa’s Cyberattack Advice Spurs Cash Demand, Leaving Some Canadian Bank Branches Short",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc1BzNTlweWVCS1QwZ0lrZldFQlhzb3lwWTBtRjBkUjV2ZzItM0Y5UDl3U2xSY2VCUjZ6T3RkcEpWbExuTkJrMmdFc1NMOUR1X2FSY2pDckM0VFNCS200cDAySmgycGV5WWJrTVZsT3NQNmxUVmhRUG4wem5UZ0FXOURkaGI0eDFLaFZwcDBtQ2ZnczJ5N0RHUnRBU1dUVlljYUlXOFFZTS0zR3Bqd1RjUHpMcWp5UU9uQzBUVlFuTTU1LW9RbmZra2VaVzFFOTB1aHJ1eXpMclBkOGt3eTg4VkpEc3hxbm9zcUE?oc=5",
+   "source": "NewsCord",
+   "src": [
+    "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "NHG Health",
    "date": "2026-12-24",
    "title": "NHG Health Data Breach Hits 1.1M Patients: Check Now",
@@ -274,15 +341,41 @@
   },
   {
    "type": "breach",
+   "org": "Mutual of Omaha",
+   "date": "2026-12-24",
+   "title": "Mutual of Omaha data breach affects more than 23,000 South Carolinians",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkFfMllrWkRmQzdrRFBvUW9RZ2VIMlRBT0ZxWGlZSVc1SFd6VHRoN2txTlhmTWhKWnBlaTVHYUdUTW00SHlkWnNmUUhSd2lXMG9iRmdkZU9Jb2pHZGVpR3ZLOVlxaWhEalNlUWoxbVkxbHJ6NWpPUE90dlFMTllha0xnYjYteUc0Y0RSWGNfWDVCYklqNEdwUWdJbm1TN3RDQW5ZY0gwVlV0S091RU1FdjdqUURRUy16R1FUakxhSTYwblFVM01xc19xQkk1NGdjVVRPMQ?oc=5",
+   "source": "WLTX",
+   "src": [
+    "54b02c18"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Moneris",
+   "date": "2026-12-24",
+   "title": "Dozens of businesses affected by Moneris data breach, CFIB head says",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs5ZkYyTE1YTkEtNVJBMkh0S015b2JzTFRvNXlySGcxZkJxOHVBV3VaSXdlZnZibC1idmxtYTZFQmJ3dkFUY2xjdkNzWGZ2WGtCUGxUV1cyeUNMVzNYWjRZRGp5Y2NKVGphQmRSSGllQ2lhN2RWUmxqQXhHUWZfUVdhRmZxZDVjUXFkc2c2ZGhCdw?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "src": [
+    "52613bdf",
+    "922273be"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Matchworks",
    "date": "2026-12-24",
    "title": "Matchworks reports data breach, hackers accessed jobseeker medical data",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXo4Q09aX3VQTTQ4cjBGRHptUFVzeXBDOHlRcEhadWUtclZwdXpzUEN5VWxxNkRkMXBnRDJzc1RYUVBxMFlTU0kxUzNscUVoV2o4ZVBSUnhCVWl0R1VJY0MxZ0tZYnNHd28yU0pRSFRJU1p6bFpzZ0lvbE90SWR1RVNjMTk3Rll2NTgzVkJlTnhQcmFSMEoyTm51Q1ZIRktOblg4UzRIU2hhOEE?oc=5",
    "source": "www.mojkraj.hr",
    "src": [
-    "27b66a8a"
+    "27b66a8a",
+    "c27f601d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -316,9 +409,11 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
    "source": "BleepingComputer",
    "src": [
+    "35db07bd",
+    "93b2fea5",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -365,9 +460,10 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTlVZS2lJQVlBZURwb1hmUDFrZHc1RXdCQ3lLZFVKMC1ueWc2ekpUdUdLZlBYWXc2VGQ2d1NQd1JyUXZGQU9PM2Vid1ZZSGRvTl9Nald4bk9pcTY0cC1JZVpoTlB0VHhpZk9KLXJKZWpBaDF1VFNOS1NwYk12c3J2VllZSVhSeG1SMnR4VlRQTUFKVnhnejcxSVZPNlA0Rlc2Q1FyWS02T3lHdV9oLU1palpRRWRUdVpWZ04zNkk2Wm5lSloxVGhHU253M3pvMlJKNWRQUGpNZ0xWYUJIWGpPMF95VdIB6AFBVV95cUxPSjQxSDBfUXlCc0ZyMUVvci1sQUJseFBrWFpTaUd4aURUZlczZkMwTHZwRWg2RHNHelRwOUs2RW5XbWpQb0hvcVJoUFNIaDdyU2FMb3pxeVVtalBkSEVTZU5Ta2F4NHpWS2FHdThSdHJYekpfVTRGaml3ckpOdzFKZWV5WU1RQjhDNTB3UERPVGJiNlpqRVYzRUNJcVlJTzdaWTB1S3dvX3VBYmtaOFRKM0JEbXJzQkpoTVhfMWdfOFBCQWNmVXl3eE1mOExpa0s5Y3kxeElFNHpMQXc0cE41dkJfV2tobm9W?oc=5",
    "source": "The Economic Times",
    "src": [
-    "2a216d93"
+    "2a216d93",
+    "40499e19"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -389,9 +485,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXJrSGxWSmVTWkEwNGpDZVZCcnBtZXhTLUp0RG5SbjU0dGRYNkREOE5mMjQ4THRiaVRHRjh3eEt0YTdvRUZMWWpGQVdBTEQ5ZGRvN2FnZ0ZKdWZwWk9xSFZQcHYwWXZ1cHl3RDEzQXNyalQwWEdVUmQ4a2sxcF9PdFVNSHZRVThhZzBobEJqVFVleW1vM1BhTVpMUl8tN1RkNjRpY2dSdm1GUQ?oc=5",
    "source": "French Breaches",
    "src": [
+    "40499e19",
     "684e6296"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -401,9 +498,35 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3p4dDhaa3ViaENZMi1UYmRTSF9WdGtPbkM4Y1dqc3BranRpT1hyUFhoZlA4dDRPNDRacG5DT294QVVXMWl6Ukp5T2FUQmVScTFVUjJFdE4wd3drUUpaVmlpcVl0dzhDZ2VNM3pqbUxDN2tBdVFGS2MyR0VaMURpaFFFd3BXOFhWSHI0SkxUQVM4cmpNaVdtbFAtc2R0THJiWjZORUt4dmtDYXNyOWY1UnlQX2lVS0k0NXc?oc=5",
    "source": "Anadolu Ajansı",
    "src": [
+    "93b2fea5",
     "a000c5b2"
    ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "France",
+   "date": "2026-12-24",
+   "title": "France confirms cyberattack hit police databases, says no ransom demand received",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXpyS0hDRmcxc1FsOUJFWUFXeUxvNHIyWm1ZVHBVVjBCV0s1bDcxQVczejFrVUpuWEZBMS1VWUJ0YURRSXZlbHlYbENITDFINklDVVZXOGZHQVc0c25XVkkzQTZxWTVSSzhwOWVoSzFkVllKNFNqX2VyNzFhNkZ1dmFqenNrQ0dKZXRyVGFDMmVkLTV0a2FrTU15NGFqREJxRHVr?oc=5",
+   "source": "CEO Economy",
+   "src": [
+    "7d10f35d"
+   ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fearing",
+   "date": "2026-12-24",
+   "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU9WWE1GR1ZyZDBrVTEzdFVjbmFvSmFHN1dYUGVnc0szNWhzQUdCNno5TXFLY0Itc0VLa1VqZklMaG1ZaXZtbkNITXJURDNYazVBc2d5ZkdJcmZBV3JjY3NZTFRmZWMzTGY2bjc3bVlxMjBMdmRoUzRnNjFFZ0E1am5JUm9tRGZ0UGZsWmJqbU1iN2ZteHpFUllFckFGZ3g3YkFtY0tvUHdZc0h1UnlRVmd0Y1pFcVJmUVpoaUYzSQ?oc=5",
+   "source": "SILive.com",
+   "src": [
+    "269c144a",
+    "f42343e8"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -413,9 +536,10 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkt2TmU4ODZKRmxZdGlTbjYxXzZUVzluLUx0VXdNcTN6UjdrbHJqeXg3MTV5QllBNVBjajRsNTB0dDdzS3JyRy1MWV9CNGZZdi1VWXpCOThpeVROMFRQbGRFT3BycXdwZ0xycWF5UHcwYzJJbEVZMHBUbHo4R2xacUpSblg1TzNNYWpNSTVpTmp6a0k0cFNZbGowY3lFbUxEdlUyVy1ZWXpxRUYxVXJOQ084RXczUEZmNXVHRzhhb0RUY2lHRVRn?oc=5",
    "source": "Teneriffa News",
    "src": [
+    "7d10f35d",
     "e49e0fca"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -455,6 +579,18 @@
   },
   {
    "type": "breach",
+   "org": "CSB Bank",
+   "date": "2026-12-24",
+   "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTUhqb3VxSE5wTTJETVpYTWY5dEpOWENEaVd4dlkycUt6MFI5bWQ1bHJ0UklPRk9PVDhxU1AzWThidTJmUDAxYmNvM3NVRnlSMDY3c0Y3bzhMS3FQSlI5dzVVTXjSAWpBVV95cUxNWF9fcUFKX0VjYnpYMURlR1JzOHR4NXBMSWdWU1E5MC1nUkVhYlc5dVJCdGk3SHFaenppbTBzZGZCUlFGU1pCLXhORUF1UzhIMG1NbldrMzJuVjltZXUtbDRjUXR5Sm1jUDN3?oc=5",
+   "source": "CyberSecurityNews",
+   "src": [
+    "0a926715"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Coop",
    "date": "2026-12-24",
    "title": "Coop warns 1 million shoppers after Yotpo data breach",
@@ -462,6 +598,18 @@
    "source": "Hacked.com",
    "src": [
     "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Basware",
+   "date": "2026-12-24",
+   "title": "Basware cyber incident: potential consequences for suppliers",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGVCY096MXltVGR2UXJxTDdFVEZXMXRGV0RwT3VWNlZfQlMzclBpOV9rWEtndWJXS1FEbG85clFTQ21fU1dhVEhKZTh6bHFEZGZMS3JMcWRYTWRVWkVRTGNaYWZVM05NcXQtMGFXUV9vOExZSk9KZHdfOXZVNHdMVUVoeHFKREdTeWo2ZmJkUnlYX21iNEQyN1VuQkdlMW5O?oc=5",
+   "source": "TU Delft",
+   "src": [
+    "ce76c3a9"
    ],
    "sources": 1
   },
@@ -840,9 +988,10 @@
     "8e9ce447",
     "a02c8902",
     "b50759d7",
-    "c00805e5"
+    "c00805e5",
+    "db1b5e77"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1216,10 +1365,11 @@
    "source": "Insurance Journal",
    "src": [
     "c27f601d",
+    "ccb132e6",
     "e1febdc3",
     "fcec56b6"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1480,10 +1630,11 @@
     "a2573de1",
     "aadcce71",
     "c27f601d",
+    "c5c367ec",
     "dc060432",
     "f20382f3"
    ],
-   "sources": 12,
+   "sources": 13,
    "aliases": [
     "postal service",
     "usps"
@@ -1683,9 +1834,10 @@
     "7489a41c",
     "7c51db41",
     "97def7f8",
-    "d9846e8e"
+    "d9846e8e",
+    "fcec56b6"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1774,10 +1926,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -2042,6 +2194,19 @@
   },
   {
    "type": "breach",
+   "org": "CCIJP",
+   "date": "2026-12-21",
+   "title": "Added to Have I Been Pwned: 84,944 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#CCIJP",
+   "source": "Have I Been Pwned",
+   "records": 84944,
+   "src": [
+    "437b8e6b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Carnegie Mellon University Suspected AI",
    "date": "2026-12-21",
    "title": "Carnegie Mellon University Suspected AI Cyberattack Update",
@@ -2160,6 +2325,7 @@
    "source": "grafa.com",
    "src": [
     "25c91b18",
+    "66c7d2b0",
     "778dad0f",
     "7b0c4959",
     "c27f601d",
@@ -2168,7 +2334,7 @@
     "ed8490da",
     "ffa74bb5"
    ],
-   "sources": 8
+   "sources": 9
   },
   {
    "type": "outage",
@@ -5228,10 +5394,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -5269,10 +5435,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8432,10 +8598,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
