@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-25T06:59:24+00:00",
+ "updated": "2026-12-25T19:01:41+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 22
+   "count": 35
   },
   {
    "name": "Google News: data breaches",
-   "state": "ok",
-   "count": 34
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "name": "The Verge",
@@ -89,6 +89,45 @@
   }
  ],
  "events": [
+  {
+   "type": "outage",
+   "org": "Visa",
+   "date": "2026-12-25",
+   "title": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQxR0Zuc0ZlYXVhSURMRlNieGhVTWRFNVQyOVMyanM1Z1RzY25halhZdmFHLWRtTW5icjgxZGxkRElEYWNITV9MaHZyYWtzdF9uenlVb0JDUHE1ZGtoa1Q2RS10SHR5UTRZb1Y5RWNJLXR2MmUwT1prZzdxUlM2eGoyNXJaTnQxNy0xSkxGTGtkbXFURzlVY1NaelhsR0xEdTVLZkdUcTl6Mk5pWTRrY3ROYlZmZDJqTGh3MDlkaFVwUQ?oc=5",
+   "source": "24/7 Wall St.",
+   "src": [
+    "12d7d60d",
+    "220a89d5"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "USA Rare Earth Stock",
+   "date": "2026-12-25",
+   "title": "USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWI3NTNUVVZEUEdSQzNvYXB3UkYzcFVTNEJaSVhXWXhZQ050bmpMbV9COWFRMkMtMENhNmd0MHcwUk5BZ2tsek44Uk9RQzlpaVgzUlZyTlA4UGd1T0psQm9nMW1jZ2R4VkJ2eW1qbHItQzA0Y0RsNzlfZnhJRWMzTWZsbk9FSTZs?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "220a89d5",
+    "61c1a187",
+    "9fda6320"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "South Korea",
+   "date": "2026-12-25",
+   "title": "South Korea investigates suspected AI-assisted cyberattack that may have exposed 860,000 travellers’ data",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02SnJwMjNHVlJRMl9WbGllV3cwZUpENDVTWGQzUTBjaWp1dHo3bU1OUTkzVVYya2pPQmEw?oc=5",
+   "source": "Howl.link",
+   "src": [
+    "107e5464"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "SBI Life Flags Suspected",
@@ -126,6 +165,34 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "CoreWeave",
+   "date": "2026-12-25",
+   "title": "CoreWeave Is Down Over 20% in 2026. Is It a Buy for 2027 or a Value Trap?",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUVWY19ZQVNpRXNiUzZEZTByUFlaNktPTl8tTS1CblZ4cmY2MEIwRTlpRU9ub1FrU0VIWDl0aU0xZG04WTBCMnprczVidTVCM1QzVEtzMWZpYnA4NndMRmdfSzhMaXNFMENleU43ZGFrUEJfRUNGeDRhdDVwSVBwUzBMYktiZWNUMEtZajcycENDZFlYWFdNaDUzWUFaZHc5RjFsblRkX0tiRm9VTURGQXZkdw?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "outage",
+   "org": "Bitcoin",
+   "date": "2026-12-25",
+   "title": "Bitcoin Is Down for 2026. Is It a Buy for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN29VOVJWQ05tVEh4Y0xPVklhX0FQeFF3TTVEQWgyMGdJUElNZ3FQaXJxS2s2NGloWlR2WVBqWFFDVGVNRGZiUERmVzJ0SHU4VWZHUTc4dVUxUTBDcEhJWlFjTGE3SHJpdkFVazNybWNGNmo1LWJMWFNNWXVlVVNUUHczVE1MTk50SVZ6a0IwVjZEZw?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "61c1a187",
+    "9fda6320"
+   ],
+   "sources": 3
+  },
+  {
    "type": "breach",
    "org": "Before Orlando Health",
    "date": "2026-12-25",
@@ -150,6 +217,7 @@
     "206f7ef5",
     "26221170",
     "2a216d93",
+    "68ea2c7e",
     "87afe163",
     "b5a71e3a",
     "bd30efe9",
@@ -157,7 +225,7 @@
     "d4d61f24",
     "e71d427a"
    ],
-   "sources": 11
+   "sources": 12
   },
   {
    "type": "breach",
@@ -1889,11 +1957,12 @@
     "845a760f",
     "97def7f8",
     "992d583c",
+    "c69e8eea",
     "d9846e8e",
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 10
+   "sources": 11
   },
   {
    "type": "breach",
@@ -1984,8 +2053,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -2146,10 +2215,11 @@
    "source": "The Economic Times",
    "src": [
     "2a216d93",
+    "2dd83c24",
     "b60ee8f0",
     "b9bd9dde"
    ],
-   "sources": 3,
+   "sources": 4,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -5452,8 +5522,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -5493,8 +5563,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8656,8 +8726,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
