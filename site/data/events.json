@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-24T23:15:28+00:00",
+ "updated": "2026-12-25T06:59:24+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 31
+   "count": 22
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 43
+   "count": 34
   },
   {
    "name": "The Verge",
@@ -89,6 +89,54 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "SBI Life Flags Suspected",
+   "date": "2026-12-25",
+   "title": "SBI Life Flags Suspected Cyberattack On Internet-Facing Application, Says Customer Services Continue Normally",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZzczNUdOeWZEZnY3NFkwWGRfd2tIbktaeElOQkszVkVPYmN5RW81eXY0NTViNFE4eGVPb0RkaHlzRzJvWERuTG1ENDRMM2c0VmxtQmZjMkVoOTVQM2FrTHpjZ3FPUk5kN0k5eUpiZDJpWTUyaWNQekg4d0Z5Z3ZYT09xcWRYejN4U2Foc3IxY2JWdTFlYmJkWHBYMENFcWpvOVdsUEtKTUVTWVBWRVZ0dXFMRnVwVkxYTm1vdnF4Y1VBVkFKQ0RDaUtaYXNJc3l4c1lNZy1od0pSdkVETDAwN3gxY291MkVy0gHwAUFVX3lxTE9MZTZucUNKbTZHN2VlUlZ3Qnc3bEJQUl85aXROMnlTbXNOdjZTamU3a3QyVFYwdndVVV9EREVDbHlQSHFCMUNSNXdiMXNmRGw0QkJoX1FMNVFnTko2cl9uQUlhc2p0RlhYMzU1WjNiVHphQkZkSndtdUlLSTZMbXJoWG9DWEx3M1ViQWVLVjZlRmswdnQ5SERiVWFzNzl2NDE1eXFfNjB0eGptUldNVE41QVdoUlEtT29kd0o1UnBDSFJZWlNxUkQ2SUI2WFAzVXM4VlV0QlA4b1RSN195RVhVcXVQT1VzYmNyeFg4SXFkcQ?oc=5",
+   "source": "NDTV Profit",
+   "src": [
+    "a3e45d84"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Pezeshkian Rejects French",
+   "date": "2026-12-25",
+   "title": "Pezeshkian Rejects French Cyberattack Accusations In Call With Macron: how 24 outlets framed it",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQV9Bc1JLUDk3dzZEckZJN08yX3A4YmVZQ2IzcldZTVVwV2xVOUhJblpmbVJpMVVYazB6UTZkUk0ydG9RckVYNzhOa1JwMTlTczljX0h3cTBIY1M3eU54d2lFTHRxaUNLLWxSbjNDS2h1RXVkSjZSZm5vSFJaYnlKaEE2T3BSQnk5STFhZEk0X2s0WE1ILVVBTUxkSUN4ZVNocnBCR0kwSVRQQk5CWWF1YVp4cGNsZ1QzOWxEc2lzeWJrNHZaRnRUcmVFX0N2Ukw3cFhtaEJ6S0lfRnM?oc=5",
+   "source": "NewsCord",
+   "src": [
+    "2669463f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Korea Customs Service",
+   "date": "2026-12-25",
+   "title": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KdG9QOVQzQ1FHNlBabnNFOEhWcHFoVUJhWUJDZ1RZY2d0NjExRHV0RmctdjJjeTNFT3JDOTZuTlJJdV91SVg0LTNtcHpKUFM3OFYzbnZ4Zw?oc=5",
+   "source": "The Korea Herald",
+   "src": [
+    "48307dc3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Before Orlando Health",
+   "date": "2026-12-25",
+   "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1Q0WGhEZzB2czNEczE3cW8zRm5LZXZWVDZFTFJzSmlnOXZlZ2ZMb2hoMTJJTzlhZkhPQXE0dkVONk5STkxBX3NDWkJZTUJSVjFDd1ZSaG9ZbnNteXU1ZjZkeEFveE92aFNhWkJqMEt6ZzNKc2dJUmlVdVF6WVBWQW5zcGRjM0s0dDNMOVNkOWFKT1A4RnkwVU1CNU9MY0E1dmR1VC0wRUlZNTRqZ1VKaGNnbUdFM1BMdE9IYVE4aEhGWW9WODRRNjZycGFKUVA3?oc=5",
+   "source": "WKMG",
+   "src": [
+    "992d583c"
+   ],
+   "sources": 1
+  },
   {
    "type": "outage",
    "org": "Yahoo Mail",
@@ -347,9 +395,10 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkFfMllrWkRmQzdrRFBvUW9RZ2VIMlRBT0ZxWGlZSVc1SFd6VHRoN2txTlhmTWhKWnBlaTVHYUdUTW00SHlkWnNmUUhSd2lXMG9iRmdkZU9Jb2pHZGVpR3ZLOVlxaWhEalNlUWoxbVkxbHJ6NWpPUE90dlFMTllha0xnYjYteUc0Y0RSWGNfWDVCYklqNEdwUWdJbm1TN3RDQW5ZY0gwVlV0S091RU1FdjdqUURRUy16R1FUakxhSTYwblFVM01xc19xQkk1NGdjVVRPMQ?oc=5",
    "source": "WLTX",
    "src": [
-    "54b02c18"
+    "54b02c18",
+    "f42343e8"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -409,11 +458,12 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
    "source": "BleepingComputer",
    "src": [
+    "206f7ef5",
     "35db07bd",
     "93b2fea5",
     "dc060432"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -537,9 +587,10 @@
    "source": "Teneriffa News",
    "src": [
     "7d10f35d",
+    "c5b46132",
     "e49e0fca"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1364,12 +1415,13 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYmpGT2w2VWdRZTNWWVU3eE5jcG5fNkFwQkhrLTZpZWE4Q2dUZXNYbVhtUjFKVUpIa3MwNmYtbzNRc0tSSDM2eHJrUXBYeEFyMzVwNXNrNnQ1WDNPUHViT3M5ZFBGaWlRcmRJUVdmcHF4LWJuaG9r?oc=5",
    "source": "Insurance Journal",
    "src": [
+    "30aec36b",
     "c27f601d",
     "ccb132e6",
     "e1febdc3",
     "fcec56b6"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1830,14 +1882,18 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFmbmhWSFA0Z1UwXzN4ekJmVXBCdE5FMWFISDZBY1AzTVczVmhSbnV2SkVnRHo0YjJnQi1ScHVCMmFWTlp0R3dPVUZTOG5YeWhJVERsME1XdUZwTXJ2SjdtaFNtUGtVUzI4QlAxc1NXTEJNNm1vNDJJdUdkeVY2R3kzVWV2bk1JUUhqWDJlajVwNGR2WWxkQk5VSTB1OEl6Qi1yTURZVQ?oc=5",
    "source": "WBMA",
    "src": [
+    "3250a8c9",
     "645acc58",
     "7489a41c",
     "7c51db41",
+    "845a760f",
     "97def7f8",
+    "992d583c",
     "d9846e8e",
+    "f42343e8",
     "fcec56b6"
    ],
-   "sources": 6
+   "sources": 10
   },
   {
    "type": "breach",
@@ -1926,10 +1982,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -5394,10 +5450,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -5435,10 +5491,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8598,10 +8654,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
