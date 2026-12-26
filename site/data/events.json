@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-25T19:01:41+00:00",
+ "updated": "2026-12-26T06:41:25+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -54,8 +54,8 @@
   },
   {
    "name": "Google News: data breaches",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 429: Too Many Requests"
+   "state": "ok",
+   "count": 41
   },
   {
    "name": "The Verge",
@@ -90,6 +90,42 @@
  ],
  "events": [
   {
+   "type": "breach",
+   "org": "Zurich Life Japan",
+   "date": "2026-12-26",
+   "title": "Zurich Life Japan Data Breach: 1.5M Records at Risk",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTFJBcUptYmRhbzdvbjFGYnE2bG9mTlBkQ3BlRzFTdWw1b1lTZGJ1MWpsMGJ5MW5PdEZia0JuWU1UMW9CeUlsd2tQbnQybzJpdy16OXlRR19GeENmdkV0U25FVDJJam1fMjZFRDF6WjlZRGQ3QU9aVV91VHotTEVCV2hUOGo?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NRB Bank",
+   "date": "2026-12-26",
+   "title": "NRB Bank recovers Tk19cr of Tk21cr stolen in cyberattack, refunds customers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS29lYlNEaU1XbGx3djJVQjBzQ29mT1ZKRG5HbTE1U0VFRzNfbFZEU0JGbjFGS3J0dE9EXzNEX3Jjd1dyOHlDRk1sY1hVUXQ0LVFTaFRfYkEycUFiY0ZnOV9xNWRwcThENlJsZWRPNjVmOVNaQjU5d0N1U2dnRlRDY0NEWVJnTjBRMWVQVy1LY1FINWJ4d1pfaGtHVmxmU1otVGJiem5aQUlNRk9BSm9RY2pjWTVwT1k?oc=5",
+   "source": "The Business Standard",
+   "src": [
+    "28eedad9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Naver Cloud",
+   "date": "2026-12-26",
+   "title": "Naver Cloud reports data breach in public-sector service",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORHFtWkZFaTR0Sl9WNHpMMXlIRHlMN2FibzhSdTRJVmljTENvRTR0S0tiaW0wbHE2ZzhQblQ2dHJ2Z2VMTThzMUdJSlZ2NlFuX0NhcDBGbzJuT2M?oc=5",
+   "source": "Aju Press",
+   "src": [
+    "d74bb52f"
+   ],
+   "sources": 1
+  },
+  {
    "type": "outage",
    "org": "Visa",
    "date": "2026-12-25",
@@ -118,13 +154,62 @@
   },
   {
    "type": "breach",
+   "org": "U.S",
+   "date": "2026-12-25",
+   "title": "U.S. Cyberattack Disrupts Rent and Utility Payments at Christmas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU5MNXlTSUt0TG5Sbm4zeVVkNzgzdTBlbmF0YUZidWJQdzEtcm9uVjBDSHhmTGlVWHNyWjVvU3RGdFRjQ3o0Y0U2eEQ0WjFNdm1QQm5jMmpDSTF3cTZXaUpJWF9maUhTZldFOGY4V0pvS2c3ZHhKNlhlMEYwdXM2WVVHaUtNVHRQak9pZENpY3MwY1ZENS15ZHFXRnNSbTVIMHpGWHlHbVhWY1Uwbk1sQQ?oc=5",
+   "source": "La Voce di New York",
+   "src": [
+    "58d4a661"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Surplus Line Association of California",
+   "date": "2026-12-25",
+   "title": "Surplus Line Association of California data breach · Jul 13, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVFjYkYzWjNUbWhaMHZyRFNSUm5jUmJtTzhxQmZuOFR3RVdGa3FFa0NZanNzTG8wajVST2hTbDVEbzdFeGpLSmNoSVEtd2F3VEVud3NJaEFFUUMwSENSel90Q3pWNGVTVDFoQXNtM3R3OFdCeDJCbXdHWUpyOXBUUGVtRU9PRkdo?oc=5",
+   "source": "Hacked.com",
+   "src": [
+    "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Supré",
+   "date": "2026-12-25",
+   "title": "Supré data breach exposes credit card details of 32,462 online shoppers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "South Korea",
    "date": "2026-12-25",
    "title": "South Korea investigates suspected AI-assisted cyberattack that may have exposed 860,000 travellers’ data",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02SnJwMjNHVlJRMl9WbGllV3cwZUpENDVTWGQzUTBjaWp1dHo3bU1OUTkzVVYya2pPQmEw?oc=5",
    "source": "Howl.link",
    "src": [
-    "107e5464"
+    "107e5464",
+    "613d6cb8"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Singapore Health",
+   "date": "2026-12-25",
+   "title": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGJDdTQ0cF9XSGE2N19KMzdBQzlaQVJBeHpvako5ejNRRld4MDIxaUJvTVdhWHNUQy1IUTJJTkNVX0M2RE92OGhuS0RDMi1lbXdDM2hxU0tKTEdpUWgtdXRLNDhrZDlOLTBPVExCZnFTaktHWFUxdDMtOUtfejZlWTVJcXVMR0lteHMtZ1YtbGxaUDQtbmRuLWY5MkFTdmQzeVNHd09qNWMzVzh4QXVVaHozNXRqdmsydlBSNWVOZkhmc05mX3Fj?oc=5",
+   "source": "Tech Times",
+   "src": [
+    "7c97100c"
    ],
    "sources": 1
   },
@@ -154,6 +239,19 @@
   },
   {
    "type": "breach",
+   "org": "Nexi",
+   "date": "2026-12-25",
+   "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0lESzNpbHQ5bndDeGgxYi1IdWNNVFp3em0wU2xUUl93dG5RaFJtWmhkcFNJYmRVRDdZYkkyWlNkcnFyY3Z2cWFzMm52TE5iNDRxTHBuaWpyOHlkTnBSUjlvbVZLaHd2c3E1Y0N6dEdiWlZiMHg0NmRMWG53aHZYT01GZzh1QXZMbzJoeFZOSFl6SDRqX1AzRnpUbEYzWTQ2X2l4Z0owZnRDLUd0ejcwQjh3YWNlYUozeHhaOElTTdIBxAFBVV95cUxQSmIxWXptZzN6UzZUS08tc2N0cWF5RlphOUJOdVhaQ1hvTGpkT3F2OWREMWEwTWhLWHl4aEVmY1BrdGJZcy1zRWRVMl9fTE5Od0hTdml4ZjhIbVpsRF8tUml3bTVUSGpVYjVZM3VWd1FwRm1fNmhOakdqSEJjdnZiUGpQczVnRF9Fb3Z1NDRETk13aEUxQjE0b0ZqaFVKWU42MGZBbVlubEo4RDBWaTlFcUxpNlUzdlZTU1R6YW9GbUxNZS1v?oc=5",
+   "source": "Security Affairs",
+   "src": [
+    "93b2fea5",
+    "f6a52945"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Korea Customs Service",
    "date": "2026-12-25",
    "title": "Korea Customs Service says cyberattack may have exposed 860,000 users' data",
@@ -161,6 +259,78 @@
    "source": "The Korea Herald",
    "src": [
     "48307dc3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "KFC",
+   "date": "2026-12-25",
+   "title": "KFC cyberattack: data of 17.45 million Japanese customers at risk",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMXlENFpZOXNLVXM5M0hVMjZOMUVITHdPRFVYNlp1M09RdWZGUXgzN2dOamdSSENFbU84UUVWdUFPNWJoRHR2WFZEcXpBWGJ4S0c5MzZlWERxYkJiMU02M2kyZTZUUjZ4X21ZWGZhbDd4U19ScWpUbEItT1F6SXIxbWxYa29DanQwUEtwcWZPNU8?oc=5",
+   "source": "FrenchBreaches",
+   "src": [
+    "72f7f1d4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Japan",
+   "date": "2026-12-25",
+   "title": "Japan says data of 300,000 people exposed after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkljQVpicVplSS02QmpnV0dDRWV2MUZVTXZ3TXZwTHhqNHlVUnRzSXJhbTYtRjh5Q2loYmYySC1ab2Y1TWFiSU50V3lEUHV5Sl9NOHRvZEZ3UzZXSU9wazNuQnBidWtGai1Rb3k1TVYweWI2TEZKSm01bW1WazY0U1B2SnpLSng5Tm9QOEstU0hkWTMzd0E?oc=5",
+   "source": "CNA",
+   "src": [
+    "2a439fe6"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "India's Banks Under",
+   "date": "2026-12-25",
+   "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRl9KbktZZlcxeEVLSTZSRkxPOHpzcEYxTURMc08wS0xZTWlpcG5QUHg0NnprQUxWYlpHeHdiOUtzVWtCdXRIQmRobzZzalJQa3hxNkZ6UzhHM3V0SF9mMTRZZzlpVjRfS2lkYWRmTERkbHpSQXZtanA1MUQ2VDY0MnlvRVNkdFp1NE5FcHJTcDZMNExFM1JNVkZTLWZERzNRUFFXWHpNeGF0Ry1jX2lZMdIBuAFBVV95cUxONUhRWUYweXFTaG9vbGVyOWJLWGNGVVZXS1lLRGpVWXlJWlpqaEkyLXZ3N3RBVWZQSFl2a0JwQXllWFpRWUliRU15bjVFVEdSUTJOQmwtUE5XeFRwMnZOWDVKU2hrS3Y4UFFpeXFSTTNJelFOS2ZWVWdIQzZDWXQ2cFhEc2c3dFlEakIxdUtxTmVpUUR3VWJnMWw3d1MzMW1KUWVVUHRFaEJ4ZGFHZ3FIaVY0TzMtX04x?oc=5",
+   "source": "NDTV",
+   "src": [
+    "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Iberia",
+   "date": "2026-12-25",
+   "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5",
+   "source": "Euronews.com",
+   "src": [
+    "b4120823"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Garanti Finansal Kiralama A.Ş",
+   "date": "2026-12-25",
+   "title": "Garanti Finansal Kiralama A.Ş. data breach · Mar 4, 2026",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOTNaYmVqYkY1UTVyeEt1dTJrdkgyU0VUODdXTFF3ZGcwX3lNQ1ptXy1LRk9VVWFxQ0JZeVhFcEtTcGJwbG5peFd2cmpsMFFJRnBmNDZGcTNYSjI3N1RMY05IS0dhU3ZCTU9mTS1tcWcxZU03VVdNalFoMENUcWVEUQ?oc=5",
+   "source": "Hacked.com",
+   "src": [
+    "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fujicco",
+   "date": "2026-12-25",
+   "title": "Fujicco Breach Exposes 2.43 Million Mail-Order Records",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odk9tQzREOWNVdTNSUWtsV3dfMTV0cHprVEo0WksxeUxicnRPZUZFRTViMFlidTdfTkIxR3ktb05sVWhvNnRWT0c0bl9iVUQya1ZzMnpFNGYzbF8x?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
    ],
    "sources": 1
   },
@@ -191,18 +361,6 @@
     "9fda6320"
    ],
    "sources": 3
-  },
-  {
-   "type": "breach",
-   "org": "Before Orlando Health",
-   "date": "2026-12-25",
-   "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1Q0WGhEZzB2czNEczE3cW8zRm5LZXZWVDZFTFJzSmlnOXZlZ2ZMb2hoMTJJTzlhZkhPQXE0dkVONk5STkxBX3NDWkJZTUJSVjFDd1ZSaG9ZbnNteXU1ZjZkeEFveE92aFNhWkJqMEt6ZzNKc2dJUmlVdVF6WVBWQW5zcGRjM0s0dDNMOVNkOWFKT1A4RnkwVU1CNU9MY0E1dmR1VC0wRUlZNTRqZ1VKaGNnbUdFM1BMdE9IYVE4aEhGWW9WODRRNjZycGFKUVA3?oc=5",
-   "source": "WKMG",
-   "src": [
-    "992d583c"
-   ],
-   "sources": 1
   },
   {
    "type": "outage",
@@ -426,9 +584,10 @@
     "0de62a0e",
     "2b920f36",
     "70413653",
+    "9b70eddd",
     "f5fdb0ae"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -451,9 +610,10 @@
    "source": "shattered.io",
    "src": [
     "206f7ef5",
-    "aadcce71"
+    "aadcce71",
+    "c27f601d"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -526,12 +686,14 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWlltUTJEdzVMSVRNeUphbzlkWHE4RkZKSmxTUkh4ZWxfSXBmeTJiSmplSjRQcnQ0ZmNQaFdHS2FHOUR3eDQ5b25XLU8tVUJDZnN0N0xKWEJIMXdWRG9yTkJaVEhhSzZlSnFROTZGM1ZTS1VjS0N0TkRWZVBnSmJORkZiT1Y2UlU1ZWZfSW1QUEJyamVuT3c5dkpYU2JZUWhjQUF6RzNoVU1KSTZQZkh5VVJrTG15ZnJq?oc=5",
    "source": "BleepingComputer",
    "src": [
+    "0daede0e",
     "206f7ef5",
     "35db07bd",
     "93b2fea5",
+    "c27f601d",
     "dc060432"
    ],
-   "sources": 4
+   "sources": 6
   },
   {
    "type": "breach",
@@ -704,9 +866,10 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KTUhqb3VxSE5wTTJETVpYTWY5dEpOWENEaVd4dlkycUt6MFI5bWQ1bHJ0UklPRk9PVDhxU1AzWThidTJmUDAxYmNvM3NVRnlSMDY3c0Y3bzhMS3FQSlI5dzVVTXjSAWpBVV95cUxNWF9fcUFKX0VjYnpYMURlR1JzOHR4NXBMSWdWU1E5MC1nUkVhYlc5dVJCdGk3SHFaenppbTBzZGZCUlFGU1pCLXhORUF1UzhIMG1NbldrMzJuVjltZXUtbDRjUXR5Sm1jUDN3?oc=5",
    "source": "CyberSecurityNews",
    "src": [
-    "0a926715"
+    "0a926715",
+    "87d91635"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -717,6 +880,18 @@
    "source": "Hacked.com",
    "src": [
     "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Before Orlando Health",
+   "date": "2026-12-24",
+   "title": "Before Orlando Health cyberattack, extortion group executed data breach, lawsuit says",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZG9GMF9PUU04T3ZYVHJ1ZGQxRjh6cXNVVHh5dHNGLWNRbThJWGxPdkRBZGZoeXEwN2lyTUdZWVVOcGc0Vm9Pbk0yZGlMZnB5ZjFFWV82SmRCejk4b2FwTVFaYURWV2hPMVRBVHB3Mjlibk81OG5jUHkyZjl1RjBPVUZDUUNwT0hjenRobi1ZSWlMaEhld0h3S05rcF83X1E2SVJUV2ZaSzV0OC16MVcwWFIwOWk2YzFDamFfR0w3cmtQTFhlaHJMY0lkS2RodDNP?oc=5",
+   "source": "WKMG",
+   "src": [
+    "992d583c"
    ],
    "sources": 1
   },
@@ -1134,11 +1309,12 @@
    "src": [
     "38a56e37",
     "ba242807",
+    "c27f601d",
     "cff1bd81",
     "dc060432",
     "fb772310"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1484,12 +1660,13 @@
    "source": "Insurance Journal",
    "src": [
     "30aec36b",
+    "949c7636",
     "c27f601d",
     "ccb132e6",
     "e1febdc3",
     "fcec56b6"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1743,6 +1920,7 @@
     "03cbcb57",
     "04964caa",
     "1f262265",
+    "4471b978",
     "58e443a7",
     "72f7f1d4",
     "7d10f35d",
@@ -1754,7 +1932,7 @@
     "dc060432",
     "f20382f3"
    ],
-   "sources": 13,
+   "sources": 14,
    "aliases": [
     "postal service",
     "usps"
@@ -1950,6 +2128,7 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFmbmhWSFA0Z1UwXzN4ekJmVXBCdE5FMWFISDZBY1AzTVczVmhSbnV2SkVnRHo0YjJnQi1ScHVCMmFWTlp0R3dPVUZTOG5YeWhJVERsME1XdUZwTXJ2SjdtaFNtUGtVUzI4QlAxc1NXTEJNNm1vNDJJdUdkeVY2R3kzVWV2bk1JUUhqWDJlajVwNGR2WWxkQk5VSTB1OEl6Qi1yTURZVQ?oc=5",
    "source": "WBMA",
    "src": [
+    "0e8aef07",
     "3250a8c9",
     "645acc58",
     "7489a41c",
@@ -1957,12 +2136,14 @@
     "845a760f",
     "97def7f8",
     "992d583c",
+    "b782fcac",
+    "bb056929",
     "c69e8eea",
     "d9846e8e",
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 11
+   "sources": 14
   },
   {
    "type": "breach",
@@ -1972,13 +2153,14 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcElZQ2trSV90cDRHMXpoc1FmNGtlMHpYZDNoeXJWdGNZVlo2eXVuTXM4ejlIYWRTWWlpbGVxaGQ0cHBPeXhNbG9jR2NHWHVwbTBrWmdSODNZYnNfNUdpT1RUblNLamlSVUVUTGJ1OHFqeExScGtzNHdDQWxpSTJRQ1AxbDBzNzBtUS00eUdGQk9TTmlHNnNVbzRnakQ5bHh3czRFdWtjajRESGVHLXJrakdlR3A?oc=5",
    "source": "KMTV 3 News Now Omaha",
    "src": [
+    "0450bcb1",
     "429cfd58",
     "a7285f17",
     "af07a0b7",
     "caf9a909",
     "e8ad95a2"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -2026,10 +2208,12 @@
    "source": "grafa.com",
    "src": [
     "25c91b18",
+    "3bb9446c",
     "951f7c3d",
+    "c27f601d",
     "dc060432"
    ],
-   "sources": 3,
+   "sources": 5,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -2051,10 +2235,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -2148,9 +2332,10 @@
    "src": [
     "03cbcb57",
     "74d1bcb9",
-    "a000c5b2"
+    "a000c5b2",
+    "c5b46132"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -5520,10 +5705,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -5561,10 +5746,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8724,10 +8909,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
