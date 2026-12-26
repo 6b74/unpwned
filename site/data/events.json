@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-26T06:41:25+00:00",
+ "updated": "2026-12-26T13:44:56+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,7 +50,7 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 35
+   "count": 29
   },
   {
    "name": "Google News: data breaches",
@@ -103,6 +103,18 @@
   },
   {
    "type": "breach",
+   "org": "Poland",
+   "date": "2026-12-26",
+   "title": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV01wLXhiSDFGM3dSQmNkLUtEVmZ2Nk40UWVyTklxMXVVWk5qM0VFZ1YxQ1lOQnJzOVRKdTdfR0FvRUZpeThHMzZtVHY2aUZvREJKRXBZaXNza19UTGZtUFpZSHZrMk4zQ1VBU0FqaGF4aHl3Y0ZRU2c1NjhTS2ZNMWZ5Wkprc0taS08tVklzWVU1M182VzBYSmthdXNuM0RzcXFRRTRZb3lKV2FaOGRXVXg5cVRSYllMdDRyR0phQQ?oc=5",
+   "source": "ClashReport",
+   "src": [
+    "cef40e24"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "NRB Bank",
    "date": "2026-12-26",
    "title": "NRB Bank recovers Tk19cr of Tk21cr stolen in cyberattack, refunds customers",
@@ -122,6 +134,66 @@
    "source": "Aju Press",
    "src": [
     "d74bb52f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Luxembourg Central Bank",
+   "date": "2026-12-26",
+   "title": "Luxembourg Central Bank hit by cyberattack at a provider, customer data exposed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNU9WSmtWcnJzRHBpV0RJNnowOFh4UnZJcHVIYUhVcVRxMXV0SFQ4dVlpTG5YcGtiR2E5WEJXbktmalh6Q2xZZEI0RkVSWkFTRUFYTnlNWXV4ZmVpbnlGUUxoZ2hrQ05YdWJ2eHF3Y1NWdTZ4T3hQYmN4ZlFEdTlUdlpHWjRaOVZsWHhlVzJoSDI1c0U?oc=5",
+   "source": "FrenchBreaches",
+   "src": [
+    "72f7f1d4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Japan's Sagawa Express",
+   "date": "2026-12-26",
+   "title": "Japan's Sagawa Express Data Breach Spreads: Zoff Says Customer Data May Have Leaked, Following Sharp and Tokyo Metropolitan Government",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZeTk5dW1JeXY5YXpvbEI3LWhDeHBRUzdXQTI5a1MwaWdNTVRWSHpsa2NpMFBqX1JaczRJNFh6bFAyOFVIZ3o1ZU15NkhreEJTcFdxWkVrNHN5dy1ReUVrakFaYTZlc0l6YVE1dGgzb1M3bzJNVUE?oc=5",
+   "source": "BigGo Finance",
+   "src": [
+    "f669fc3c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Gravelines",
+   "date": "2026-12-26",
+   "title": "Gravelines hacked: eight municipal services affected",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXNpQWJRb1JXVlgyN1RyYmk5a3c2eVJ0ampKdXEtel9GUTU0Yk52WU5zN1dtZnVIS2h4dWtuOWZ2MzhqOGVqVEQ3WnN3QUxJRkxVSGU4SXgtbE9MUWlZV1hUS3Z2bHJ3allwNE1aemY1YndxT2h4MnJfdFp2N1FzNFBZQUx6VjBjYVBXMkZMWWMwRWtac2VnRWhhTEd0TWJaTmh2ZjhvdjZfOFRT?oc=5",
+   "source": "FrenchBreaches",
+   "src": [
+    "72f7f1d4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Christmas Eve",
+   "date": "2026-12-26",
+   "title": "Polish parishes hit by bitcoin ransomware attack on Christmas Eve",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzhzMnl2US05MDhfRHpIMGs1Qll4d0ZpUjQyRXp3OFhpblNjR29KTkVnNzZ6TnU5MlZjUXBVU2lwQzNxNExBTFp4ZjhVVDh6T2tOU3MtM0Z4UWJhRkRDenpUbGozaXZzUF9Qc3M2RTZqMG9uY2FNNlNMOExDV0c4ZWQ4MUhWTU1UZlRtZnVseUtIdm9lSEZYRmRObjk0bTZJOWZ5N05B?oc=5",
+   "source": "TVP World",
+   "src": [
+    "ba8540f6"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bank of India",
+   "date": "2026-12-26",
+   "title": "Bank of India cyberattack scare: BOI warns of possible customer credential exposure, suspends digital transactions",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaHFhMk94R1ZVcjhQYjY3RkVka25rdFE2SXIzczhSbFhnOHFpbzJHR0sxeldyNElFSnN6NVhsUkFreG5MYjVIVE5PZlRaeWRkcEpBTDNKc3ZYRFdTcEFVTHJlVFFWa0RieDlOSnZ1eTJYcjdtdi1CdXk1NHQ0UlFMTW1XSHpOZ0xIYTBPWXlHclRUVDJveUZUamV3Z0JRSENPN1ZpdVM0M01pamtqVTFyb3hxUzRVYUs0NFEzWF9DWlVMQQ?oc=5",
+   "source": "Industry Odisha",
+   "src": [
+    "927184ab"
    ],
    "sources": 1
   },
@@ -184,9 +256,10 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5",
    "source": "Beinsure",
    "src": [
+    "aadcce71",
     "c27f601d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -197,9 +270,10 @@
    "source": "Howl.link",
    "src": [
     "107e5464",
+    "4c238aa0",
     "613d6cb8"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -246,9 +320,11 @@
    "source": "Security Affairs",
    "src": [
     "93b2fea5",
+    "b1166d62",
+    "b5c4e92e",
     "f6a52945"
    ],
-   "sources": 2
+   "sources": 4
   },
   {
    "type": "breach",
@@ -282,9 +358,10 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkljQVpicVplSS02QmpnV0dDRWV2MUZVTXZ3TXZwTHhqNHlVUnRzSXJhbTYtRjh5Q2loYmYySC1ab2Y1TWFiSU50V3lEUHV5Sl9NOHRvZEZ3UzZXSU9wazNuQnBidWtGai1Rb3k1TVYweWI2TEZKSm01bW1WazY0U1B2SnpLSng5Tm9QOEstU0hkWTMzd0E?oc=5",
    "source": "CNA",
    "src": [
-    "2a439fe6"
+    "2a439fe6",
+    "8a3270c2"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -330,9 +407,10 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odk9tQzREOWNVdTNSUWtsV3dfMTV0cHprVEo0WksxeUxicnRPZUZFRTViMFlidTdfTkIxR3ktb05sVWhvNnRWT0c0bl9iVUQya1ZzMnpFNGYzbF8x?oc=5",
    "source": "Gridinsoft",
    "src": [
-    "33dbf29b"
+    "33dbf29b",
+    "f9be5969"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "outage",
@@ -765,10 +843,11 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXJrSGxWSmVTWkEwNGpDZVZCcnBtZXhTLUp0RG5SbjU0dGRYNkREOE5mMjQ4THRiaVRHRjh3eEt0YTdvRUZMWWpGQVdBTEQ5ZGRvN2FnZ0ZKdWZwWk9xSFZQcHYwWXZ1cHl3RDEzQXNyalQwWEdVUmQ4a2sxcF9PdFVNSHZRVThhZzBobEJqVFVleW1vM1BhTVpMUl8tN1RkNjRpY2dSdm1GUQ?oc=5",
    "source": "French Breaches",
    "src": [
+    "0bed775d",
     "40499e19",
     "684e6296"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -928,9 +1007,10 @@
    "source": "Kiplinger",
    "src": [
     "1719b8dc",
-    "6f476010"
+    "6f476010",
+    "c5c367ec"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -2130,6 +2210,7 @@
    "src": [
     "0e8aef07",
     "3250a8c9",
+    "62ac7057",
     "645acc58",
     "7489a41c",
     "7c51db41",
@@ -2143,7 +2224,7 @@
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 14
+   "sources": 15
   },
   {
    "type": "breach",
@@ -2235,10 +2316,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -5705,10 +5786,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -5746,10 +5827,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8909,10 +8990,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
