@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-27T13:59:39+00:00",
+ "updated": "2026-12-27T22:39:56+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 177
+   "count": 179
   },
   {
    "name": "GitHub",
@@ -55,7 +55,7 @@
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 42
+   "count": 49
   },
   {
    "name": "The Verge",
@@ -99,7 +99,34 @@
    "src": [
     "412e287c",
     "aadcce71",
+    "ebe582c2",
     "f669fc3c"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "VodafoneThree",
+   "date": "2026-12-27",
+   "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2VRNDdGX3VYeDl6M3lEejU4TFZyZ3FhaHNrMnhfYThGakgzRU1HX2R5dVNLZ0dYM05pMF8yNzllNUpoUzE2NUlJYUo5NmFaLTlvWVpRM1VkdkJNQ0FmQ1BwRllhbC1SYzE1S3FweFd2VVc3RkZxTDNUUUhPUUJaejVGbHVfY1hlUUVEaDZ2ZWU?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "src": [
+    "b770f0fa"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vodafone UK",
+   "date": "2026-12-27",
+   "title": "Vodafone UK Data Breach: What a PIN Reset Notice Means",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80TkppMVloSzJJLUktWGlrWGhsZTRiV3hVOHZ4cUNTd2ozVzhhNTJ6Rms5VTN5Q1NWN09KSG9lcXB5OFFzVE9YaHM3djl5RFU3SmRzRlR0dzBWbHhCQkY5YUZvS0N6QmtuT3R5V3hyOA?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b",
+    "98d9a5e9",
+    "e4f0caad"
    ],
    "sources": 3
   },
@@ -111,7 +138,56 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmJ5Nk4wQUVtTE5xUlpnaEdPM2VXS1VMSFJwTjlTaHg5cGpUX05pdTItN0xoNlNVSFE0bFhLemw3LUxQa2YtSTJzdWRrXy1aN1hTTDFGLWx2UnkwZGFmdTFWNktKeFh6UkNJSlpCTTFzN0JNaTFpdkVQdG96dVdNVW13V2k0ai14N1o2aU45VEU2M2dPMWplV1N6YTlrME12WVExVFNDWmhPMkYyNmktVHpXRk1oR1dzeHZfa2J3?oc=5",
    "source": "The Times",
    "src": [
-    "2db62998"
+    "080f0edc",
+    "0bed775d",
+    "0c383608",
+    "0e146dd9",
+    "2669463f",
+    "28eb8c0e",
+    "2a8bf274",
+    "2db62998",
+    "35db07bd",
+    "42b20556",
+    "684e6296",
+    "68ea2c7e",
+    "6d8e42a2",
+    "7d10f35d",
+    "890525d8",
+    "8e867250",
+    "a000c5b2",
+    "a2573de1",
+    "a5d3d5ce",
+    "c00805e5",
+    "cef40e24",
+    "cf2ab31b",
+    "d4d61f24",
+    "dc060432",
+    "f6a52945"
+   ],
+   "sources": 25,
+   "scope": "000 customers"
+  },
+  {
+   "type": "outage",
+   "org": "Steam",
+   "date": "2026-12-27",
+   "title": "Steam Deck sales are down 76% this year, after $300 price hike and shortages",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlpvZ0pxeFZBUjI5aGNqUVZDRU1GdXdOV0w0dllObnhWZ2xZbWVGNno0Z0tIbFFOTGoxZ0VaQ3l2eDltZWV0NEk2Z2YwRTF4YnlVU2RzYXVmQ2JIaE9kZTZ6aDVNMXVMc1dyelJOV0JwRzh4NEs2SEo0ZXdjR0ZzWk9tMk8zSVFn?oc=5",
+   "source": "TechSpot",
+   "src": [
+    "28455226"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Springer Nature",
+   "date": "2026-12-27",
+   "title": "Springer Nature cyberattack disrupts access to scientific research worldwide",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XRDl0TnZrOHc2d21KV0kxZUlLNURtZjhHYnpmNl9nTnpjamF3SzNIMk9rYk9GWnI1ckt5VnN6ckYtS3dNUzctVG0tY2pvbHZiSTZVWjZoaFY?oc=5",
+   "source": "TRT World",
+   "src": [
+    "94d83de3"
    ],
    "sources": 1
   },
@@ -136,6 +212,18 @@
    "source": "Gridinsoft",
    "src": [
     "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Paris Law Firm",
+   "date": "2026-12-27",
+   "title": "Paris Law Firm Hit by Cyberattack, Hackers Claim Theft of Nearly 1 Terabyte of Data",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON1BMVm54VHRPU1NtTy1HeVB0NzZaeVFpeDFpOFJYd0ZxX1dKUTZmVjhnN1Zhd2VCUHJZWTJpQngzcXM4V3UtaThuVk9UMHBGRlBOVVNaQ29qVE1PSkxNVzJOeVlNempBam9BQzYzdUtDdXhrcnJUNVp2dFVWRFJWNFBJcU5lcDZBU1VrdEpSakc2d2t0elBOemNGZUt6THdEb2hHaXdxN3FwbWhXY3Rwdk1aakxqS0ZZNE5EZU5aV0tLZ19pdGNhc1RKRQ?oc=5",
+   "source": "Morocco World News",
+   "src": [
+    "feeeed3d"
    ],
    "sources": 1
   },
@@ -177,6 +265,31 @@
   },
   {
    "type": "breach",
+   "org": "Maybank Singapore",
+   "date": "2026-12-27",
+   "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1BlTWp5ZDB5ZHRSc2UxSWpWc1hPTUctLWxobnFWdlZXeEVjd3FMUWwtRnhyaFhIdWdPdUFIbFc2ZGxtTUoxek9XQ0JLTkh5MkVmRDZOY1B0eG95cGRkQ0N6VG1VM2UwVlJleTJDdUZBNmtYeGd0ME1xV0xFd1JDSnY4N21xZFh2QUt5Q3Znb0U2aXFFdXJ5TXJ5ei1JRjB5dHlXSmlERlJzWkZ5X0I3RUN3QmNVRmU3VWk4WG1UMkdpd2VYNVUwcHVlcHlwSVZGem9JeU5hWlJjUQ?oc=5",
+   "source": "The Business Times",
+   "src": [
+    "ba95f3bd",
+    "db00da3d"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "France’s Mistral AI",
+   "date": "2026-12-27",
+   "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+   "source": "Bloomberg.com",
+   "src": [
+    "b1166d62"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Electrolux",
    "date": "2026-12-27",
    "title": "Electrolux Cyberattack May Hit 18,000 Australian Shoppers",
@@ -184,10 +297,38 @@
    "source": "shattered.io",
    "src": [
     "a2573de1",
-    "aadcce71"
+    "aadcce71",
+    "e7e88fa9"
    ],
-   "sources": 2,
+   "sources": 3,
    "scope": "000 customers"
+  },
+  {
+   "type": "outage",
+   "org": "Claude",
+   "date": "2026-12-27",
+   "title": "Claude is back up: Anthropic confirms outage over after 1 hour and 55 minutes",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHY0bVctSWlDM3V1ZG5qR2dTUUF3SUlhOUZTbkxhSE5VRVJHR2I4eTFSaVl0d2xfT3FqSzFhSlZTMXNyMnNKZkFTSHBsRHRNZ1JHREVqWGZOaXNqcDdEbTN5WS1na3RlVmgyRUlQMmF2azM5V1BZV3cybmRjamcxd1VzMlNMZXR0NnRSY0cyT09GQkE?oc=5",
+   "source": "PC Guide",
+   "src": [
+    "5ea5272a"
+   ],
+   "sources": 1,
+   "aliases": [
+    "anthropic"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "Britain Vodafone",
+   "date": "2026-12-27",
+   "title": "Britain Vodafone Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYXBHVmhkV3BOUERtVVVKbVNBZklpa3VNYXZycEhZMlcwXzlHM3liNmxKUzQ0VnZSQ3dJU01MSzF6WnZRRkJuZ3FYbklSQkhPMlZHSTlNVWs5RmJpMmVrWkh6SUE4SWlmcjd5clFuOXhNazNTSGdmN2RyUjNDaVdmeXVHblVuVWNFd2Vnc1lGZkVzRHNCSVdqYXNpRU9vbC1ldWt0MFp3dmhOVzVYeXlHNTBmbng?oc=5",
+   "source": "WV News",
+   "src": [
+    "b42071a4"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -198,6 +339,30 @@
    "source": "Hacked.com",
    "src": [
     "f9be5969"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Bank of America",
+   "date": "2026-12-27",
+   "title": "Bank of America Is Down 15% in 2026. Its CEO Just Added $200 Million a Quarter to Cyber Costs",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzVYQWxyOE83Zkx2X0dJaGN5RkN2eXg5MF9kWkNLd1FLd0pWZF9zRG5DTkNOdXFueW9zMnRmZnE2UGJtLS1WeUtNN3J2V3B1eGR0RnI0RVhhX05sZC1faWs0bkd2UlNHQmwtbUhsanMyNWMyLTdLa1hfc1BuLWpwdENkcXRSV3IyTDZKVEgyTXBLMDBMNXBFMkIyS3Bhazg3cGp1cEFMWFBuOGVnZVkwQkFNUEdycGs?oc=5",
+   "source": "TIKR.com",
+   "src": [
+    "9249a21c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Axis Bank",
+   "date": "2026-12-27",
+   "title": "Axis Bank detects cyberattack; No impacts on operations, services working",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUXZfOVg3MnpHd3ktT1F6Q05tUUQwZWxRclhSZ3AyVTdyZXlYZm9fR2t5SmJpcU81TXZCOUV0Y2l0dk40OGxsNlZJcUJOR0JGQTlZS3R2MUJ2ZkZIMHVrZ3pXNDZDRVUyTnlvdXJ6ZTV0cmoxMVQ1TUdJdDdXNlpmVmE2SXh3ZEhvdVFYTUN3c2tLWV9JVFFIR0pBWG1NcGZwTkpvZVFTUllQOHpqdzlrTkNEWVY2NFNQay14N2RvbUNvYmZiN0HSAcwBQVVfeXFMTWVvOEJfV25kZDZWUTktRjhHaDdvRk1PbGk3WXFjVHBQSVNwa0JHTTlEMzE5Q2ZRXzNvb2VMeTZqZk1OeDlGbE9ZdzRJRllqalRBTGhTT1RiRDItR3JNd0NicUVZem1vTi1JaTktdVJ4UUY5cWhCd21iVG01TWdqdWdzVEVieFRZaUoyRjhEMWVTVVVoYThZS2NPUC1jZWRSNEpjRk1LT2xOaGxMdURsUTNlYUlIOGpCN20xUm1sNFVxaWpwUEtXSlAzTV8z?oc=5",
+   "source": "The Financial Express",
+   "src": [
+    "28eb8c0e"
    ],
    "sources": 1
   },
@@ -295,9 +460,11 @@
     "5510cef5",
     "87afe163",
     "8e867250",
+    "bf00052d",
+    "dc060432",
     "de39f0ab"
    ],
-   "sources": 8
+   "sources": 10
   },
   {
    "type": "breach",
@@ -805,9 +972,10 @@
     "12d7d60d",
     "220a89d5",
     "61c1a187",
-    "9fda6320"
+    "9fda6320",
+    "c9a4d6e0"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "outage",
@@ -1870,10 +2038,11 @@
     "05da185e",
     "159148d2",
     "1aba1ce8",
+    "42b20556",
     "a249ca51",
     "d761a106"
    ],
-   "sources": 6,
+   "sources": 7,
    "aliases": [
     "twitter",
     "x.com"
@@ -2013,6 +2182,7 @@
     "0de62a0e",
     "2612f038",
     "6d8e42a2",
+    "9249a21c",
     "a0f11e91",
     "c00805e5",
     "c27f601d",
@@ -2022,7 +2192,7 @@
     "f7cab5c3",
     "f921b54b"
    ],
-   "sources": 11,
+   "sources": 12,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -2603,13 +2773,14 @@
     "bb056929",
     "c69e8eea",
     "c939e5b8",
+    "ccb8461a",
     "d9846e8e",
     "dc060432",
     "e50fd78d",
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 25
+   "sources": 26
   },
   {
    "type": "breach",
@@ -2703,8 +2874,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -6173,8 +6344,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -6214,8 +6385,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -9377,8 +9548,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
