@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-27T06:35:56+00:00",
+ "updated": "2026-12-27T13:59:39+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 37
+   "count": 36
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 48
+   "count": 42
   },
   {
    "name": "The Verge",
@@ -97,7 +97,21 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13c0ZOUmpTSDU0NkRPWU5LdEsyc2RfY3g3bnNmdkFzRVhXc1ZCZ2FzNWloWFhfMVZTQktTTU83aTVNSElrbmZuZWlJUU14cGZwakNUU0N3M0xNT1VqQWd6WV93a0hrVjhicVJsRngwbzc4NWNURlE?oc=5",
    "source": "BigGo Finance",
    "src": [
+    "412e287c",
+    "aadcce71",
     "f669fc3c"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Vodafone",
+   "date": "2026-12-27",
+   "title": "Vodafone hit by cyberattack before Christmas",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmJ5Nk4wQUVtTE5xUlpnaEdPM2VXS1VMSFJwTjlTaHg5cGpUX05pdTItN0xoNlNVSFE0bFhLemw3LUxQa2YtSTJzdWRrXy1aN1hTTDFGLWx2UnkwZGFmdTFWNktKeFh6UkNJSlpCTTFzN0JNaTFpdkVQdG96dVdNVW13V2k0ai14N1o2aU45VEU2M2dPMWplV1N6YTlrME12WVExVFNDWmhPMkYyNmktVHpXRk1oR1dzeHZfa2J3?oc=5",
+   "source": "The Times",
+   "src": [
+    "2db62998"
    ],
    "sources": 1
   },
@@ -110,6 +124,30 @@
    "source": "Moneycontrol.com",
    "src": [
     "03b970da"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Serrala",
+   "date": "2026-12-27",
+   "title": "Serrala Data Breach Exposes Payment Details of 37,000 DELA Customers",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Dc05taUtoRVVtQ1ppSDVWTWFlTGN3Nm91aGp4a0puOHRmWlZJNzBIdHZQekhQMUoyTUVGcThQZm55Sk40c1hyYXhxaV9rMGtDSy0yQXpyY3IzMEp5Q2dtbGpZbzg5YXZ2SkNlakE5VEJhQQ?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Orlando Health Artex",
+   "date": "2026-12-27",
+   "title": "Orlando Health Artex Cyberattack: What the Record Says",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVEE2Znp5dXo5bzlIX3dwRkV2Zmd5RFFpeENBX3czenFjTjNqUW1WYVhsVlB6ZC15bjBtT21RRTVpNlpGakh2VmFocC1sYmF3eFh4dXk3dktsWUphVGtXMExSdVpWYkkxcTVsenNSb2xUeGJOdmZaajltLTQ4YXRXQ0dvTEhCdFA5TGFNVERuNEIxSXpkUE5IZ1pZWmpmZjhXVTlF?oc=5",
+   "source": "OrcaRouter",
+   "src": [
+    "0ed0925e"
    ],
    "sources": 1
   },
@@ -134,6 +172,32 @@
    "source": "The Japan News",
    "src": [
     "d8f9cf76"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Electrolux",
+   "date": "2026-12-27",
+   "title": "Electrolux Cyberattack May Hit 18,000 Australian Shoppers",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORVYtWnJsQkpKNE9Bd2UtSXZEN1VabVU1dXc5eGhqMHBacUF3YTBzclZZLXNBd1JMWGdHbTNsY0t5VzJIVklvOVItZlEtNWxIcFB2clFLeVJUdU9zVW1zbUNYZEV6aG82Ni1wUnAxR0Mwd2ZpbnZWMko3Z1lERjlGN0RRV0ZURmExTjVYWjZWVHJVTHNLNzNOSHhKVQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "a2573de1",
+    "aadcce71"
+   ],
+   "sources": 2,
+   "scope": "000 customers"
+  },
+  {
+   "type": "breach",
+   "org": "Blackboard",
+   "date": "2026-12-27",
+   "title": "Blackboard outage extends into December 27 after security incident",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SSFFMMWhnQTQ3Zk5HUVRIcGF3bENSY3FOX1ZOZ21wMVNUaTB3OEwtS3lDb2FPOUtCTjBlX0VFdV9hcDNQNUw5X3RlcElRdXpLbHhWTUJobXlCajI3REhyZ1NaRUpoWEpCSGpDa2czWmZ5cnBSaTg4cVg5OA?oc=5",
+   "source": "Hacked.com",
+   "src": [
+    "f9be5969"
    ],
    "sources": 1
   },
@@ -225,6 +289,7 @@
    "source": "The Independent",
    "src": [
     "206f7ef5",
+    "35db07bd",
     "40499e19",
     "41db5f59",
     "5510cef5",
@@ -232,7 +297,7 @@
     "8e867250",
     "de39f0ab"
    ],
-   "sources": 7
+   "sources": 8
   },
   {
    "type": "breach",
@@ -554,10 +619,11 @@
    "source": "Howl.link",
    "src": [
     "107e5464",
+    "4981f86d",
     "4c238aa0",
     "613d6cb8"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -616,13 +682,14 @@
    "source": "Security Affairs",
    "src": [
     "38a56e37",
+    "890525d8",
     "93b2fea5",
     "a733e798",
     "b1166d62",
     "b5c4e92e",
     "f6a52945"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "breach",
@@ -735,11 +802,12 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN29VOVJWQ05tVEh4Y0xPVklhX0FQeFF3TTVEQWgyMGdJUElNZ3FQaXJxS2s2NGloWlR2WVBqWFFDVGVNRGZiUERmVzJ0SHU4VWZHUTc4dVUxUTBDcEhJWlFjTGE3SHJpdkFVazNybWNGNmo1LWJMWFNNWXVlVVNUUHczVE1MTk50SVZ6a0IwVjZEZw?oc=5",
    "source": "The Motley Fool",
    "src": [
+    "12d7d60d",
     "220a89d5",
     "61c1a187",
     "9fda6320"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "outage",
@@ -802,9 +870,10 @@
     "2a216d93",
     "35db07bd",
     "5c16a372",
+    "9a83b641",
     "bfd8cb4a"
    ],
-   "sources": 6
+   "sources": 7
   },
   {
    "type": "breach",
@@ -1148,10 +1217,11 @@
    "source": "French Breaches",
    "src": [
     "0bed775d",
+    "159998c9",
     "40499e19",
     "684e6296"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1799,10 +1869,11 @@
     "0579afb0",
     "05da185e",
     "159148d2",
+    "1aba1ce8",
     "a249ca51",
     "d761a106"
    ],
-   "sources": 5,
+   "sources": 6,
    "aliases": [
     "twitter",
     "x.com"
@@ -2514,7 +2585,9 @@
    "src": [
     "06b1e2bf",
     "0e8aef07",
+    "2c8b4f7c",
     "3250a8c9",
+    "33dbf29b",
     "38a56e37",
     "47180395",
     "4ce1c11c",
@@ -2523,18 +2596,20 @@
     "7489a41c",
     "7c51db41",
     "845a760f",
+    "93b2fea5",
     "97def7f8",
     "992d583c",
     "b782fcac",
     "bb056929",
     "c69e8eea",
+    "c939e5b8",
     "d9846e8e",
     "dc060432",
     "e50fd78d",
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 21
+   "sources": 25
   },
   {
    "type": "breach",
@@ -2628,8 +2703,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -6098,8 +6173,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -6139,8 +6214,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -9302,8 +9377,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
