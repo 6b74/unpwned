@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-26T22:26:22+00:00",
+ "updated": "2026-12-27T06:35:56+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,7 +50,7 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 32
+   "count": 37
   },
   {
    "name": "Google News: data breaches",
@@ -91,6 +91,54 @@
  "events": [
   {
    "type": "breach",
+   "org": "Yonsei University",
+   "date": "2026-12-27",
+   "title": "Yonsei University Suffers Second Data Breach in Two Months, Exposing Resident Registration and Bank Account Numbers",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13c0ZOUmpTSDU0NkRPWU5LdEsyc2RfY3g3bnNmdkFzRVhXc1ZCZ2FzNWloWFhfMVZTQktTTU83aTVNSElrbmZuZWlJUU14cGZwakNUU0N3M0xNT1VqQWd6WV93a0hrVjhicVJsRngwbzc4NWNURlE?oc=5",
+   "source": "BigGo Finance",
+   "src": [
+    "f669fc3c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "South Korea’s Yonsei University",
+   "date": "2026-12-27",
+   "title": "South Korea’s Yonsei University data breach exposes bank account numbers, military records",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNU93QUh5YkZGUGJtMUIxSldLU3EwVzhHRmZLNHFZOWpTc3VrNFFna0xKOG9jNTU1ZzFQRWROTEdtQTVLWjNXUEZFUXlzTTM0bUhjT1ExSWd4WGMzbmd2aDlZM1VGSG5zTllhc2N1SWw0bTZLSGswTld6RzRxQkxySnppRmdGaHZta09VU3RXNTh1dE1zQkZsR0U3NFRKMUl5ZHFsYkszR0ZfY0IxSl8zUlN6LWg0VnZJZTRzYXJ3ZTZMZS0tZ3NxTmpYSE95RndWc2hEaTBzcE92dThrSDM00gHkAUFVX3lxTFBKYm5BTUlmRFRoVW53MnRDR05IdFNjcV9RQThDNUE0UndnNHVaM0RieTdQU3hJWG9LQWIzaEwyZnhOTktMbVZrSk9HYjFnQWloMG1WaEM5MGxXV1dONUdsd2V2X1c2TWdhT0R4djk5bENVMU1jYWhaZjcydHdQVFRmMFAzajRGZmo1d014ZUtuTmZPOGNqRmJLczF5T1JhUmF6d2hrQkJ3Rzc5M1dZWHloWlBZbUpodXRpVVBLRlhhUGxjVUE2dnJfMzhfeVJMMVlwX0VWckpYWjJjN3FvdXJ2YVRPSQ?oc=5",
+   "source": "Moneycontrol.com",
+   "src": [
+    "03b970da"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Mynaportal",
+   "date": "2026-12-27",
+   "title": "Mynaportal Data Breach May Affect 300,000 People in Japan",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XVHNXd3FRaVd1OEpFemFQeVI5cjFoY1Rtek5oUk0wZjducS1WQkE1czVYMXBTVkE0ZzNSdHZCMVFvOFlvWlg5OFlTb2tacGNqMHJpN0ItMmxidVdkajdGSDJWX0hjRkJNcW4xR0RDdnAydGdXZVM4?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "My Number",
+   "date": "2026-12-27",
+   "title": "My Number Data Breach: Incident Reflects Govt’s Failure to Sufficiently Address Public Anxiety",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUc4a2ZJQzhrUjB5N3VkYl80aG96TzVOX09tVER1VFJQcHNwbnJiWThVVVBpbXlDZFBzUFg3N2J2T2JjQ1Z2RHota1VxUGRjVkNwWllBU1pOZGZFLXIxSlJLb3hUN1FFdURWTWJvSVdNWFhCOUxzb1RjdExjT0wzOXZR?oc=5",
+   "source": "The Japan News",
+   "src": [
+    "d8f9cf76"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Zurich Life Japan",
    "date": "2026-12-26",
    "title": "Zurich Life Japan Data Breach: 1.5M Records at Risk",
@@ -121,9 +169,12 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53QU14c0JUQWRLUFc1TWwwVm9VdGttVWVDMk5FeUdQOHJLMS1RYjJrQ2VBQkhxUU5YMGdBWC1jYTFRVDViQ2h1WkpiaUdMX0xuQU85YUd2UUZ6Y2VndVZadzNnRmRyUGxQSHI4UGxuakloV2phOXpOMFJ6RQ?oc=5",
    "source": "Modesto Bee",
    "src": [
+    "2649cea1",
+    "35183b9e",
+    "4ce1c11c",
     "604ebff6"
    ],
-   "sources": 1
+   "sources": 4
   },
   {
    "type": "outage",
@@ -136,9 +187,10 @@
     "0959d741",
     "3b8eabfd",
     "72f1fe8f",
-    "8749d1d6"
+    "8749d1d6",
+    "db27e45f"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -176,9 +228,11 @@
     "40499e19",
     "41db5f59",
     "5510cef5",
-    "87afe163"
+    "87afe163",
+    "8e867250",
+    "de39f0ab"
    ],
-   "sources": 5
+   "sources": 7
   },
   {
    "type": "breach",
@@ -203,6 +257,20 @@
     "cef40e24"
    ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "PointClickCare",
+   "date": "2026-12-26",
+   "title": "PointClickCare confirms security incident behind Christmas outage at nursing homes",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRGROa19xbWhUWUJmeE1hN3JLVlZtMEF1a2hkdkx2dHVrSFhMbk5UV0E0cnR4VmxfYkpoMlVWaFp0eF92R2lBU2ZFT0VWWm5DWGlvUTB6NWRRQXo4UzNQOFBpdkdhcGUtWFJ5dnJzOXM3UHRvb2EzczBrS0JtRFFJMlFERDZYN2xFVU05alRpc1o5ZW0tVllvcFRLRHNEWEgyMFlDYXZVZGo3Q09lNHc?oc=5",
+   "source": "Arageek",
+   "src": [
+    "0579afb0",
+    "35db07bd",
+    "f9be5969"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -273,6 +341,18 @@
    "source": "BigGo Finance",
    "src": [
     "f669fc3c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Japan My Number",
+   "date": "2026-12-26",
+   "title": "Japan My Number Data Breach Affects 300,000",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnAyR2Q5OVloTDlrcXdVcFJjTDYzdEZ2eEZ5NjZQdzZCVkgtaHNYc2dlcGdMYkoyM1JtcV85eGVST0J4aWxJT0xHZTJtOG9TcTAzbHBJMGtYTW8wWEMyS2lKUkFEVUU1N0RiaTl2S2R1QWJTNW10TThQZENNYWNyc0R2M3JuSHUzM2FnUzhmazBBZw?oc=5",
+   "source": "Briefs Finance",
+   "src": [
+    "ebe582c2"
    ],
    "sources": 1
   },
@@ -535,13 +615,14 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0lESzNpbHQ5bndDeGgxYi1IdWNNVFp3em0wU2xUUl93dG5RaFJtWmhkcFNJYmRVRDdZYkkyWlNkcnFyY3Z2cWFzMm52TE5iNDRxTHBuaWpyOHlkTnBSUjlvbVZLaHd2c3E1Y0N6dEdiWlZiMHg0NmRMWG53aHZYT01GZzh1QXZMbzJoeFZOSFl6SDRqX1AzRnpUbEYzWTQ2X2l4Z0owZnRDLUd0ejcwQjh3YWNlYUozeHhaOElTTdIBxAFBVV95cUxQSmIxWXptZzN6UzZUS08tc2N0cWF5RlphOUJOdVhaQ1hvTGpkT3F2OWREMWEwTWhLWHl4aEVmY1BrdGJZcy1zRWRVMl9fTE5Od0hTdml4ZjhIbVpsRF8tUml3bTVUSGpVYjVZM3VWd1FwRm1fNmhOakdqSEJjdnZiUGpQczVnRF9Fb3Z1NDRETk13aEUxQjE0b0ZqaFVKWU42MGZBbVlubEo4RDBWaTlFcUxpNlUzdlZTU1R6YW9GbUxNZS1v?oc=5",
    "source": "Security Affairs",
    "src": [
+    "38a56e37",
     "93b2fea5",
     "a733e798",
     "b1166d62",
     "b5c4e92e",
     "f6a52945"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -551,9 +632,10 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KdG9QOVQzQ1FHNlBabnNFOEhWcHFoVUJhWUJDZ1RZY2d0NjExRHV0RmctdjJjeTNFT3JDOTZuTlJJdV91SVg0LTNtcHpKUFM3OFYzbnZ4Zw?oc=5",
    "source": "The Korea Herald",
    "src": [
+    "208f4c4a",
     "48307dc3"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -2433,6 +2515,9 @@
     "06b1e2bf",
     "0e8aef07",
     "3250a8c9",
+    "38a56e37",
+    "47180395",
+    "4ce1c11c",
     "62ac7057",
     "645acc58",
     "7489a41c",
@@ -2449,7 +2534,7 @@
     "f42343e8",
     "fcec56b6"
    ],
-   "sources": 18
+   "sources": 21
   },
   {
    "type": "breach",
