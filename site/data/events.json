@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-27T22:39:56+00:00",
+ "updated": "2026-12-28T07:25:48+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 179
+   "count": 180
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 36
+   "count": 33
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 49
+   "count": 56
   },
   {
    "name": "The Verge",
@@ -91,6 +91,283 @@
  "events": [
   {
    "type": "breach",
+   "org": "Wiz",
+   "date": "2026-12-28",
+   "title": "Wiz reports 4.5x surge in weekly cyber incident response requests",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbnN1Sk5IUnF6VmpOcTBGYmpNRHl4a0dUVGdMOFhKMWxwcHhzS25ZM0lYWlEzWF9UN190M0hoaUUzNHRzcGd3U09qb0lqYUxnSnotUS1GUWl0MW8tVTJMd1hMRlFUTm9HMlduQzdvN0Rhc2JKSnptQXBtdnpnYlhaVl9ZWDZXUXVZX2NUNmgxcEtPd0MxVkJIVEl5elY1bUhCRVhNQWFkZ1MtM0IzeU03TjU2ZHB3ZEtmTnVfQ2NMWnd3dTVycWlmek5oSTZwZTJwTnRkWWl3VFVkbFp0TjBQUXZRX3lIUUpQS2R5YWdFNlU3STJQb0JnRTBmeTBVU1hUUG84c0l4c0V3MHJXNHpVYzE3T25OaEpCX2E3QjNTWTQyUdIB6wFBVV95cUxQY0V2VTB3WFQ2d3BlUE5NWFNYQlFxZE1VOENPbWctQmdJZElUMXU5dWVSa2Q3VmhtME1xdUFESmxSSFVaQmJnVXk1dXYxMG5hMi0xR3NqR19xSjVqRWFReFdCM2V0cThodnhQTmd6cnhYNmNsemtsSjNzM3ZqR0VRcVBjdU13NVVqZ1YxcmNic0ZMNS00a0hXM1VkN3J2QjMwQkY5djJfREpYbHkwb1ExS1hGV3U1Q05jWG9QVXV3STR1QlB0dU1GR3lPRk12XzI2dnhId3hHZ21MUm5lQ3ZKUk4xNmJyWWlkZzBr?oc=5",
+   "source": "ET Datacenters",
+   "src": [
+    "1969eced"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vodafone UK",
+   "date": "2026-12-28",
+   "title": "Vodafone UK confirms data breach, exposing the info of fewer than 25,000 customers",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0pKVnhHdEljZGxFek90WEVJYzdady1vS2xlUXlfMUZyOGdoYkpKbThSX0FVWkNiTnItSmtNeDdBbEFmdDBXSU9aZ29yMF9xQVNVTkVPVDNhUUJ3X1RCekxFQWNhVnVIUUV3eTBQRUV6Z3Z0azJ6Z3dLNXQ3RFNweURucXFlM3E3R1VjdlIyUVYxNVpldVZZdDIzUGFGc3lXNXdTSzZWUHZOQjEtVlE?oc=5",
+   "source": "Neowin",
+   "scope": "000 customers",
+   "src": [
+    "fb772310"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vodafone",
+   "date": "2026-12-28",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+   "source": "Reuters",
+   "src": [
+    "5510cef5",
+    "890525d8",
+    "a2573de1",
+    "bbc8ff32",
+    "cfc2aaea"
+   ],
+   "sources": 5,
+   "scope": "000 customers"
+  },
+  {
+   "type": "breach",
+   "org": "South Korea",
+   "date": "2026-12-28",
+   "title": "South Korea probes Samsung Electronics over contractor-linked data breach",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlpUOGptU3lXMy1tSkZlQ2tBbE1QMzdQemtpdWlIbEJJZXJidmhFTFFia3AwTGdkQ1hKNDFNWlpMQm11bVRYUVJHRm1ab1RhbXZ1c0xiSWlTN0V5anNfTDlxV2toWlJzT3BRUV9YeWMtVnBWVEhxcGJKeDk5czE4emhzSFZQZWdka0RtdE05Mmt3OUlSekZETi1DVy10NjVTWDBKXzJ1Vnh3R0NFTzNfcldfaDJjMGvSAVpBVV95cUxNeTd5c0U5WWl3cW5tU196S3A4TmdaeHFTa0MxR0tScEMxZDUtbnl2aE5PVkc0TEJXdkh2TjE1MEZDZk1ETUN1cVlEVktJMmJyeVlzMGhxU2NGcGc?oc=5",
+   "source": "MLex",
+   "src": [
+    "a46b99a2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "SBI",
+   "date": "2026-12-28",
+   "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+   "source": "NDTV",
+   "src": [
+    "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Samsung Electronics",
+   "date": "2026-12-28",
+   "title": "Samsung Electronics Data Breach: Vendor Hack, 0 Names",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGN1N3VvdHEtR3IwcW1PeHRsV2pydlJ4dHZ4eWhucExlbXRGUWRwWTBLOEgyOFhNMERVQnRYREdYQ1J5a0xGbE5Gb3JHWDdlNUlkRFFkc3MzeFNsWHdVWHRPRWNuZXFfcGRVUUNCdzVqWndhV296LTJKVVVHa2d6VWpOV1FPLWVLcHBnaUY2aWQtNFc5SDdBY2hfMzVKSXhyd0ZJUks2RWZENTRN?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Samsung",
+   "date": "2026-12-28",
+   "title": "Samsung data breach: How hackers exploited vendor to access 1,600 employee phone numbers and 145 names",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHR3UEVGLVY4bHRBNXV1c2xrVHVicWpwZDAzbWJyNmpPYUFBMmdJdGVyWkVRMkJ1NExoNXgxWFVNSkhhbHMydlFVT1BYbVFFR1lJVGIySG05RUl0eEU3N2x4Y2loMW1LbFpHMXV1dUtROTBPSFdXM0UxSXN5cExiT093c3hzck9jbXd6aVBNckNUMkRXX3pEY0RxV0g4QndHWE1ZWHh6Y2dkSDVPQ2k1VDdETTV3aFZYQW8zRXlYcWw1OTgtSi0xRVR3TzZYaUY1MjROV1UyMXg2SkQ4cm1pdlFEbjV2YTJQQThNRWhnZUlCdkVlREHSAfsBQVVfeXFMT21uVkhOZ3F0bnQtNlR0OEZJWjhVTUZXeXVhNkI2bklTTE9RUUFzUVBraFp0aFlyMmhEUThNUTh2aEJwT1lQNTFraVpqemtxTDZEV2F3VFhITjU4NjVENFhBTFVfTUhXVlc3QUdnTDQwYndhZ1JpalJIZ1hWZXRoSlVsV09yY2Ita01UUzI0NGhnN2w5QkdFclRBSmppS25XR3JRZE5RN2xHV0RnVTZuZHJNeVFKVTJGalI5TkJJNHN5c3VZbFFiYXBnT1RWSWMxcTlDd1hFa1VpUFptbjU5MXpKMXNSUjlwWUpjbXkyeDhKeXl3Sm5qaThmRDQ?oc=5",
+   "source": "Livemint",
+   "src": [
+    "e78f8e77"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rogers",
+   "date": "2026-12-28",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c",
+    "aadcce71"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Princess Cruises Payment Emails Raise",
+   "date": "2026-12-28",
+   "title": "Princess Cruises Payment Emails Raise Data Breach Concerns",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUozUUlxUjl3OS00YmR2WHVzanlVVkhpRE9LVFFUUkdBN1NLVU9jN1JRZ0VNS1R6bXJZb2p2V0VTS1J0LTF2WWdWZTVrMDM1dFItVHRQc3QtcmZySS01Um8ySmFaOHRTbi1mVnlNSnFXWkwtSHJXV1VhaGpJLXBQdWFOTjV2dElnT2gzUjRZWGx6NkY5bHJNLU93MVY5UEJHNmVfUTc4OGlSVkdubm0wd2UzVFFBTDhsTkllLQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "src": [
+    "6895bb26"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Orlando Health Believes",
+   "date": "2026-12-28",
+   "title": "Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdUl4ai0wQ0tRMHNHN1RnaERKejlUZXVOY2REaUlacWNDUXZxWDFGY2RpNkU4cC1qdVFSZG1LX0NKWXVXalhYcXR1OWFiWEtQc2J1WFlsd1R6d2Z5ZWpNZDc2dkRBaWRnek9EWlNjcEwtVWFQZFFmWDl6cFlkVUlCZS1nTzk?oc=5",
+   "source": "weisradio.com",
+   "src": [
+    "641b908b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NRB Bank",
+   "date": "2026-12-28",
+   "title": "NRB Bank recovers Tk19cr of Tk21cr stolen in cyberattack, refunds customers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS29lYlNEaU1XbGx3djJVQjBzQ29mT1ZKRG5HbTE1U0VFRzNfbFZEU0JGbjFGS3J0dE9EXzNEX3Jjd1dyOHlDRk1sY1hVUXQ0LVFTaFRfYkEycUFiY0ZnOV9xNWRwcThENlJsZWRPNjVmOVNaQjU5d0N1U2dnRlRDY0NEWVJnTjBRMWVQVy1LY1FINWJ4d1pfaGtHVmxmU1otVGJiem5aQUlNRk9BSm9RY2pjWTVwT1k?oc=5",
+   "source": "The Business Standard",
+   "src": [
+    "28eedad9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Mistral AI",
+   "date": "2026-12-28",
+   "title": "Mistral AI says hackers stole credentials in November cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KZHVsazFBMG95YlRWZnREN0phMkRvZUVPbkQxMGY4dUdXaWZMSnV5TnNza2FtTW9oZ0VKQVlYSGNINjM2UkNrajFEa2JJU0NyUmhnaE13NGtybzFPWUIxbkJRS0FWZ0RmclNRYllkd3JHVmZtM3pGcElB0gGOAUFVX3lxTE5qemV4dUZVZXpQcUdEdVNGYzZqcjIzNFpDMnZib1hQSThKZnduSlBoVlBvLUpRcl8wZElpVUdtenZBNmhoU1gzRUhreEZkUHE2Yjg4NXNUdXNWb0swZWhuX2VXRmJod09VbnZtemgwSGdreUlwOEdkQVlPSTU0MWpybjQ0UEE0dG8zNUw4c2c?oc=5",
+   "source": "Chosunbiz",
+   "src": [
+    "7091a819"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Maybank Singapore",
+   "date": "2026-12-28",
+   "title": "Maybank Singapore Cyberattack Triggers Unauthorized Transfers",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXBFRldJNWowX0FBQW9tLXJZa0NqNlVYYnN5bXV4aGpLQkxzaDNhMmJMQmhpOWphRUtsRHNJb2VMRnBuWjFXZzRZNTBCVDNRckNQdk9VNXBYR2hFRDJGUjF5ZHpHTy1URTJrcFpMOWxzQXB3RjQ5bE5UcFpMN0FxdnVENnJlbHR4M1NuajI4LWthQ3QzVXkwTXBUdVZRbC1hNS02cnBsTDNCZFVxVjJROW1n?oc=5",
+   "source": "Bloomberg.com",
+   "src": [
+    "43a4d05f",
+    "5510cef5",
+    "b1166d62"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Malaysia's Maybank",
+   "date": "2026-12-28",
+   "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1",
+    "f42343e8"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Japan’s Digital Agency",
+   "date": "2026-12-28",
+   "title": "Japan’s Digital Agency reports possible data, national ID leaks after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWtiVk1CLTJtcjNFWHc4UTdQWFFJbUFGUExJRkVtWV8zOEVxd3pBNWdVMlJTQ3VlN2FkdXVCU0EzNExfOEZ4SlhPbzhuSzVaTWlLVTJtRmxabEsyZ2owTXNfV1pPTERZTkJ3RVNpVFB4MnpNV2ZZdzV4em1OSlQ0UnU5bldsOWVvM0gtVzZsb0tENFhNNFh4VjFpTWxDVWM3UjRyckFqbjd6UDlCWjY1Vm0tcjlET3c5M3Zwbk1GWm3SAVpBVV95cUxNWE9kN2lURGtGUW1VVlJ3RXFMemdKcV9mX2lLbmY3MDdEMGxhbFBHRmZsWlRKLWtpNHVYNlNGQV9iSVFScTZ3U0I3ZXFCT28ybF91ZUVNQVhYR2c?oc=5",
+   "source": "MLex",
+   "src": [
+    "a46b99a2"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Electrolux Australia",
+   "date": "2026-12-28",
+   "title": "Electrolux Australia breach may expose 18k online shoppers",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjBPVVkyX1BDU0FkazhrRVhPdEdaNW1FWTZmbmRLMWM3enBrWGlJYUVyeFlfOVNKRG8xeGJyU2JRZVY5ZkJlcjZmU240ZzBHZVBQc1cxaUxxMVVRekhzekltek9qc0t5VEw0WDBqM2xCYUV2clJfc1VaYksxYzdxVk44dXh6aHhJWkc0TVdaWVdGeXBKU0MzNjNic0hLY2FpSVM4UDBUUEJBenNRWXZkb0tKbmlrVlN3Rm91TVNRbXcxNWJyV1laZHVnR21LRXfSAc8BQVVfeXFMTlYwT1VZMl9QQ1NBZGs4a0VYT3RHWjVtRVk2Zm5kSzFjN3pwa1hpSWFFcnhZXzlTSkRvMXhiclNiUWVWOWZCZXI2ZlNuNGcwR2VQUHNXMWlMcTFVUXpIc3pJbXpPanNLeVRMNFgwajNsQmFFdnJSX3NVWmJLMWM3cVZOOHV4emh4SVpHNE1XWllXRnlwSlNDMzYzYnNIS2NhaUlTOFAwVFBCQXpzUVl2ZG9LSm5pa1ZTd0ZvdU1TUW13MTVicldZWmR1Z0dtS0V3?oc=5",
+   "source": "ET BrandEquity",
+   "src": [
+    "c3a73880"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Electrolux",
+   "date": "2026-12-28",
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSW1pYkRzYnRRTGFFckQwanlvckxNTGNkWjR5YjJBcThTazJTYU5RT3ZYanlOWmZZa1BwaDMxRzJydTlTUVkzeTFNOFVCT2UxSTZlTmFReEx0X0l0RHdZZ1M5MW1DUDBRTmJQQWw2bE5nS0N5VllvQlZZTnA2Yzdab2xWbXhFdzFQUlE0TkNETUljdnhVRWdyNXNIVlU3a3hWVk5sQzFNeVZfTTVYMjZ3c1diSk44U0ROamJEWUV6NVlRZVhJcEY3eHA0MjE?oc=5",
+   "source": "Reuters",
+   "scope": "000 customers",
+   "src": [
+    "4e5a8751",
+    "a2573de1",
+    "c941c43a"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Bank Of India Among Banks",
+   "date": "2026-12-28",
+   "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+   "source": "NDTV",
+   "src": [
+    "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bank of Cyprus",
+   "date": "2026-12-28",
+   "title": "Bank of Cyprus Cyberattack Triggers Renewed Focus on Financial Cybersecurity Resilience",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lRHdJN3lfMG1ZQk1CZXR4bEp3VjlLeUU2WlZrQ2tQeko5U1Q1LW1sZV92OWdFR1BOeWlUSkt3MWgzejhQcGVEME5QYVJuTjU5WkIxVjFIX2Q1amNlREtiZURpaTA2Q0tMMEZVdjkyNENfdlg5RkhfZzV5aw?oc=5",
+   "source": "FF News",
+   "src": [
+    "03d03c27"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Axis Bank Flags",
+   "date": "2026-12-28",
+   "title": "Axis Bank Flags Cyber Incident: 9th Lender in 2 Weeks",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFpfMjY0ZlB6ZExyb3FfdThHQVlYZnVRMVBJX1hfWFdoUTlIVUZxdWdRN1JPWGp1RndxZXFYN2FHZEJiYUpaOHZPX09vVHluUnVhSWdXZ3A5NmhTcHVmaXRQTkdJXzFUNFUwN25ZZGR1U3lkZTF5WEVDYTdZRFROamVkX2RwWHU1U0NSeVRINA?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Axis Bank",
+   "date": "2026-12-28",
+   "title": "Axis Bank reports a cyber incident and says digital payments are unaffected",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUm9RT1dRU1dJZmNBYUhfNlMwSExhY1Q5TWttRXFhUzZha2R5eFZMMVYxNFNiajJXa1h0WlBuczQtQm1RdnZaTGZRNTZHeXZlVkx0eDFLOFdlSXF4b015WE5SZ0lyTFJzbGU4N1V6MFdsU1VYcVN6V2JVNDFkTm1VUUhrMTRNcTZKd0ZHOTFPTHhya0duakNwTXJ4cEFnYXVYRHRjaHpn?oc=5",
+   "source": "Startup Fortune",
+   "src": [
+    "206f7ef5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Axis",
+   "date": "2026-12-28",
+   "title": "SBI, Axis, Bank Of India Among Banks Hit By Cyber Attacks: What's Going On?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLWdrTTRlOHp2WWF5V0VDSkJqOC0tdDNBT3B0Y3ZLUzE4SG1qdmVCY25GYTdzQTUxU1FwV3oxbjJ4bmcza2ZoeUh3aU16U18zLUc0WTBianZRNE9NWUlYc0M3a3lMcF9DR09DNGtwc3luSUo4NTF1V2phMUZIdzYxNlNHQlhOaFZOUWF0LTZpMFEydGdNUWxlQUh1dXFldzQ4U1BQUG8tY3JzQmNkbWRTZkNzT3DSAbwBQVVfeXFMTXNiYTJGaGRhZnY1TzBqbjNrR1F6dGJIMU1RZm1FMEs0VlkxMXpVcC1ZYmNGdWxyYU9valRFSV9ZYjlydllwQnN1ei1SUlc4X1hYVGhWTjhBMzZLYldjWGg0U1V5YTUtSGhFU09zTk5mNEVUSVZTTGZnNkVtZ29uczdmUXZSNDJoYUhmdUlmSFo2VFpUb2t5bGJXRWF2NXNYNDI1TTRKQ0pmR192RWtWVGNEMjZEV1BKTndzLWY?oc=5",
+   "source": "NDTV",
+   "src": [
+    "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Yonsei University",
    "date": "2026-12-27",
    "title": "Yonsei University Suffers Second Data Breach in Two Months, Exposing Resident Registration and Bank Account Numbers",
@@ -103,6 +380,18 @@
     "f669fc3c"
    ],
    "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "WalletConnect",
+   "date": "2026-12-27",
+   "title": "WalletConnect Discloses Data Breach, Warns Users of Phishing Attacks",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLWNRM1o4QlhFYUMzai02TjkwdmNEU1FWNWdNUzlPSjkwRHRMOEhVYUdpYkZfS1QySklpY1RweUZMMEVSTXRHVkhhQlFWZWRFLUxfcEozdmhjTXlYXzIwcENySzNfSGlpeDFxdWljZThaV29udnVaYlpxZ3FIZHl4NXJDczlRQ3EwTXc1YlZ1cHFDRzBYd0xNMGJVOHZ2dVlNWTE1OW9Sc2ZWRXM2dExGc3pCYjRjT3A2NlJHbG13VEtyR3haOHlZUlpB?oc=5",
+   "source": "TradingView",
+   "src": [
+    "5510cef5"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -147,7 +436,9 @@
     "2a8bf274",
     "2db62998",
     "35db07bd",
+    "38a56e37",
     "42b20556",
+    "5ae3cfb6",
     "684e6296",
     "68ea2c7e",
     "6d8e42a2",
@@ -164,7 +455,7 @@
     "dc060432",
     "f6a52945"
    ],
-   "sources": 25,
+   "sources": 27,
    "scope": "000 customers"
   },
   {
@@ -217,6 +508,18 @@
   },
   {
    "type": "breach",
+   "org": "Rogers Communications",
+   "date": "2026-12-27",
+   "title": "Rogers Communications reports data breach affecting customer information",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWVtLUx2ODNNZTBNT2h0TklrYmZHdVF4OFR3MXFwVjNIc3g4bURQa3NZbnJoU3ppbUZyNEFFRUhzNHpaWXJqai01LTY0RDlmc0FEbE9DZm8wNnR6X21qT2Jzc2YyaGhDYkFqcnh0RnZ6bzZiLXRSelNYRUpZM0Zla1dsaHphQ1lJQmk4X0c4VkdRbXlvYW1tOXN5czRSS2d3MENUcQ?oc=5",
+   "source": "SC Media",
+   "src": [
+    "38a56e37"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Paris Law Firm",
    "date": "2026-12-27",
    "title": "Paris Law Firm Hit by Cyberattack, Hackers Claim Theft of Nearly 1 Terabyte of Data",
@@ -264,6 +567,20 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "Micron",
+   "date": "2026-12-27",
+   "title": "Micron Is Down More Than 30% From Its Peak. Is It Time to Buy the Stock?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjBlQzRWaWcyVE10eUY0MTNYMFhYb2RHMGE2N3dEWFZEYnZKMV9yTDBJeW1nUGVQRHFMYWF0SU1PVXVzR1ZTelRLc3J3RVk2dFBOSFRQUExqRDU3QW5hTHhpTV82MDJoS1c2WXk1X1NSbGxKQzhrNndBODFtWTlCZGdnekdsQ2ZZQUV2S1NLaXlPVVRhSjEwRmR6ZmoxSmJGT2JCWGdpelNZNUx5bUc0VHRB?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
    "type": "breach",
    "org": "Maybank Singapore",
    "date": "2026-12-27",
@@ -275,6 +592,18 @@
     "db00da3d"
    ],
    "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Linktree",
+   "date": "2026-12-27",
+   "title": "Linktree Warns Users of Data Breach After Unauthorised Access To Intercom Customer Information",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2txOG0wOWhPbW9pSDJkaENDQ28zRFNmb0xvaUNXOXNjYnVHbjJTazhtYVM1bERIbG53SEprV1VIYUFjVGJFZXBHTzRjaDloQ1NRU0tTNGIxNi02NU92dEZkVXY1bFU3LUNQUkl0eDIyVnhtNV9XUEdNdFZGcUo5NmdBZll5anUtVDRRa0JZc0hpQQ?oc=5",
+   "source": "LinkedIn",
+   "src": [
+    "7728240c"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -302,6 +631,18 @@
    ],
    "sources": 3,
    "scope": "000 customers"
+  },
+  {
+   "type": "outage",
+   "org": "DoorDash",
+   "date": "2026-12-27",
+   "title": "DoorDash Is Back Up After Sunday Afternoon Outage",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OUlpBSmhERXo2RlFKTU1RNWdFRGRNLXZvRUlVdTFacmtSOFdXdjNCVGVXQ3FnbTRpTmZFaGZUbEszdmVMUEVYNVJCTlk?oc=5",
+   "source": "SammyGuru",
+   "src": [
+    "2853e048"
+   ],
+   "sources": 1
   },
   {
    "type": "outage",
@@ -2872,8 +3213,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -6342,8 +6683,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -6383,8 +6724,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
@@ -9546,8 +9887,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "facebook",
     "whatsapp",
     "threads"
