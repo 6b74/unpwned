@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-29T07:41:29+00:00",
+ "updated": "2026-12-29T20:28:40+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 186
+   "count": 191
   },
   {
    "name": "GitHub",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 38
+   "count": 34
   },
   {
    "name": "Google News: data breaches",
-   "state": "ok",
-   "count": 39
+   "state": "fail",
+   "why": "IndexError: list index out of range"
   },
   {
    "name": "The Verge",
@@ -65,12 +65,12 @@
   {
    "name": "TechCrunch",
    "state": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "Google Cloud status",
@@ -127,6 +127,42 @@
   },
   {
    "type": "outage",
+   "org": "Salesforce",
+   "date": "2026-12-29",
+   "title": "Salesforce Is Down Roughly 40% This Year but Has Raised Its Dividend Twice Since 2024",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTW93ZVM0aGt4Z2NTUDFnZVBLMVFRU25JVWF3S1h0ZUoxUW5kS1RjaEJCY3NvRnBsVnVaVkl4NHR2ZjY3VmZkTHRjcnc5M1hLTk1ueEpWYUNDSllWb09zVmg1WGsycVpLNm1LN0tJSDZHcVRtRGZid2RLN2tYUWI4Qk5hSkNUOGhxa21zMlhFNVJIN1VyX21Db1NyUG5uVWMybk5BTjBvZTFrdi1pTG0yUDFIelpjTXh2UTdaM1R2NmJrWHRYckNZ?oc=5",
+   "source": "24/7 Wall St.",
+   "src": [
+    "12d7d60d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Robinhood",
+   "date": "2026-12-29",
+   "title": "Robinhood stock is down 35% in 2026 even as customers keep adding money",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVnVsalU5SFctd1RIYkx0MEFLbUxFMzBSM3YteDV3QnYwb0pYZndDOW9BdThpdUxMZjdzOE85Q3F5dWkxQ0FTSVhxM29LNGl1QURYaHR0Q2l0Qk1ibW5FT2o2X1o0UUd1Q2xuWGk4WVJXLXJBQkdpR0VXM08wd2xjcUhDM0VXTmswRXoyV1drU3ZnNmRBY092RDBXN0MyRzA?oc=5",
+   "source": "Startup Fortune",
+   "src": [
+    "206f7ef5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Phoenix Contact",
+   "date": "2026-12-29",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
    "org": "Nvidia",
    "date": "2026-12-29",
    "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
@@ -138,6 +174,18 @@
     "c9a4d6e0"
    ],
    "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "New York",
+   "date": "2026-12-29",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "source": "The Record",
+   "src": [
+    "1f262265"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -165,6 +213,24 @@
   },
   {
    "type": "breach",
+   "org": "Google",
+   "date": "2026-12-29",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "source": "BleepingComputer",
+   "src": [
+    "dafe4127",
+    "dc060432"
+   ],
+   "sources": 2,
+   "aliases": [
+    "google search",
+    "google drive",
+    "gmail"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "Endowus",
    "date": "2026-12-29",
    "title": "Endowus hit by data breach after security incident involving third-party vendor",
@@ -187,6 +253,19 @@
     "0bed775d"
    ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Citrix",
+   "date": "2026-12-29",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "source": "The Record",
+   "src": [
+    "1f262265",
+    "dc060432"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -757,10 +836,11 @@
    "source": "NBC 6 South Florida",
    "src": [
     "44a08d1f",
+    "69a4c4a8",
     "af134d08",
     "cea17083"
    ],
-   "sources": 3,
+   "sources": 4,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
