@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-28T22:59:49+00:00",
+ "updated": "2026-12-29T07:41:29+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 42
+   "count": 38
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 36
+   "count": 39
   },
   {
    "name": "The Verge",
@@ -91,6 +91,117 @@
  "events": [
   {
    "type": "breach",
+   "org": "TWRA ANNOUNCES",
+   "date": "2026-12-29",
+   "title": "TWRA ANNOUNCES DATA BREACH IMPACTING GO OUTDOORS TENNESSEE PLATFORM",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDVyd2h2Y2tpcGtFODVtMklTLW5mcFFHLWJmNDFDeU5qdVViZ01DNUhaQWZMVUdwdGVGcHdqS3Nkb2VacXVOcDQ3TTFEbDRUdkxqZ0YxY09xbDFYTEVrcTNxaG8yX3drRVlDVkNOTENoTFZYd1MyWGthOTFDdFRuNmZWSGZKVUpLcFVtWlIxdzdXZERwRXhF?oc=5",
+   "source": "3B Media News",
+   "src": [
+    "63ec5c1f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Tennessee Wildlife Resources Agency",
+   "date": "2026-12-29",
+   "title": "Tennessee Wildlife Resources Agency says customer information compromised in vendor security breach",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnl0U3dDU21pblE1UThjZi1DZWNweEh4UElOTWc0akZrYTR0OWl4MFp1blNza3VTYXBCcWRHQ0VQV2lISEVlUGliTl9hdVhiZ194MjFoZ2ZZV0hfWG1sbm43SVoxMWt0Z0g2SU9LVUJPcWZwTFdtUTNJczd5QUVxU3BXeGg5MTFUWDlUZ0hVZGNkVWJRRG9uelFoOUxQZHhteG9aNEZndVEyR3lFUC16U2RweHk0dkxHRTZZM3I0S1JicDZzUkZwYg?oc=5",
+   "source": "WSMV",
+   "src": [
+    "74a8e2c0"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Simpology Loanapp",
+   "date": "2026-12-29",
+   "title": "Simpology Loanapp Cyberattack: 12 Days Offline",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3YwSHlsa3RwVUpYaE5KUEtIU1JkajMzcHJIVGE4MkZUcFBnMlVuT244aVRhVXR3RjBISmVPak03WngtUTd3ckVUYlZ3U25DV191Q21rbVdSbTZoRFQtQnR5QzI5eGpnUTdhZWpnQm03TzVZRFI1dmZmTGVFTGVfdDNGbV9IeUNrcllzVjFXS0doLU1fLWFIX1ln?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Nvidia",
+   "date": "2026-12-29",
+   "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "220a89d5",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Nestlé",
+   "date": "2026-12-29",
+   "title": "Nestlé Cyberattack: A Close Call for Food Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmtJbDM1bHYxYkNRUmVEVE9fSTJ3eTRMSURlNmVBMmdtYkZObHpTdTBDYzUxakpjVGtiOUdkemR6ZnBUcnZBZ3I3RGhZcVNoRnp0YUlDSjVvQWZtRC1ldlRMRXllQmN0SXpEaFlMTXFqRUlhSi1xWThodHdsYy1fY3YwZjZrUS1y?oc=5",
+   "source": "The Food Institute",
+   "src": [
+    "b147a2bb"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Maine",
+   "date": "2026-12-29",
+   "title": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkpybC1HM0VNaW5FQ3JzcGNlbkdkRWU0R2pSbjUtQjlvM0lBN0tHU2pHNWszVmxCUE9sVWFXc3I2alFHT2ZjSkdoNHRUN1ZFMjRYLWpnWEFJMmRpc2dXU05DVkZ5U0RWN1pnVVF2b2I1WUdBQ3pnTTBTdlBid1k0TGhYOUhTb0hBWFNkVWNvOHV0Um9HZGRVaWlQR1A4dmd2VEszUTMza0JydUx4Y2N2OUEzOA?oc=5",
+   "source": "WGME",
+   "src": [
+    "cd1dc763"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Endowus",
+   "date": "2026-12-29",
+   "title": "Endowus hit by data breach after security incident involving third-party vendor",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aRmlMeTZYU3QxUmJ3VGRsTDF0WFpkcTJ3T3NORTdEQ1VrMjFyVHpfajkzUG83VWViUXNQYXctWXVtNWR6dWtFVnh4MEljbUZ1UWRMckZma05QWXV6ZS13SXBKd09iLU95UkZrQ0hFZFhHSHBVWWtiRHlUSXhZZw?oc=5",
+   "source": "Yahoo News Singapore",
+   "src": [
+    "db00da3d",
+    "f0158702"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "DaVita",
+   "date": "2026-12-29",
+   "title": "DaVita Data Breach Settlement: Who Can Claim by January 19",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pY3o1cUV3b2h6aWFNSDEzYzVNdVBTUGZRSGppazhHZXdGUXlYU04teTBCZHMtUllLUThsMHhzXzBULS1YU2hQMzA1eFU0NnhKVnFvMmFHcjhpYm5WS0NBX2tIYVd4aWNBQjFsTg?oc=5",
+   "source": "Digital Boom",
+   "src": [
+    "0bed775d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bandhan Bank Under",
+   "date": "2026-12-29",
+   "title": "Bandhan Bank Under Cyberattack: Fresh Breach Sparks Alarm Across India’s Banking Sector",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRWRnUHN1S2RrOXpmdDdlV2lMTU92SFR1TnpzOE43Z3NhdGRmcTFjb0dkS0t6VDROYUVETURsNGhJdUNjdndGNUJuZnFtZF9CeklOR1paN1hVWG1UNzczS1QzSWVrbXlia1lLU3VjNGZWa1lLOEZQMkZka3hBczZ2MVJpaUVTSWNrTklCSGJIZUx5Q18xUFpKNHFmbHNsT0tuLXJYaENsT0tiZzVfV0ppSnJNWHFnTnJ0WFRYeWRuQQ?oc=5",
+   "source": "Open Magazine",
+   "src": [
+    "add8d254"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Wyoming Governor Declares",
    "date": "2026-12-28",
    "title": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call",
@@ -98,6 +209,18 @@
    "source": "Cowboy State Daily",
    "src": [
     "dc10e48f"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Wyoming",
+   "date": "2026-12-28",
+   "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWI1RzRvY1V3ZEl3SGctd1RUeUFuSGlDenRVNFRjM291R3dzVldKU3VMUVdVMGxMaFBWVkw0YldnQVRScnVObzBpdExXU0lmSy02NTNFOHJLQS1NazdrTEhNVUlXbWpINmdLemR3dXhncy1Ec0N2eTZmV0RuNkRnLThTMjdFb2xtd09UTmhBNmduVjNMYnFKRVRuNEwzUQ?oc=5",
+   "source": "WyoFile",
+   "src": [
+    "9ff77b77"
    ],
    "sources": 1
   },
@@ -133,9 +256,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU5qTUlnTHZBTWlnV1BuTDk3TmpBREl1NlhZd2h1QWsxTEdsNlBsSGlBbUNRMUxrWmgwWnlFd3RCRGw1YmlRQnRoeHd2aFg0NGYxeXFKS1JzX3htUzFqenBBVWc2X2dnNVhTNWdQTzM1T2YzelpYOWlsSnNuX0ZoZ0tqb2g2d2JDcjhVbFhTa3F0RnVYWFRfVkNOTXVId2R5UVlXek15T2k?oc=5",
    "source": "KRXI",
    "src": [
-    "d7383cbe"
+    "d7383cbe",
+    "d7d38af1"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -159,13 +283,15 @@
    "source": "Reuters",
    "src": [
     "5510cef5",
+    "7c97100c",
     "8382174c",
     "890525d8",
     "a2573de1",
     "bbc8ff32",
+    "bd7400e0",
     "cfc2aaea"
    ],
-   "sources": 6,
+   "sources": 8,
    "scope": "000 customers"
   },
   {
@@ -176,9 +302,10 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZV3ZJdHN4dDhKTGZPNFR5VU9laGJVbjFLSkVHdnNqN0RiRlVkWDBJa3BfWWlTSm01d0hQS2NaZWY2YTVrMnlYdGJhNi1zck5sTUNRc0ZsZzNVV3EzTXMwLWV3?oc=5",
    "source": "POWDER Magazine",
    "src": [
-    "43efdd66"
+    "43efdd66",
+    "cd1dc763"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -217,6 +344,21 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "Standard Chartered",
+   "date": "2026-12-28",
+   "title": "Standard Chartered Suffers Digital Banking Outage in Asia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjNLNS0wU0FmMklNeE9PSEJHMldXX0tIMHE0SUg2aUo0ZlhWMlNYVUM0V25zRnNVZThXU3ljNV9xcFBXY1h0WTJOR2xNNzg3NVF1Zzh6a25ZclQ0VlVwQl9pX2h5TlhYZFlTZHo2anBVc2JOZ3c1TC0tY1ZBZFdIMFZwZVlkY0tNcWJLcU5GcEdBalBRVEt4Nll0RXU?oc=5",
+   "source": "PYMNTS.com",
+   "src": [
+    "5510cef5",
+    "6c7a4ab5",
+    "7b0c4959",
+    "a2573de1"
+   ],
+   "sources": 4
+  },
+  {
    "type": "breach",
    "org": "Springer Nature Reels From",
    "date": "2026-12-28",
@@ -236,9 +378,11 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUhXWjBLaGtZNGhSRVd1NGc1VU5uRjZsVzU2Smt3S1lGMl8wa3JlaXRvc0Q4YjBOYy1MczFnVlNia2ZqUHZLTElCRjRsRDVXWnFFRjNGcnJ2a3FLaVNlT3lSelRYYk5SWlBsN2ZQaEpsNXM5WUt3aDY4SlRPd1lDOUd5U1p0a0ZjUENSNWRCeW5jV0NjWVE?oc=5",
    "source": "SC Media",
    "src": [
-    "38a56e37"
+    "38a56e37",
+    "8e867250",
+    "a733e798"
    ],
-   "sources": 1
+   "sources": 3
   },
   {
    "type": "breach",
@@ -298,10 +442,12 @@
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHR3UEVGLVY4bHRBNXV1c2xrVHVicWpwZDAzbWJyNmpPYUFBMmdJdGVyWkVRMkJ1NExoNXgxWFVNSkhhbHMydlFVT1BYbVFFR1lJVGIySG05RUl0eEU3N2x4Y2loMW1LbFpHMXV1dUtROTBPSFdXM0UxSXN5cExiT093c3hzck9jbXd6aVBNckNUMkRXX3pEY0RxV0g4QndHWE1ZWHh6Y2dkSDVPQ2k1VDdETTV3aFZYQW8zRXlYcWw1OTgtSi0xRVR3TzZYaUY1MjROV1UyMXg2SkQ4cm1pdlFEbjV2YTJQQThNRWhnZUlCdkVlREHSAfsBQVVfeXFMT21uVkhOZ3F0bnQtNlR0OEZJWjhVTUZXeXVhNkI2bklTTE9RUUFzUVBraFp0aFlyMmhEUThNUTh2aEJwT1lQNTFraVpqemtxTDZEV2F3VFhITjU4NjVENFhBTFVfTUhXVlc3QUdnTDQwYndhZ1JpalJIZ1hWZXRoSlVsV09yY2Ita01UUzI0NGhnN2w5QkdFclRBSmppS25XR3JRZE5RN2xHV0RnVTZuZHJNeVFKVTJGalI5TkJJNHN5c3VZbFFiYXBnT1RWSWMxcTlDd1hFa1VpUFptbjU5MXpKMXNSUjlwWUpjbXkyeDhKeXl3Sm5qaThmRDQ?oc=5",
    "source": "Livemint",
    "src": [
+    "1969eced",
+    "7c97100c",
     "a000c5b2",
     "e78f8e77"
    ],
-   "sources": 2
+   "sources": 4
   },
   {
    "type": "breach",
@@ -311,10 +457,11 @@
    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
    "source": "SecurityWeek",
    "src": [
+    "7c97100c",
     "8382174c",
     "aadcce71"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -400,9 +547,10 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3prdXhYUnVoMkFYVGZVUUZxbzcyY3lURGZBQko5bTNyLTRqckswYldSOWJqMzFkc1FiUEZ1NklXRTZ2cnZ1WURSVXlqWlVnMGozQ1dOdjZyRGRZMEE2T3ZlRFNYb3psbGdyd2FRVVRnTHBKcGUtR0JFeTFpb3pPSDY1cDJQMHltV2dfY1NfNUpVMmVVMzNYeU1zOVVvQ3owNmdERVpHdw?oc=5",
    "source": "LinkedIn",
    "src": [
+    "0a926715",
     "7728240c"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "outage",
@@ -481,10 +629,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -609,9 +757,10 @@
    "source": "NBC 6 South Florida",
    "src": [
     "44a08d1f",
-    "af134d08"
+    "af134d08",
+    "cea17083"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -828,6 +977,18 @@
    "source": "PPC Land",
    "src": [
     "b1cbfe27"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Ansible Galaxy",
+   "date": "2026-12-28",
+   "title": "Ansible Galaxy outage was a security breach via a zero-day, researchers say",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTlZMWlZWTg4b1A5YzNxVkxjSFB5Nm5paXpUcWFWMUVqWG5NaUhNcjZRRnJWalJBZTJXcnBORnVkSlZSMmI0MnBSa3dSY1c3MDZaaFg0VTlTT0FUVmt5MmpLZ3pRejRHOEM3dzJKY01ORUFCTVJHVTdwemdZVWJrMzJ5NHR2RU5feFFXc19yZmRUcUcwVUpCV1d4WQ?oc=5",
+   "source": "MLQ.ai",
+   "src": [
+    "76ab5761"
    ],
    "sources": 1
   },
@@ -3716,10 +3877,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -7186,10 +7347,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -7227,10 +7388,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -10390,10 +10551,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -13869,19 +14030,6 @@
     "437b8e6b"
    ],
    "sources": 1
-  },
-  {
-   "type": "breach",
-   "org": "Carding Mafia (December 2021)",
-   "date": "2021-12-28",
-   "title": "Added to Have I Been Pwned: 303,877 accounts",
-   "url": "https://haveibeenpwned.com/PwnedWebsites#CardingMafiaDec2021",
-   "source": "Have I Been Pwned",
-   "records": 303877,
-   "sources": 1,
-   "src": [
-    "437b8e6b"
-   ]
   }
  ]
 }
