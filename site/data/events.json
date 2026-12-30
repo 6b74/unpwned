@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-30T07:18:50+00:00",
+ "updated": "2026-12-30T19:54:39+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 191
+   "count": 194
   },
   {
    "name": "GitHub",
@@ -50,17 +50,17 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 30
+   "count": 43
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 45
+   "count": 53
   },
   {
    "name": "The Verge",
    "state": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "TechCrunch",
@@ -70,7 +70,7 @@
   {
    "name": "Engadget",
    "state": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Google Cloud status",
@@ -85,10 +85,22 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 492
+   "count": 493
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Wilson County Schools",
+   "date": "2026-12-30",
+   "title": "Wilson County Schools says student information compromised in cyber incident",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXkzcFEzTlNDY2ltbDNILXhBNHJ2RFJFbWJLVVpvVUZYSHZjT2Yyd2hLX0ljMkRKbERQQTIzcTdfOEppek5hdTI2ZVpBSEExMXlBQlZlTWJpVXRkSkd2bUtuSmlQd0hGVnlPNVhUNWdzQnNZaDRXUE51aXd4VDNUcC1aUkllSXJncWNIMkRtSjdQUEI0cGxQS2NpeGIxTmRZOTVYV3M5WUV0QQ?oc=5",
+   "source": "WSMV",
+   "src": [
+    "74a8e2c0"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Village Of Ridgewood",
@@ -115,19 +127,74 @@
   },
   {
    "type": "breach",
+   "org": "TWRA",
+   "date": "2026-12-30",
+   "title": "TWRA Data Breach: 3 Steps for Go Outdoors TN Users",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0lwY1dRRDRKblNyMXBaX29yTU5MRGctNTdSbVIzWHQ4Y0VWSXcwdTFMbkoxaEZPSGtNRlYwSDlLVkN0dThYLWJvSE5YcW40cnBpajFaZ3dVR0R1dEF2SGNNT0k4RF9MMXhQSEUtX0RtTkUzVG5fdnZ4TjI5UDQ4ZXhLODRaT1hRNzF6VlNnLXhNeHlMS3EzcmNjUQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "1f69adfe",
+    "aadcce71",
+    "adcb46b8"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "outage",
+   "org": "TSB",
+   "date": "2026-12-30",
+   "title": "TSB hit by mobile and internet banking outage",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kbTlySmx4U1R2Uk1rak8tdUl6REpIYnI2SVJ0Qk9mRWd6cDM4WC1DcU4tcVlYcTl5N1VJVy1iQWZSekMxbTlBWDhDM2I0aVZWUy1qOWQ5bk1vZm91Z0ZYM2VsYUVScHZSM1Z3VDV4NDNydUJ4UldYYTFn?oc=5",
+   "source": "TheBanker.com",
+   "src": [
+    "74e00464",
+    "87afe163",
+    "e1d3a19c"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Texas",
+   "date": "2026-12-30",
+   "title": "Cyberattack knocks several Texas Workforce Commission services offline",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeS1PTUV0OVZpT0FtRHJKdHAtcE8tRTY0d1FDUm90M0lvT1UyU3p5RE9qZUFOZ0ZyMUFQTnhkenpmQUxtVm51QnRUWVpZMHJhczVVazItQzJBa3FlaXFyMWQ5UkxoYlpLcFBhX1BHamhMWl9Tb1RZS2JPc1h4c1NiWVktZ0paUGhNeGwzcXZQLV9GS0VNbkgwWA?oc=5",
+   "source": "San Antonio Express-News",
+   "src": [
+    "db69b42a",
+    "f42343e8"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
    "org": "Social Security",
    "date": "2026-12-30",
    "title": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnFib1I2RHdfWS1RMlBsVHJnbDljcDU3ZDhadElxQlVzcXhLOE90MWJYU0xjU3c4NGE3T0dBSmJLVUZiSV9wTS1RcG9vTVZha2xsRkN4MllPNFFuQjFIUHUwSWJwSkI3UnExSWpCbGRERWdpZ1dxMnZNNnp2V1FSVERqN0lmWTFuWEJlZ0FUQ0daS2tlbGp1eWRWbVdmd3VSc1NzeHZiRy1pTjFZRkRv?oc=5",
    "source": "WDIO News",
    "src": [
+    "d36ebee2",
     "f55a0084"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "social security administration",
     "ssa"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Slovakia",
+   "date": "2026-12-30",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "source": "The Record",
+   "src": [
+    "1f262265",
+    "915ae614"
+   ],
+   "sources": 2
   },
   {
    "type": "breach",
@@ -155,6 +222,70 @@
   },
   {
    "type": "breach",
+   "org": "RS Group",
+   "date": "2026-12-30",
+   "title": "RS Group warns cyber incident could cost £100m in sales",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZWxJWi1iVGdjMWVlVXIxcU5qbEFaMGdoTnB4Z2d0X05RTzFGZHAxMGx4QXJTSUxVUTVwLXFVV2hfLTB3RE43NXhzb3NlbTZuclJIVzVrQkdJMmVNY1hDVXctVU5tUGUzMl92RmkyRDFycDA?oc=5",
+   "source": "Hacked.com",
+   "src": [
+    "2db62998",
+    "5325de66",
+    "f9be5969"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Riverside Resort",
+   "date": "2026-12-30",
+   "title": "Riverside Resort Data Breach Settlement: Claim About $50 Without Receipts by January 4",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vSjA2aVNJUENRdlFTbFNFNkFtenh5ckpOZ1REdkEzaUNocTNXcldKdFNfbUwwLS1WMjlNZW13OEEzaFNzVVZXcU1Ra1pDQmxEWGxoMGpIemZ5bXVVWGNuLXlzMXZmOXJScWFsZ01OUkYtekg1d24tZ2E0c1o?oc=5",
+   "source": "Digital Boom",
+   "src": [
+    "0bed775d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Quest Diagnostics",
+   "date": "2026-12-30",
+   "title": "More than 200K Texans affected by Quest Diagnostics data breach",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+   "source": "The Business Journals",
+   "src": [
+    "b4ee3115"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Premier",
+   "date": "2026-12-30",
+   "title": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGd1NWNMS2x6VTlEemcxODU1NHJpX3FfakdHRkxROS1tR1VuT1FxUEtCc2RsYlU0c3FqYm9wRTdpdmx1UGtkV3J2UHVLaDVvc0cyeTV0TnVFeVdGenEtb2NEQnlfQVZiUlVYMXlnQWJldXRxWmdoQzZBNG15ZTBwNl9vREpzaVN3QXdFd19vT3pNbVRoTVZMR2FMUmlua0VxWTI1QlNDUVF3Tjc1Rm94LVFpQ2hLdw?oc=5",
+   "source": "Bloomberg.com",
+   "src": [
+    "b1166d62"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Netflix",
+   "date": "2026-12-30",
+   "title": "Netflix Is Down Over 30% This Year but Here's What $1,000 Invested 10 Years Ago Is Worth Today",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQXzlmNl9OMC1aMldpRGNhVm5UTDBveVUyazRLd0FmYU90ejVwNzlNc09IV0gwcmRzZl9lQlAxVk85TXdQT0IzREFacU96azJob3g1bVRhSzkyNGZMNXlmejBxVTRFdkFOR1p5LVJ6cV9vZ19sdDdQM1VJejRFX1BWMzhDM2JXbUNoRzdxLWNOWEZ0U1ZJWmdyWHBVM2gzSUs1RzFDeHNlVjdBNFBsSTMyb012aHpHN1FXeGUtd2RjbWdIUHdTUjhTaV9kNXlIU3M?oc=5",
+   "source": "24/7 Wall St.",
+   "src": [
+    "12d7d60d",
+    "220a89d5",
+    "9249a21c"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
    "org": "NEOWIZ",
    "date": "2026-12-30",
    "title": "NEOWIZ discloses data breach at its Pmang game portal",
@@ -162,6 +293,66 @@
    "source": "Inven Global",
    "src": [
     "37f2c10a"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Lantern VPN",
+   "date": "2026-12-30",
+   "title": "Lantern VPN data breach leaves Android downloads at risk",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRkNEcUdSeXV6WkkweWVwaFJ3ai1YUngzLXRiREJ6Tl83Zi15aVAzdFZTckZPeV9BZVFFRlY3MFNOaUlwcmthWlkzRFAxRWNwVEE1bXhRMUk0c3FzaUp5YlBfQTM2U1JyUVkxQklwU3BpdlpQQ3FpU2JBRy0yR003eFZENA?oc=5",
+   "source": "Bitdefender",
+   "src": [
+    "ba242807"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Kane's Furniture",
+   "date": "2026-12-30",
+   "title": "Kane's Furniture Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdGpkaDZULVI5b0tCMVVscVRkRktoblpUclpISWY2X0ZkWVNBNTRRXy12Q1BTM2s4TkpQbUVVM3I1NjVwMVd1UjlBUUJObEtydWg2Q3JIQjhXZV9kd2dSSGRiWGVObmh5UWFJUFQ5TVEzakEzSlVQQ0RNYWF2UUE?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Italy",
+   "date": "2026-12-30",
+   "title": "Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVRObGhqaUJGMVRLbEJCT2prbkZKZl9Db3RTNWgxSkZXaWgzTURjaEVOZWI1dXI5VDIxTkk1cmktQmdkYUJSa0ZrTHp2Z1pqLWVDUkN1SHdjcW93U3FsRExLa2Z5ZXFjRXJGVkV1VlREVHBKOW12R2RlcEhnNWYwMUpIcjdEejdOSXRXanQ2S19NdjFsZHl2YzRza0Fka0tHTnJkRU1GbW84cG8?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "India's Jio Financial Services",
+   "date": "2026-12-30",
+   "title": "India's Jio Financial Services reports cyber incident at payments bank unit",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3JXdkJHcmhXTlRzM0RBMGxtNzlEYU00czA5SkhQa3Q4bmZHRzFfTVlCaGl6WjMzbmNXSWtnUnFrLXp0TWhxR3owQl9lTDh3YnQ0cm9jR1M2TnB1MGFudE81VkNtQmwxbTc1MlE2Nk5aa2JGSFl1S2NkY2UwM0VaLXFMTDdQYjZxYmtIWWtvZ1Q3Q1ZORXJDeVRmUEVrMzlvWXNuTmJ6eG5BQmJEaThfeUJVQ2V0QVFod3lKQkh5azVnQQ?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Idaho Fish and Game",
+   "date": "2026-12-30",
+   "title": "Idaho Fish and Game investigates data breach into third-party vendor",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzh5MmM5N0hNeERtRjB0QzdUWGtEbjhvRGxfV0JWLWtRWVhpM2V1N0pQY29MMmx1akhvU0YwV0V5UjJFTjNmNDNSYlRaYUVPMFFlVGx1QzNjQnF2N2t6UDNaSjJYSnM5dTZMV3oydHFMSjlOUEJ0cHJxal9PSmd0VnlMSENQSXVXOWhqTTFnRnpOcW14YVp2TFUtRTFfLVpfOGQ1Zk41QWcwYTlsV3g0cllDWEdJMGVuTng3S1pwQnRjSWJQUk5Cai11bnd3ZU15ZENOUTBwM2poNE0?oc=5",
+   "source": "NonStop Local KHQ",
+   "src": [
+    "1d037592"
    ],
    "sources": 1
   },
@@ -179,6 +370,67 @@
   },
   {
    "type": "breach",
+   "org": "Gain Servicing",
+   "date": "2026-12-30",
+   "title": "Gain Servicing Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44bHJmWjBZTnhoMTZjdDRkZkpZazcwcEhqREFIVnFEX2xOczFlRHR4RkN6RktPeFJub3oxQUdSbWpFZGxpTlBsWGlmWTlPbVhqckJsLTI1akZkRmlzclA1d1NoN3NVdmpWRFJoWnRwOGI0SEF4VmRiNHdGcEFlQQ?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "FWC",
+   "date": "2026-12-30",
+   "title": "FWC data breach: What Florida law requires agencies to tell you after a hack",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZGYtTlNEdGFWNXpRUUpGRjhldVVyUC1XQVZERVBwX2dwcVpleVZJVzJJMUw1dzU2SmlNcHhhV1AzTWtSY1RweEFOSElXcGw1OG1ybWhMR1MyMkNnZ0xlNV81V3BwMFpuQWx5cXNWM3FvSEFVWGQtWUQ2RmpBR3ZmTzlVaC1mS0w0eG1RZHZwYTJFOFpwaGFXcTgzRFhnOFFRSlBwbWpxbllaSmtPbW0takpPQmFhSmprS0tMQ2NjMklQTXdsYjFWLS1FYW85anFxams5ZkQxUmJaWFdG?oc=5",
+   "source": "WPEC",
+   "src": [
+    "b9bd9dde"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Fujifilm and",
+   "date": "2026-12-30",
+   "title": "CLIMAX INC claims cyberattack on Fujifilm and threatens to leak 17.5 GB of stolen data",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTZ4NDFQazkweTdRb0J4QTRPVkxZdmwtUEtJa09nb294UmR0MmVkalpRSnY2Q1NyMm1lblh3cVptVlJUWGpydkRTOFVxbGNtdTdmTktCeWNJeWJ6eGNCUXV6WVdsODZoWl90N2hWRWRwODQ5Mk9Bc3NHMEdBeVRZeHBueF9UV19EU1o2ZHVaaG9Ia1QxdGRrUXphU2NrTXpJblJnYUdHWjZWRTFkMGU1cmVqam1nSWlkeC05ZEFULXQ4WjU3SlAyZVNBNEpOYTh2MUVV?oc=5",
+   "source": "Escudo Digital",
+   "src": [
+    "4471b978"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ezTaxReturn",
+   "date": "2026-12-30",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "src": [
+    "8382174c",
+    "eefa1f74"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Empower FCU",
+   "date": "2026-12-30",
+   "title": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanN6VHpmbTJiUGxMT3c2NTN5NndVZm9WNENIQXRkdG5DY1RkSmFILTJVRzRNRVB5VWhvVTloWU9JdzVYMDV5V0wwUlNKVUxLX2xUWTNBNTZVX0NZRWdGbTB2Y29xZnA2SHljZk0tS2FNZ3ZKc2xkajJIRERJa21yWUp0QWFnWGRSRDFDT0E4QWhvOF9PLUxabXAtZVdISWs?oc=5",
+   "source": "CU Today",
+   "src": [
+    "c01fa5f5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Embers Credit Union",
    "date": "2026-12-30",
    "title": "Embers Credit Union says they are prepared for a potential cyberattack on their institution",
@@ -186,6 +438,78 @@
    "source": "Upper Michigan's Source",
    "src": [
     "7d0c8682"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Deloitte Japan",
+   "date": "2026-12-30",
+   "title": "Deloitte Japan confirms data breach affecting 1,604 recruitment records",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMmZJTTFEVkFaNnl4bVhmTGllQnZ4dUQ1SEUxbUpHbWs4c3RNalM4elNRNkQzRlRXRTI4VENKODF4cHZ0YnRBVXM4b1lYYzlHN3BrMUs1ZjNqcVFiQWZRNTBZbldUM3J3cUV0UTJCdWFEM28?oc=5",
+   "source": "https://www.big4news.com/",
+   "src": [
+    "bcb78aa1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bitcoin.Tax",
+   "date": "2026-12-30",
+   "title": "Bitcoin.Tax data breach puts entire customer database at risk",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JWE1ENEoxQk9rQ191cjU1Y1RVbXkwd2NjcExHektRQ0w4bGlLTjZyT1BUdjhHZDFCb0hNRWJoeGRTcWc1ZVdIdTZIZEVJbVpCcFR1T3ItMUtOUjV1eEtCVDhmdExMcWZ1NDlNd3BB?oc=5",
+   "source": "Crypto News",
+   "src": [
+    "b5c4e92e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Baylor Scott & White Health",
+   "date": "2026-12-30",
+   "title": "Baylor Scott & White Health Data Breach Impacts 7.97M",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJeEhYN1dQenI1Q2ZXVUFBYzhXNWJ4amtnNG5VYURES3oyWTdVelBEM2ZsdVh5QzVyVnZaNjhmVXplZ285M3E1YWNvNkd6NzF1cjh5REpySWlXRzhyLXZObzhzajFPbG9ZbDlqSlJxSVotZFE?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Baylor Scott & White",
+   "date": "2026-12-30",
+   "title": "Baylor Scott & White Data Breach Lawsuit Investigation",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDlWanNKWVdOVm8tcnAwUnI5STUzMVNSblNVcEpFV2VJSS00UGlYUzJ5NEZuTVcxUHotcU5vU0Z5QXF2NHJHR29xYlNNRGtlZkdPOHFYRGFVZnZORmJrcXg0WnY2TGY4LUo4MERCcnRfdlBldW5ocFRwMzF3N28xSjZhMA?oc=5",
+   "source": "Claim Depot",
+   "src": [
+    "eefa1f74"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Bank Of India",
+   "date": "2026-12-30",
+   "title": "Bank Of India Hit By Cyberattack, Hackers Drain 67 Accounts Of Rs 5.22 Crore",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5",
+   "source": "NDTV",
+   "src": [
+    "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Apache Software Foundation",
+   "date": "2026-12-30",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "src": [
+    "dc060432"
    ],
    "sources": 1
   },
@@ -381,9 +705,10 @@
    "src": [
     "220a89d5",
     "9fda6320",
-    "c9a4d6e0"
+    "c9a4d6e0",
+    "fb1422df"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -446,16 +771,23 @@
     "11420e1a",
     "1c348bde",
     "220a89d5",
+    "2dff2e60",
+    "8043d303",
     "862bb882",
+    "9c49fb9d",
     "a000c5b2",
     "a2573de1",
+    "ba242807",
+    "c27f601d",
     "cc9e7777",
     "d2e237d7",
     "dafe4127",
+    "db1b5e77",
     "dc060432",
-    "e5319be8"
+    "e5319be8",
+    "f20382f3"
    ],
-   "sources": 13,
+   "sources": 20,
    "aliases": [
     "google search",
     "google drive",
@@ -560,9 +892,10 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWI1RzRvY1V3ZEl3SGctd1RUeUFuSGlDenRVNFRjM291R3dzVldKU3VMUVdVMGxMaFBWVkw0YldnQVRScnVObzBpdExXU0lmSy02NTNFOHJLQS1NazdrTEhNVUlXbWpINmdLemR3dXhncy1Ec0N2eTZmV0RuNkRnLThTMjdFb2xtd09UTmhBNmduVjNMYnFKRVRuNEwzUQ?oc=5",
    "source": "WyoFile",
    "src": [
+    "220a89d5",
     "9ff77b77"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -691,12 +1024,13 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjNLNS0wU0FmMklNeE9PSEJHMldXX0tIMHE0SUg2aUo0ZlhWMlNYVUM0V25zRnNVZThXU3ljNV9xcFBXY1h0WTJOR2xNNzg3NVF1Zzh6a25ZclQ0VlVwQl9pX2h5TlhYZFlTZHo2anBVc2JOZ3c1TC0tY1ZBZFdIMFZwZVlkY0tNcWJLcU5GcEdBalBRVEt4Nll0RXU?oc=5",
    "source": "PYMNTS.com",
    "src": [
+    "02a5f9c5",
     "5510cef5",
     "6c7a4ab5",
     "7b0c4959",
     "a2573de1"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -732,9 +1066,10 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVlpUOGptU3lXMy1tSkZlQ2tBbE1QMzdQemtpdWlIbEJJZXJidmhFTFFia3AwTGdkQ1hKNDFNWlpMQm11bVRYUVJHRm1ab1RhbXZ1c0xiSWlTN0V5anNfTDlxV2toWlJzT3BRUV9YeWMtVnBWVEhxcGJKeDk5czE4emhzSFZQZWdka0RtdE05Mmt3OUlSekZETi1DVy10NjVTWDBKXzJ1Vnh3R0NFTzNfcldfaDJjMGvSAVpBVV95cUxNeTd5c0U5WWl3cW5tU196S3A4TmdaeHFTa0MxR0tScEMxZDUtbnl2aE5PVkc0TEJXdkh2TjE1MEZDZk1ETUN1cVlEVktJMmJyeVlzMGhxU2NGcGc?oc=5",
    "source": "MLex",
    "src": [
-    "a46b99a2"
+    "a46b99a2",
+    "b4120823"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -887,11 +1222,12 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3prdXhYUnVoMkFYVGZVUUZxbzcyY3lURGZBQko5bTNyLTRqckswYldSOWJqMzFkc1FiUEZ1NklXRTZ2cnZ1WURSVXlqWlVnMGozQ1dOdjZyRGRZMEE2T3ZlRFNYb3psbGdyd2FRVVRnTHBKcGUtR0JFeTFpb3pPSDY1cDJQMHltV2dfY1NfNUpVMmVVMzNYeU1zOVVvQ3owNmdERVpHdw?oc=5",
    "source": "LinkedIn",
    "src": [
+    "082c2dd7",
     "0a926715",
     "7728240c",
     "c69e8eea"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "outage",
@@ -976,8 +1312,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -991,9 +1327,10 @@
    "src": [
     "43a4d05f",
     "5510cef5",
+    "a2573de1",
     "b1166d62"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -1190,9 +1527,10 @@
    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
    "source": "The Record",
    "src": [
-    "1f262265"
+    "1f262265",
+    "eefa1f74"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -4226,8 +4564,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -7696,8 +8034,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -7737,8 +8075,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8559,6 +8897,19 @@
    "source": "The Record",
    "src": [
     "1f262265"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Vail Resorts",
+   "date": "2026-12-01",
+   "title": "Added to Have I Been Pwned: 8,945,406 accounts",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Vail",
+   "source": "Have I Been Pwned",
+   "records": 8945406,
+   "src": [
+    "437b8e6b"
    ],
    "sources": 1
   },
@@ -10900,8 +11251,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
