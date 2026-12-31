@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-31T00:51:43+00:00",
+ "updated": "2026-12-31T06:51:39+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -55,7 +55,7 @@
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 49
+   "count": 47
   },
   {
    "name": "The Verge",
@@ -91,6 +91,81 @@
  "events": [
   {
    "type": "breach",
+   "org": "Zoho Corp",
+   "date": "2026-12-31",
+   "title": "Zoho Corp suffers data breach, customers' data exposed",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXA3OWFLOWl3dW5aNDBXTmxfeU1PWmt4Zkx0ZUdQTTNpUVA0Rkt5V2JMcDY1bnRKWGI3WldnaTJLNnFEVmxvWno1VEp6XzRVZXUxNUNyM0pYai16OUdfV1JrZzJzclZhNElFemJ2RHlqanc5dC1xNnAxM21KeElRbmlEMkY2dHItWkNqM2lYMXpKX0ZyRU9tVjNDU2xjMVh4aXc?oc=5",
+   "source": "Deccan Herald",
+   "src": [
+    "a3dc68aa"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Zoho",
+   "date": "2026-12-31",
+   "title": "Zoho confirms data breach after phishing attack compromises employee accounts",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1ZnNC1jcjJQVWR6WllNYV8yb2V0QnJNQVcyREZNUllXOUszaHhHN3RVMUxsNjdQOW1TVm1aMndIT2hrTzFkOHo1TGRhcUR4cHQ4Tjc2Qjc5aWc3cFlRaGhUWmV0ZzlKNlQyNUJMU1lGcmk4MVpnX25HS1J5LTNxNC05YTNLbFNuOUJiR1l1V1ZvTEtiU25hSmEwc2kyUTJlRDE0?oc=5",
+   "source": "CEO Economy",
+   "src": [
+    "0a926715",
+    "7d10f35d",
+    "8e9ce447",
+    "9297ac03"
+   ],
+   "sources": 4
+  },
+  {
+   "type": "breach",
+   "org": "White",
+   "date": "2026-12-31",
+   "title": "Baylor, Scott and White reports data breach",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1NYNXI3VHRmSzMySTI3VW5TakI1SE9BVTdReTJGVlo0UDlSY2lEcDM5Um9icmZINlNsTTEwRW1sMG1wTVFUeFVYOGNvczh1OE9ZNlQxZnZCM1p0YzNmdUxNS3NZUHJtbnRoNFEtUy1nU2M4R2M1QnZCaWpaYm5BU2d2c0FOdkt1bHdFa0t3cmVUUkxvM1N0RjJZNy1LUVVMN1lHMDkzeXpSX0VNVkVZeldvTnRoQQ?oc=5",
+   "source": "WFAA",
+   "src": [
+    "51331256"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Scott",
+   "date": "2026-12-31",
+   "title": "Baylor, Scott and White reports data breach",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1NYNXI3VHRmSzMySTI3VW5TakI1SE9BVTdReTJGVlo0UDlSY2lEcDM5Um9icmZINlNsTTEwRW1sMG1wTVFUeFVYOGNvczh1OE9ZNlQxZnZCM1p0YzNmdUxNS3NZUHJtbnRoNFEtUy1nU2M4R2M1QnZCaWpaYm5BU2d2c0FOdkt1bHdFa0t3cmVUUkxvM1N0RjJZNy1LUVVMN1lHMDkzeXpSX0VNVkVZeldvTnRoQQ?oc=5",
+   "source": "WFAA",
+   "src": [
+    "51331256"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rhode Island Court",
+   "date": "2026-12-31",
+   "title": "Rhode Island Court Cyberattack Halts Hearings",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZllTQklWQ3llV2NTeFBhdXBWbUNuNjJRX3ZvUW1RZTRNaHpkZExqdkN6V2JIQXpZQWE1ME01UHp3NlBGMEhZeW1BQmE3MnpWdkU4OThCclVuZjlEY3owZHZ1anRsczRzM2Y4dWR6NTdYMUFGRUhHQlpRTWk1SFdEUA?oc=5",
+   "source": "remio",
+   "src": [
+    "a733e798"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "NAU",
+   "date": "2026-12-31",
+   "title": "NAU reports cybersecurity incident as University of Arizona continues to deal with cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcURxOGdjOU56SU85UncyUVEyQ3RSVjRZa1FDTmMzdDlMRU1rVVd3c05pd0htZkRadnFNVUx2X1dvVzFHWjBrOE9kd3Z6XzBMaFprUUZlU19UNTNuMkNrRmR5cEZTci1wc2FoX251cy1tWWxobEV1ZzdZOU1Gdms2b1FnSnlNVmJSMGxSUm1Ec1BzUThBVXRFQ3Q0M0ljSGVjY1d2OUtBcURCNEd4SFJXekMzZHgzbkJEaFlNOHdFSHVPbUxpVXdBcFVPbmFtME9lb3NZVGVQZms5ZXkzUnRYSnF4Mkt6X2JuaGdFX0Z6eEJvZlZid0RKdHZTbDd1eXNmTm5CQUszLXRENHBPTmc?oc=5",
+   "source": "12News",
+   "src": [
+    "d1f8efed"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "How Wyoming",
    "date": "2026-12-31",
    "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
@@ -103,15 +178,52 @@
   },
   {
    "type": "breach",
+   "org": "Hazel Health",
+   "date": "2026-12-31",
+   "title": "Hazel Health data breach affected about 570,000 current and former CCSD students",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcnVvMGd2Y1B5SUtqc0ZwN0F4UEl5WW9LVnV3MFBlYmFPSUtoZHdDRW5hNDhrcGVuRWRfSVZZbFdjemhkcG91bXpxU0ZxZWdyQTEwREVVcUNFNW8yM21zUklEeHlQUU53RTBjWmJGQ1lPWUNWSGVabzNZZ2hSVE5uSGZKcm9mWGt2MjRqRnBINHF6MUU2NndOd3laYjhVWXF5R09uV3ZjY1BMSTY0RkxJ?oc=5",
+   "source": "KSNV",
+   "src": [
+    "9345ad47"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Care New England",
+   "date": "2026-12-31",
+   "title": "Care New England says they're investigating potential cyber attack, no threat to care",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYTQtZGxJdXBET1hVZndkc0dHSFdqdW1mMHEzaWthVDNtRGhvenVnSmJGWnNkN2VkRldidlZMUEJoMmRmWUxHcTlyOWZtSzV0cFl3b1FnM19sR3VVYWU0TEFuX1ZGcDBCS2ZDay15NVNoNTNWMkNrUjlMd2c5N3ktTEhhMndJeWsxdzlqYWpsX0JuQWpLY19Nc0RDSVM1VEVBTXUxSEYzOVFPVFJ4Q2Y4aDdCRkRLWXAtZGRpX3NyWEhYOWdDX05qZE5yMzQ?oc=5",
+   "source": "WJAR",
+   "src": [
+    "2214aeaf"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Baylor",
+   "date": "2026-12-31",
+   "title": "Baylor, Scott and White reports data breach",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1NYNXI3VHRmSzMySTI3VW5TakI1SE9BVTdReTJGVlo0UDlSY2lEcDM5Um9icmZINlNsTTEwRW1sMG1wTVFUeFVYOGNvczh1OE9ZNlQxZnZCM1p0YzNmdUxNS3NZUHJtbnRoNFEtUy1nU2M4R2M1QnZCaWpaYm5BU2d2c0FOdkt1bHdFa0t3cmVUUkxvM1N0RjJZNy1LUVVMN1lHMDkzeXpSX0VNVkVZeldvTnRoQQ?oc=5",
+   "source": "WFAA",
+   "src": [
+    "51331256"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Woolworths",
    "date": "2026-12-30",
    "title": "Woolworths Says Cyberattack Caused About A$1 Billion in Lost Sales",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWklMY3MwMUlodXdNb1VjSGE4cjVwVkZmWm44ekVwZ0VtYnNuc0trR3ZPc21SeWM2UTlKVzFjUmlPLThEU3NTT2lxYU96ZTRkVkUzRVhTUUFwQVhJTzRVamVJUWQtSkVoeTNsdllFWkdVbUExX1ZraUFfOXRyaFJ1VEFfSHEwTmEwMFV1X2kyd2k1aXBqV0h6X1Y2azZ4MkltRUp6UF9xdGdlcVFzNjhIcGVkQ3hGSGdkeFJDY2tYVWZsYnpxUVN4UQ?oc=5",
    "source": "TradingView",
    "src": [
+    "35ca10ab",
     "5510cef5"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -121,11 +233,12 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXkzcFEzTlNDY2ltbDNILXhBNHJ2RFJFbWJLVVpvVUZYSHZjT2Yyd2hLX0ljMkRKbERQQTIzcTdfOEppek5hdTI2ZVpBSEExMXlBQlZlTWJpVXRkSkd2bUtuSmlQd0hGVnlPNVhUNWdzQnNZaDRXUE51aXd4VDNUcC1aUkllSXJncWNIMkRtSjdQUEI0cGxQS2NpeGIxTmRZOTVYV3M5WUV0QQ?oc=5",
    "source": "WSMV",
    "src": [
+    "6291ff2d",
     "6cde8cd5",
     "74a8e2c0",
     "f42343e8"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -191,6 +304,18 @@
     "e1d3a19c"
    ],
    "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Third-party",
+   "date": "2026-12-30",
+   "title": "Third-party data breach compromises FWC customer info",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52QnU4Y0phY2V4TzN6UFp1VjQ0aHZ6YXlIWHM0dTdoMVZaQ1AzemtBYXB2MkROMlAzcjNwa3liVjMwR0k2Yy00V1lBNy1mRVRyanhuWlF4RkpCaGt5anh6V2hXenU3d9IBa0FVX3lxTE9vMVBQenEzbERELUkzRklvQ01GRHloQ1lieVIxTUstTFpSUGVFbllmX2dwSEdFZG9hcUtQTGxncEhUR1FrSV9PZWU2OGNza3B4UHp6b0NtbUhrYWZpQS0tSVp3TkFCMEduWmtj?oc=5",
+   "source": "FOX 35 Orlando",
+   "src": [
+    "845a760f"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -586,9 +711,10 @@
    "source": "Claim Depot",
    "src": [
     "0aa55eb5",
-    "eefa1f74"
+    "eefa1f74",
+    "f921b54b"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1423,10 +1549,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -1478,9 +1604,10 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mMW1pX0o5ZUxNVHF4QVdqeURXTm9xVm9wSlpPVkVtbC1maF82dEpyN1BiNHlCNzNaZmdJVmNEaGI3N1dVYlZ6NzBPZUlVQUVJOEFqR29XRnJrUkdLc0ZzbGRWUkQ2VTh0b1piY1E4aXRuOXhrRmlSc3JfZE4?oc=5",
    "source": "Hacked.com",
    "src": [
+    "4ca73234",
     "f9be5969"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -4675,10 +4802,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8145,10 +8272,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -8186,10 +8313,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -11362,10 +11489,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "whatsapp",
+    "messenger",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
