@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-30T19:54:39+00:00",
+ "updated": "2026-12-31T00:51:43+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Google News: outages",
-   "state": "ok",
-   "count": 43
+   "state": "fail",
+   "why": "IndexError: list index out of range"
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 53
+   "count": 49
   },
   {
    "name": "The Verge",
@@ -85,10 +85,34 @@
   {
    "name": "Have I Been Pwned",
    "state": "ok",
-   "count": 493
+   "count": 492
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "How Wyoming",
+   "date": "2026-12-31",
+   "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcENHamVDcmhUS2FIZWVRdmREOXBIOG9rZnI2SDNZWDdQaGlONGlBQVA2RHR1cGw4eElodDVXanptV0xtUGJwY3RvdVczSWtVaklOWUdCUHZpX2twWjVkYlJRVTRyeUlDTHhYUWV1UUJ0TEZyam9lcTlxSGVlZVZ3N1RZbXc4akFlanFJX3VKdnpLQTdJa2ZUcUVLYXE4ZnU1eGx1alBn?oc=5",
+   "source": "Yahoo Finance",
+   "src": [
+    "220a89d5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Woolworths",
+   "date": "2026-12-30",
+   "title": "Woolworths Says Cyberattack Caused About A$1 Billion in Lost Sales",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWklMY3MwMUlodXdNb1VjSGE4cjVwVkZmWm44ekVwZ0VtYnNuc0trR3ZPc21SeWM2UTlKVzFjUmlPLThEU3NTT2lxYU96ZTRkVkUzRVhTUUFwQVhJTzRVamVJUWQtSkVoeTNsdllFWkdVbUExX1ZraUFfOXRyaFJ1VEFfSHEwTmEwMFV1X2kyd2k1aXBqV0h6X1Y2azZ4MkltRUp6UF9xdGdlcVFzNjhIcGVkQ3hGSGdkeFJDY2tYVWZsYnpxUVN4UQ?oc=5",
+   "source": "TradingView",
+   "src": [
+    "5510cef5"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Wilson County Schools",
@@ -97,7 +121,21 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXkzcFEzTlNDY2ltbDNILXhBNHJ2RFJFbWJLVVpvVUZYSHZjT2Yyd2hLX0ljMkRKbERQQTIzcTdfOEppek5hdTI2ZVpBSEExMXlBQlZlTWJpVXRkSkd2bUtuSmlQd0hGVnlPNVhUNWdzQnNZaDRXUE51aXd4VDNUcC1aUkllSXJncWNIMkRtSjdQUEI0cGxQS2NpeGIxTmRZOTVYV3M5WUV0QQ?oc=5",
    "source": "WSMV",
    "src": [
-    "74a8e2c0"
+    "6cde8cd5",
+    "74a8e2c0",
+    "f42343e8"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Wayne County",
+   "date": "2026-12-30",
+   "title": "Cyberattack takes down Wayne County court’s phones, email, website",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFpKbENZcDBXSzY3UXNWRUR5X2dCaTA0RDZsX2c3Vi00cmFLUWsza1JxWUpnYnBGWVJLeXc0X2dVVlg3RlFCVGxtLWR4NFVxNHJQOG1OckZ6WVplZEpBMHRCSDdnbkhDRFVkejU1c3BPVTVnWUFac2NpNDhFRTU4WFhGZWN1U3JTX054WGg0bTgyb1V3TEUyVW5TWDJwU3hXV05xdUZB?oc=5",
+   "source": "MLive.com",
+   "src": [
+    "94c49ead"
    ],
    "sources": 1
   },
@@ -133,11 +171,12 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX0lwY1dRRDRKblNyMXBaX29yTU5MRGctNTdSbVIzWHQ4Y0VWSXcwdTFMbkoxaEZPSGtNRlYwSDlLVkN0dThYLWJvSE5YcW40cnBpajFaZ3dVR0R1dEF2SGNNT0k4RF9MMXhQSEUtX0RtTkUzVG5fdnZ4TjI5UDQ4ZXhLODRaT1hRNzF6VlNnLXhNeHlMS3EzcmNjUQ?oc=5",
    "source": "shattered.io",
    "src": [
+    "17b105e6",
     "1f69adfe",
     "aadcce71",
     "adcb46b8"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "outage",
@@ -298,6 +337,18 @@
   },
   {
    "type": "breach",
+   "org": "Maryland",
+   "date": "2026-12-30",
+   "title": "Maryland's unemployment system remains down 4 weeks after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjBWWTV3SWt4YWx5a0FqVk4xRVd0ZTRtZ1EtZ3ZjX0o4MVpJdDlTcjhHY0NiVTJwMnZiNnNoTVVBTnpGeTZ3Sl9mYU10TWlsMXQ1aUFuMGhJYzVjVkpydjZDYnNrcG91Sm1fcFgyOG5HQjNaVUQ3SXNYdVk5Rk5kd2RsWnl0TVlVYkdrYldiOGJtdkU3T3c?oc=5",
+   "source": "CBS News",
+   "src": [
+    "0aa55eb5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Lantern VPN",
    "date": "2026-12-30",
    "title": "Lantern VPN data breach leaves Android downloads at risk",
@@ -370,6 +421,30 @@
   },
   {
    "type": "breach",
+   "org": "Greater Oregon Behavioral Health",
+   "date": "2026-12-30",
+   "title": "Greater Oregon Behavioral Health reports data breach of client information",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0k4M1hmSU5CYmZneldVNFFIT3U4a3JtMWJCWDFESk54WnktMVpRM0VuWHJNZ1lpajZLT25NOWlFMlZCU3h5dVktcExJTkQ5UU5xSl9taW84UHJrZnZwMkQ5aHo3S0JTajJaUFZVZjhUNVVDZGp1QnlDR0Q4NWxGSGFYelU2M2tfWFNBdmtnSWNGSmNXVmpqcHJMTmVhVEtMWjNhMkpyRjczSi1DUEk1b0VDOS1kZw?oc=5",
+   "source": "La Grande Observer",
+   "src": [
+    "83a3b137"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "GOBHI",
+   "date": "2026-12-30",
+   "title": "GOBHI reports data breach involving foster care and behavioral health records",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOXNjZ0d2WXYtRkQtT0JtdS0yM0tpQ2dNcmZkLUZBYU9FLUdjcExJdzhYazczNmppbE5xN2JPVkZpVUdIeURDek8wSThZYzA5Q0ZOWkNVTVNxV1A4c0VsNjhDa2tyV2dCa1JmUHVfZEFxWHROVzhIMV95QWpWUmI3czhJdWViMWVTRmtmaWFkVGotUlI3MHlXWVhYX3g3SGs3UXBENXlzWHVBVzNEeXI2ZUcyYUM1SUFlZUZScU5Ma1RrbFdZck5Z?oc=5",
+   "source": "Columbia Community Connection",
+   "src": [
+    "9ddf6953"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Gain Servicing",
    "date": "2026-12-30",
    "title": "Gain Servicing Data Breach Lawsuit Investigation",
@@ -412,10 +487,11 @@
    "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
    "source": "SecurityWeek",
    "src": [
+    "7ae77d74",
     "8382174c",
     "eefa1f74"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -443,6 +519,18 @@
   },
   {
    "type": "breach",
+   "org": "Ecuador Raises Fears of",
+   "date": "2026-12-30",
+   "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wRW92MjVpQUc1d1dRTFNJWDBnS05LTnBGYUoyeW1MRmFaZmlJdHhvbjM2MWhJYk4tNVlkNUVFaVhCcDRIcUVFVkwtcFpIMjkwSk5IT3lsS2Q3QTRIWEN0RkNoSVpFdHpESWtYYl9VLVZKNFMxcDNrTjQ0dGgzTTg?oc=5",
+   "source": "The New York Times",
+   "src": [
+    "d611c844"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Deloitte Japan",
    "date": "2026-12-30",
    "title": "Deloitte Japan confirms data breach affecting 1,604 recruitment records",
@@ -450,6 +538,18 @@
    "source": "https://www.big4news.com/",
    "src": [
     "bcb78aa1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Caselle",
+   "date": "2026-12-30",
+   "title": "Caselle cyberattack disrupts utility payments in multiple states",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0a1F6OW9EOGtYTXAtOWFxN0FHcUx4TXB3emc5ZlZsSW96cG1rYTJOUk5PeFRqODkzTS1EdnFaMnhPd29LU3FhMFdKcmgzTDQwTUl2VjY0bmVpaDFfZmsxOHpoR3dSZ3dKVUVrUWU0dkQ?oc=5",
+   "source": "DysruptionHub",
+   "src": [
+    "e68aeba3"
    ],
    "sources": 1
   },
@@ -485,9 +585,10 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaDlWanNKWVdOVm8tcnAwUnI5STUzMVNSblNVcEpFV2VJSS00UGlYUzJ5NEZuTVcxUHotcU5vU0Z5QXF2NHJHR29xYlNNRGtlZkdPOHFYRGFVZnZORmJrcXg0WnY2TGY4LUo4MERCcnRfdlBldW5ocFRwMzF3N28xSjZhMA?oc=5",
    "source": "Claim Depot",
    "src": [
+    "0aa55eb5",
     "eefa1f74"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -498,6 +599,18 @@
    "source": "NDTV",
    "src": [
     "f7cab5c3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Australia's Woolworths",
+   "date": "2026-12-30",
+   "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1"
    ],
    "sources": 1
   },
@@ -1310,8 +1423,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -4562,8 +4675,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -8032,8 +8145,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -8073,8 +8186,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -11249,8 +11362,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
