@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-31T06:51:39+00:00",
+ "updated": "2026-12-31T12:49:14+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -55,7 +55,7 @@
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 47
+   "count": 50
   },
   {
    "name": "The Verge",
@@ -110,11 +110,24 @@
    "source": "CEO Economy",
    "src": [
     "0a926715",
+    "0daede0e",
     "7d10f35d",
     "8e9ce447",
     "9297ac03"
    ],
-   "sources": 4
+   "sources": 5
+  },
+  {
+   "type": "breach",
+   "org": "Xchanging Affecting 30 Italian Financial",
+   "date": "2026-12-31",
+   "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRHk5eUVkRmcwX1lBRzZnNk9NR0xRcGt2blhPQUhKM1Q0ZHVNUUNmdWJXeGFPX09DUjZBaFAyOUZQVmxLenNYY1pneVE5UWVtVXNoWWtmZzY3SHNSaXVEVlFn0gFnQVVfeXFMT0x1bm5HMXJPc0ZzSlJKcUFrTWw4WmJjWFRSVzNaWWZpYTRFMlJlMENBWmI3c3FOMXlqc0g3cWlpRUZoZjlhM2RzWWRFdzNiUXFqVFFVZHJyNVduWHcxSV9OWmFJNzA5cw?oc=5",
+   "source": "CyberSecurityNews",
+   "src": [
+    "0a926715"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -130,6 +143,42 @@
   },
   {
    "type": "breach",
+   "org": "UA",
+   "date": "2026-12-31",
+   "title": "UA cyberattack continues to disrupt services as investigation continues",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVE5VVd0ZjhDVXltcjZMbEgwNFFBa2JSSldrc0t3cENER1ZjNllnbFBPcHhKajBlS1Z2ejRPZEtJN095bGxQYTFHYUNjaVVyc01HaUJLVW8zc1Vxb3hrWnQ0ZjZuTGpxcGdTQWR3LTRKTlVSc2RMSllvMEpLSVYxUTdJMTgyWTRmLUFFVk1nTk1QM1c4eEVNR0I0emZIS3FqaGsyNm1JWmY3dFBSRWptYVF5N0F4R2ZpMU9kRTdUWWlIS1lMRDRLUFdkNklsODlTLXItak5lbw?oc=5",
+   "source": "azcentral.com and The Arizona Republic",
+   "src": [
+    "2649cea1"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "TUI Airways",
+   "date": "2026-12-31",
+   "title": "TUI Airways warns passengers’ passport and bank details may have been accessed in cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5",
+   "source": "The Independent",
+   "src": [
+    "87afe163"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "TUI",
+   "date": "2026-12-31",
+   "title": "TUI cyberattack: what customers should check as passport details may be exposed",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0ZCMzZyaWtwbGtLYWQxWDdQM0RHN1JnMTFXeEM4VnBjTEpDUHpmcmxkZWl0RzJkakxBSGJoNFlxZEtNZXVvbHI2amhPVWJlMnN6OXFZX1RfUTU1SzBfWGJUWHZPTTJfakJqdjdDaGNna3RYbm9HSFJoT3gwbENHRXNZRUV2cFpSeWxQS0NLNzhLc3BKMkNxRWVtZHAzYkVGODFhVlg0eEd0a3EyQ1d0eDdKaw?oc=5",
+   "source": "Around Prague",
+   "src": [
+    "8e867250"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Scott",
    "date": "2026-12-31",
    "title": "Baylor, Scott and White reports data breach",
@@ -137,6 +186,18 @@
    "source": "WFAA",
    "src": [
     "51331256"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Rivhit",
+   "date": "2026-12-31",
+   "title": "Rivhit Cyberattack Disrupts Accounting, Invoicing and Card Payments for Israeli Businesses: Rotate API Keys and Watch for Invoice Fraud",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVVRaWF4ZGxsRTVLcDJBRzNFNEZzWWlkSTBma2N3Q0ZtYUp1YWlyaElxMlVaTTBFV3o2dnViVms2MGllV3FZb3pDNEpkU2xkWjRyalNFRmlCcE1uaE02bm82SS1XMTdENVZXNEY5U0oxYUxWakxjc05JSnJEaEFvU2tucHpqSXZOX2FfTXBKUUk0SHRSdWlndEl5clNxNUdOdUJSUXhnSlBUUDA?oc=5",
+   "source": "Rescana",
+   "src": [
+    "d3ccdb0a"
    ],
    "sources": 1
   },
@@ -166,6 +227,43 @@
   },
   {
    "type": "breach",
+   "org": "Mazda",
+   "date": "2026-12-31",
+   "title": "Mazda Cyberattack Disrupts Dealerships and Puts Thousands of Accounts at Risk",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHBlLXdxSTQ0azNueFE1aUpUSXl5dEdfVV9ycEdjOUtta0JoaVg1Q2VpVzJtTkVNekFWbVVYeXNfUUwxY0daSXhRYWN4LTBDaHVBd0hvM0pMWW9mRklmM0ZnTEZldW9ZVVc5cGNreWI0QjVPaGx5XzV5VkdqX1RJT1drRXR3Q1JzWjhnRG5vUzRVMmFUQ0hrY0ZOUlZKaVJFLVoybVl1Z01qWXc?oc=5",
+   "source": "Autoblog",
+   "src": [
+    "049c2e16"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Italy's Brunello Cucinelli",
+   "date": "2026-12-31",
+   "title": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTNOUThscVJTUW8tVzVuOXFORmlYUVBqTldWX01YVHVJYmpVWGYwcFdmN3VaVXRrWXpFZEQtbFdtNzZSeTE0Zm5DM2k5VXNyczZkd3VmdmE1LXdtcEQxYUxGYTZWVWIzRFpaSUhSa0d6VktSU01CYmhYR0Vuc29reHhnd3JhT0ZQOGpqRzZzcldxMHlkbUMxbFoyUHBMM200Unl6NVJualpReExsZDRzdEMyNG9ubkhBMmJuWg?oc=5",
+   "source": "Reuters",
+   "src": [
+    "a2573de1",
+    "c00805e5"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "ICICI Bank",
+   "date": "2026-12-31",
+   "title": "ICICI Bank outage sparks cyberattack concerns as customers report problems accessing accounts",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWl9tNmVGUUs5ajA1bzJyUDhKNkxvdmRWX2o0V0oteUFMeU40djR0X2RBODRCV3psbUVjUzhuaDhEZldrb1NjSjNabTBmVWxfM1RMbVBOTmxobzVDUTFoTUlwYkxzWGcxYjBLcldiMXpITTRPSi1jdXlBUGNyNmlHVXVHMHo0cTBxVUhDaUJ1Rml2NTlxc0Myd1lMZTEzWkFHdmVjLXpvMS1COWdMb1QyTnF5cVlrQdIBuwFBVV95cUxPY2k3cjhjNHF1bDk5U184bUtJMFpDd04wakEzeVFMQl9pekstemJPZTZsWUFoWTE3WnVROHJlMkc1SE1wR1kxc2pWQTBETTdqdlRiUUNKeGxQbm1ndUJ3RzFWekVCRE9XUjRLQ0pWQ1FJR0JqYmpCZzAwQzhhMlR4UDZFNmtPTkt5S2sxdU9BU3hEMTk3QzNXeks2UEY2M2pCU0UyWVIwRlZ0YnhtTld5QXphdi1LcmV6ellB?oc=5",
+   "source": "Firstpost",
+   "src": [
+    "c00805e5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "How Wyoming",
    "date": "2026-12-31",
    "title": "How Wyoming Cyberattack Attention And AI Launch Have Changed The Case For Fortinet Stock",
@@ -190,6 +288,57 @@
   },
   {
    "type": "breach",
+   "org": "Galeries Lafayette",
+   "date": "2026-12-31",
+   "title": "Galeries Lafayette warns customers of data breach exposing personal details and purchase histories",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQczBaT2RvMzJaZnpFSThOTW5pQUo4dFdBRlducXhQcFFaZTMxMHJiMk9PbklPZWpvVWNaX1Rvdi05NGNseHJQR2IxS2dHWkc3SFNuZ3BseUhaR1Nxd09laWZ3YW43NGNMX1FGUEs0Z0FwdkpNdlhwY0dZVUduZUpmWmxvZEF4WTBwUHIzN0Q3dlVFai00cnNNaUZ5aVJEWmJXdnM0UnFBejhFdXk5amR0Ul9jcUNPaVpsZm8yZk1mX2JzZE9ERThfXzgyeHQ1eGVrNHhVclFhYVJnSE43RVVyVkl5aWw?oc=5",
+   "source": "Escudo Digital",
+   "src": [
+    "4471b978"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "France",
+   "date": "2026-12-31",
+   "title": "France Cyberattack Wave: Prime Minister Warns Government Will Pull Services Offline",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV1ZrVl8yRERXZ251b2s3TEpURkFUUUdkZkNXT1JlbVEteWVWQV84eThDUk14cm5NVHpVT1ljU1VOSTRsdzR4UXM2VHNxOXEyN1haU2l1em5Dc2NOa1dqdndlS19FRzBHR2R3eEpVOFZfQ216bjAxWTVoZkUwSTJXWHl0NExvSV9TVFRsTU5nWnByNTdVSVFOUV94dEJtN1BvY3BwS3NEc0MxcUFDVGRFbGxaMGFnd21nNnBqX3dleVdPRWs4OWFCRmE4V1dVUEhYR3cw?oc=5",
+   "source": "Tech Times",
+   "src": [
+    "7c97100c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "CommSec",
+   "date": "2026-12-31",
+   "title": "CommSec Data Breach: Customer Passports and Selfies Stolen in the AU10TIX Hack",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a1pYTVEtdE1BbkJBQWIyTzhNYjlTZHBHLVRHZU9acWllUkZ3aXhzVnhhekt0bjhwbHpiS3hBelhHRFRGOG5LQm41c1N1VmItRlhIU1A0eE9CNXFhaHI3aEJkOWtMcnFMbkNZN2ZUNkdaamVqLW82QVZHOA?oc=5",
+   "source": "FinanceFeeds",
+   "src": [
+    "76a06cca"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Claude",
+   "date": "2026-12-31",
+   "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
+   "source": "Euronews.com",
+   "src": [
+    "b4120823"
+   ],
+   "sources": 1,
+   "aliases": [
+    "anthropic"
+   ]
+  },
+  {
+   "type": "breach",
    "org": "Care New England",
    "date": "2026-12-31",
    "title": "Care New England says they're investigating potential cyber attack, no threat to care",
@@ -197,6 +346,18 @@
    "source": "WJAR",
    "src": [
     "2214aeaf"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Brunello Cucinelli",
+   "date": "2026-12-31",
+   "title": "Brunello Cucinelli hit by ransom demand after cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVmhUbTdzNThSRVJaMFZkcm1KNzZCblVtczVLQnZDMEVLN0RkTnNHLXlTZlRWTTR2WVd0WlQ4WnNPQW9uYzR5elBBbEZDN3hXdi1XcjNmby1xZTRqOWx1ZlZaQmFGdF96RFZxM2R4OVhnZlQ2b2ktUmNIcVdMc2xNekZSckRkdjJjUDBkbDhmeWI0ZDMzRHlZcnNrRTBjWEJ5WWQtSFpobDFhQkotSnF4M2lfNDY?oc=5",
+   "source": "Investing.com",
+   "src": [
+    "43a4d05f"
    ],
    "sources": 1
   },
@@ -214,16 +375,29 @@
   },
   {
    "type": "breach",
+   "org": "Anthropic Also Faced",
+   "date": "2026-12-31",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5",
+   "source": "The Hacker News",
+   "src": [
+    "cc9e7777"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Woolworths",
    "date": "2026-12-30",
    "title": "Woolworths Says Cyberattack Caused About A$1 Billion in Lost Sales",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWklMY3MwMUlodXdNb1VjSGE4cjVwVkZmWm44ekVwZ0VtYnNuc0trR3ZPc21SeWM2UTlKVzFjUmlPLThEU3NTT2lxYU96ZTRkVkUzRVhTUUFwQVhJTzRVamVJUWQtSkVoeTNsdllFWkdVbUExX1ZraUFfOXRyaFJ1VEFfSHEwTmEwMFV1X2kyd2k1aXBqV0h6X1Y2azZ4MkltRUp6UF9xdGdlcVFzNjhIcGVkQ3hGSGdkeFJDY2tYVWZsYnpxUVN4UQ?oc=5",
    "source": "TradingView",
    "src": [
+    "220a89d5",
     "35ca10ab",
     "5510cef5"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -698,9 +872,10 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJeEhYN1dQenI1Q2ZXVUFBYzhXNWJ4amtnNG5VYURES3oyWTdVelBEM2ZsdVh5QzVyVnZaNjhmVXplZ285M3E1YWNvNkd6NzF1cjh5REpySWlXRzhyLXZObzhzajFPbG9ZbDlqSlJxSVotZFE?oc=5",
    "source": "Claim Depot",
    "src": [
+    "ad866ccd",
     "eefa1f74"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -711,10 +886,12 @@
    "source": "Claim Depot",
    "src": [
     "0aa55eb5",
+    "b4ee3115",
+    "ba242807",
     "eefa1f74",
     "f921b54b"
    ],
-   "sources": 3
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1551,8 +1728,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -1565,11 +1742,12 @@
    "source": "Bloomberg.com",
    "src": [
     "43a4d05f",
+    "4c7c6c3d",
     "5510cef5",
     "a2573de1",
     "b1166d62"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1829,9 +2007,11 @@
    "source": "BleepingComputer",
    "src": [
     "8382174c",
+    "c5c367ec",
     "dc060432"
    ],
-   "sources": 2
+   "sources": 3,
+   "scope": "seven customers"
   },
   {
    "type": "breach",
@@ -4804,8 +4984,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8274,8 +8454,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -8315,8 +8495,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -11491,8 +11671,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "facebook",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
