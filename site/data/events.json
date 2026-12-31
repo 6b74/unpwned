@@ -1,11 +1,11 @@
 {
  "_v": 1,
- "updated": "2026-12-31T12:49:14+00:00",
+ "updated": "2026-12-31T18:48:36+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
    "state": "ok",
-   "count": 194
+   "count": 197
   },
   {
    "name": "GitHub",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Google News: outages",
-   "state": "fail",
-   "why": "IndexError: list index out of range"
+   "state": "ok",
+   "count": 45
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 50
+   "count": 41
   },
   {
    "name": "The Verge",
@@ -113,9 +113,11 @@
     "0daede0e",
     "7d10f35d",
     "8e9ce447",
-    "9297ac03"
+    "9297ac03",
+    "a733e798",
+    "dc060432"
    ],
-   "sources": 5
+   "sources": 7
   },
   {
    "type": "breach",
@@ -128,6 +130,21 @@
     "0a926715"
    ],
    "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Xbox",
+   "date": "2026-12-31",
+   "title": "Xbox’s 2nd Major Outage This Year: 6 Hours, 1 Sync Error",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0ZkbEF3Y2VsRy1yelZhNDZaS3FRS1FybGpBR1NuSmozcUpaOXZWRzBoNEkzNVZyWnR3NjlKMUZnYmVTbk9Za2NYUklIYkVxTnRoYk92VUg0cXF2TmtaQUtpbmxvOW5GdXhkWUdTNnY5QnN0RC1UUzFsOWRvME9OMmFHUkc1a0w5QUY0ag?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1,
+   "aliases": [
+    "xbox live"
+   ]
   },
   {
    "type": "breach",
@@ -179,6 +196,30 @@
   },
   {
    "type": "breach",
+   "org": "SUEZ",
+   "date": "2026-12-31",
+   "title": "SUEZ confirms cyberattack to its customers and announces it has notified the CNIL",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yc1h4VVEtajdxTzAyUmxybHVST1MyYk1KVk5udE1MMTRBemZGMGNHME5wTUdpNVZEekpBV3VreVo1RXBwV2RnZXRfek5vWWV3SklFb3dzMlJTOFM2SkhiWG9lSlFXT3Y0ZFR0TW91dDM0VThV?oc=5",
+   "source": "FrenchBreaches",
+   "src": [
+    "72f7f1d4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "State Among More Than 30",
+   "date": "2026-12-31",
+   "title": "State Among More Than 30 Hit by Widespread Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzZMaGZ1cjlOYk1nNUEwdWlxMkJIVFE2N1Z6YmI4VkM5MlRoRTUydU5IZFRmVU1JLTNqM05Lc1FMR0JQaGszWThKZnd4ZDBQNDV0V3pKdk8ySlRxX0JKNGxtYXFCNVcwWldNbVFTLWsyTjJXZU93aXgtajlQZl9INkZQV3l4WTFXOGtOYThxNGU3MkU?oc=5",
+   "source": "CT Examiner",
+   "src": [
+    "a79df054"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Scott",
    "date": "2026-12-31",
    "title": "Baylor, Scott and White reports data breach",
@@ -215,6 +256,30 @@
   },
   {
    "type": "breach",
+   "org": "Provider Hits Nearly",
+   "date": "2026-12-31",
+   "title": "Cyberattack on IT Service Provider Hits Nearly 30 Italian Financial Firms",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OdjBmd0NRT18xMHZ4MHQ2bHJidTUxMHR2dDRNRkJ3LXhDbzJDZkJGMjNrbHZaU2tmR3RCRWlFN2k3Y3l4QmNQNlZnVFQ0TDV3YnpDYzZoS1pLN1k1a3I5MDJvUUFLMERTQXYwSVFB0gFzQVVfeXFMT3E0ZDBOME9kTHFyaEFyMHhUOU1oYVhBaGxCdTFQVF9GM3hPaVdwUHJ2bzF6VWhhckV4VzRQcGFpck5CaTZLbFdDcXZ3UEtaZUppdGI5NkdPamk4N0tRMjdXc2ZKRVBWdjVQYVZ6ckZ2aUdzUQ?oc=5",
+   "source": "GBHackers News",
+   "src": [
+    "0daede0e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "PowerSchool Settles New York",
+   "date": "2026-12-31",
+   "title": "PowerSchool Settles New York Data Breach Probe for $1.2 Million",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFlDV2ZBQVZBNFJ1MjdmZmR6RXlqYTJJWV9fTTR3SEtKWWJGYlNtNHl4Q2xUd3JKa1dGRnZZeWk2dE9UdzRGaFJHZERDZGhzeHU0cm92YzhuS2JyV09zcGVOa3ktWVVXWVpsbzZxOWx6ZXNCbUhhbl84cTlCWGZUQi1mcTFOaU1pdUs5Wkt4dnduRGtWTWVyRE9ZaGRXcEtm?oc=5",
+   "source": "Bloomberg Law News",
+   "src": [
+    "fe6a1b15"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "NAU",
    "date": "2026-12-31",
    "title": "NAU reports cybersecurity incident as University of Arizona continues to deal with cyberattack",
@@ -226,6 +291,25 @@
    "sources": 1
   },
   {
+   "type": "outage",
+   "org": "Microsoft",
+   "date": "2026-12-31",
+   "title": "Microsoft 365 November 12 Outage: Gateway Bug and Teams Failover Disrupted Services for Nearly 24 Hours",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMC1aY3BXVGhPd2E3MTJIb2IxSGpOd0hsUzNmRWd3X0tvbTJOQ2IwaU4wWlBNZDJDQi1CYVd0blhQUFdhakZHZ3hGanBObk9fMDU0cUV0SXBFd3JxYmJKTG43NW8xcmYxVEx1UmVPRUU3dWI2X3p2QkRTOE1OQ1RUMFN3WEc0VW82bjdxSUR3MHFma0dIRDJ2UXpTNnp0U2gwaTZXQmdlRHk3b3VnbDdVY0xHQ3Y1N00yRFFBNlpPaEZhbkF0eU4xOTAwQWFVaFpWVmNQR0xSNA?oc=5",
+   "source": "Windows Forum",
+   "src": [
+    "06b1e2bf"
+   ],
+   "sources": 1,
+   "aliases": [
+    "microsoft teams",
+    "microsoft 365",
+    "office 365",
+    "outlook",
+    "azure"
+   ]
+  },
+  {
    "type": "breach",
    "org": "Mazda",
    "date": "2026-12-31",
@@ -234,6 +318,32 @@
    "source": "Autoblog",
    "src": [
     "049c2e16"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Lucid",
+   "date": "2026-12-31",
+   "title": "Lucid Is Down More Than 99% From Its High. Is It Time to Sound the Alarm?",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmV0bGg2WFlTV1JuTmdkU193b1NYWEZjY0xKeE1RUTF6ai1yZE1jOXdYRk8tYlVqdFN1TTZ1d2x5MW83U1NISmtYcG9INFFJdjRoYkRLMldnUU02c2FkbVd0UmZsc2dKT0pKRzFhVHNXaFNQbFVnMFRuaGRwbG1TUDJsSnEyUQ?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "61c1a187",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Italy’s Brunello Cucinelli",
+   "date": "2026-12-31",
+   "title": "Italy’s Brunello Cucinelli Reports Cyberattack, Receives Ransom Demand Over Stolen Data",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQenRmSXRZUTBWTC10Ri1qMElabVhJdlNCenpXMk9MeUowb0RhY3ZNRG4tdjVQaTh4VkgtTS1vMWlDc01va2o0aFZQYTd3bkQwWDFqTTJQZW9qQktaaGNhWEw0OHE2emtNX1ZsYm9qMDg0NUYzWVlPQjl4WTVZMDBNWkNDbGNpWGpZM2tfSXE0Qk1MU05MQUE0RV9HVEsyaXRQay05NU53aWxzaDg?oc=5",
+   "source": "Arise News",
+   "src": [
+    "2444f6a9"
    ],
    "sources": 1
   },
@@ -249,6 +359,30 @@
     "c00805e5"
    ],
    "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Israel",
+   "date": "2026-12-31",
+   "title": "Israel warns companies to replace vulnerable encryption as cyber incident reports jump 46%",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fV2M1VXBLUm4yYk9JaEFWZnNHT21ZdVNMNGJ4dUxhZFZvdzBxc1RoMlQtazY0OUVLTGhCSWpWdWZRbVVCYXpremNFRGRfUl9zMThCdXZpdFZGdmVjZlhDakN3YXMxcWRj?oc=5",
+   "source": "CTech by Calcalist",
+   "src": [
+    "d59a245c"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "INSZoom",
+   "date": "2026-12-31",
+   "title": "INSZoom Data Breach: Firms Face Dec. 31 Deadline on Client Notices",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSjRabWx4VUJkRDJPLWllZkcyakVfTkoyZlRNUk5RR0VYLTNMc1l1dHBPQnJhSU1CRGRsc2RCNmNmcG4xVGZEeDBYNGVpNjhWMmtRSHN0azROZnRHM1VCSXczMEhxeWEwdEs5azRHU09KUGNrY1RVSnY1VGZVZGgtc2NPMEh2OTRh?oc=5",
+   "source": "immigration-analytics.com",
+   "src": [
+    "b3f10196"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -276,6 +410,18 @@
   },
   {
    "type": "breach",
+   "org": "Hong Kong Adventist Hospital",
+   "date": "2026-12-31",
+   "title": "Hong Kong Adventist Hospital data breach affects over 1.6 million patients",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFjb0VVenpmT0x6dGhWTEFXaUJSUHVLU2lsM2VqdUFLR3hHTDdFN1ZoNzJwOXpoR1dJZ05Ka3V2WllLUkdzakx1cFJTMEpYVWMwX29OZmJiSkMzdE1VWjdmbk1RSHFfSEdBMVBGaFJveU1VUUM5czRXNlh3NkhsakdvaU9FZ3dvTUhza1NvVko2NjdieVdRblpleE83M21K?oc=5",
+   "source": "China Labour Bulletin",
+   "src": [
+    "3b36f87d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Hazel Health",
    "date": "2026-12-31",
    "title": "Hazel Health data breach affected about 570,000 current and former CCSD students",
@@ -283,6 +429,18 @@
    "source": "KSNV",
    "src": [
     "9345ad47"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Georgia DNR",
+   "date": "2026-12-31",
+   "title": "Georgia DNR warns of data breach involving hunting and fishing license system",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3JPSFhyNWQxMnY2Ni1YX0plYm53dmZRZEFHYXJ3SEI4UWp2eE1rVGJFNWJQOTNWQ2o5VXo2VWVPRHd1Y0ZiaDFXMU1tTjFxbGJlNnBHZHZjci1LcDV0RHRGdnBkRnhKZVBJTWFWQnNxVlBxLV9VRTg1NUxZOTd1QTFraW8?oc=5",
+   "source": "Yahoo",
+   "src": [
+    "f42343e8"
    ],
    "sources": 1
   },
@@ -300,13 +458,38 @@
   },
   {
    "type": "breach",
+   "org": "France Titres",
+   "date": "2026-12-31",
+   "title": "France Titres data breach shuts the national passport and ID site",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZV01LeXZrRGNxczRJVTdkTmU1OGtoeGk4LU5EaTN6Yk5QbHE1SUtLX1pmSkVGcXA1aTZPd3dpcjJVZ04yNG9BRjc0UjRHb04wdkpIcGo2X2xIU2l1aGFrNkJ4eFVyWW9fT1RvbWZzSjJqNW5lbnJnRnE1UC1EZw?oc=5",
+   "source": "The Next Web",
+   "src": [
+    "e50fd78d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "France",
    "date": "2026-12-31",
    "title": "France Cyberattack Wave: Prime Minister Warns Government Will Pull Services Offline",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV1ZrVl8yRERXZ251b2s3TEpURkFUUUdkZkNXT1JlbVEteWVWQV84eThDUk14cm5NVHpVT1ljU1VOSTRsdzR4UXM2VHNxOXEyN1haU2l1em5Dc2NOa1dqdndlS19FRzBHR2R3eEpVOFZfQ216bjAxWTVoZkUwSTJXWHl0NExvSV9TVFRsTU5nWnByNTdVSVFOUV94dEJtN1BvY3BwS3NEc0MxcUFDVGRFbGxaMGFnd21nNnBqX3dleVdPRWs4OWFCRmE4V1dVUEhYR3cw?oc=5",
    "source": "Tech Times",
    "src": [
-    "7c97100c"
+    "7c97100c",
+    "a000c5b2"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Federal Reserve Flags",
+   "date": "2026-12-31",
+   "title": "Federal Reserve Flags Cyberattack Risks as Major Threat to US Economic Stability",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UVjhtRTFJbDlhTnhhT3lQX0JTRG1OMlhaSTU1dGdPdE51TW5OOGpIbzA2SzFQYkxpWHBjNU9aMVlkNFFPTG5VZi1FZjhDc0lRNDh6cU1TTE1FUnBldlBKTTYyTGxhSW1hY2RIN040QVJFQQ?oc=5",
+   "source": "FF News",
+   "src": [
+    "03d03c27"
    ],
    "sources": 1
   },
@@ -330,9 +513,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
    "source": "Euronews.com",
    "src": [
-    "b4120823"
+    "b4120823",
+    "dc060432"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "anthropic"
    ]
@@ -357,7 +541,20 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVmhUbTdzNThSRVJaMFZkcm1KNzZCblVtczVLQnZDMEVLN0RkTnNHLXlTZlRWTTR2WVd0WlQ4WnNPQW9uYzR5elBBbEZDN3hXdi1XcjNmby1xZTRqOWx1ZlZaQmFGdF96RFZxM2R4OVhnZlQ2b2ktUmNIcVdMc2xNekZSckRkdjJjUDBkbDhmeWI0ZDMzRHlZcnNrRTBjWEJ5WWQtSFpobDFhQkotSnF4M2lfNDY?oc=5",
    "source": "Investing.com",
    "src": [
-    "43a4d05f"
+    "43a4d05f",
+    "4c7c6c3d"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Baylor Scott and White",
+   "date": "2026-12-31",
+   "title": "Data Breach at Baylor Scott and White",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yWlFGYkt5WmI4YUpmM0REckZZRnduTXhtREpzV3N6Yi1IekpaSHZ6aGdzR2ROTEUteE05alkxeFMtcGhLbWZDOWI5RDZ1N1kzbkFSN2IzUzBuSWxJSlFBWldaWVBfc2h0WWt1bDU0Zjk1S1dQeG5VeW9R?oc=5",
+   "source": "WBAP",
+   "src": [
+    "2e68bc23"
    ],
    "sources": 1
   },
@@ -370,6 +567,18 @@
    "source": "WFAA",
    "src": [
     "51331256"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "ARTEX",
+   "date": "2026-12-31",
+   "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PWjFNeWw1MWU1U2JnT1dyUXJCYzllOEIwT2xRaEYyVEZmUkRzZU83VUR1QlZwc3liR0hZZ3VTbDN3Y2J3cy1hNEotdDI1OUtnbGV1c2s2VDBCVUhQbmRMUFV3eUhRVTk1S3hNTHYtaTZzV3RtVzZ2UENFTQ?oc=5",
+   "source": "Hackread",
+   "src": [
+    "993601b5"
    ],
    "sources": 1
   },
@@ -395,9 +604,10 @@
    "src": [
     "220a89d5",
     "35ca10ab",
-    "5510cef5"
+    "5510cef5",
+    "aadcce71"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -610,6 +820,25 @@
   },
   {
    "type": "outage",
+   "org": "Power",
+   "date": "2026-12-30",
+   "title": "Power restored to Baltimore's Cherry Hill Homes after 2-day outage",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkRjODBJNTFYMlhlMVRobmlMZHZ3bHl0T0JDOUQtZVhCREdzaDB5RUFoemtPVGlOSVppMnFjaHFuVU5paF9mMzFEWHdNazNJaE9CbWxoTXNlSDBDak10WUd6Y051MVJHWnh6Q3BNamx1a2VQcFVRNUw5THd3T0VQbzFaUDNKVHJoeks3d0tuSElUMTRJT3dMNGRJMmNCS01yRXI2M0lZbDVWOWxPSnZIcURfcS1hZ0pEUTk2bERPMnpMWHc2VWUtbzRaS3lrX1V6OUhWcTNR?oc=5",
+   "source": "WMAR 2 News Baltimore",
+   "src": [
+    "15f72dd2",
+    "277985ac",
+    "2cf70f64",
+    "5b502bfd",
+    "89824acb",
+    "b2390b77",
+    "d829651e",
+    "f11d84aa"
+   ],
+   "sources": 8
+  },
+  {
+   "type": "outage",
    "org": "Netflix",
    "date": "2026-12-30",
    "title": "Netflix Is Down Over 30% This Year but Here's What $1,000 Invested 10 Years Ago Is Worth Today",
@@ -702,9 +931,10 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzh5MmM5N0hNeERtRjB0QzdUWGtEbjhvRGxfV0JWLWtRWVhpM2V1N0pQY29MMmx1akhvU0YwV0V5UjJFTjNmNDNSYlRaYUVPMFFlVGx1QzNjQnF2N2t6UDNaSjJYSnM5dTZMV3oydHFMSjlOUEJ0cHJxal9PSmd0VnlMSENQSXVXOWhqTTFnRnpOcW14YVp2TFUtRTFfLVpfOGQ1Zk41QWcwYTlsV3g0cllDWEdJMGVuTng3S1pwQnRjSWJQUk5Cai11bnd3ZU15ZENOUTBwM2poNE0?oc=5",
    "source": "NonStop Local KHQ",
    "src": [
-    "1d037592"
+    "1d037592",
+    "7383fd07"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -872,10 +1102,12 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJeEhYN1dQenI1Q2ZXVUFBYzhXNWJ4amtnNG5VYURES3oyWTdVelBEM2ZsdVh5QzVyVnZaNjhmVXplZ285M3E1YWNvNkd6NzF1cjh5REpySWlXRzhyLXZObzhzajFPbG9ZbDlqSlJxSVotZFE?oc=5",
    "source": "Claim Depot",
    "src": [
+    "185e850b",
+    "5638da03",
     "ad866ccd",
     "eefa1f74"
    ],
-   "sources": 2
+   "sources": 4
   },
   {
    "type": "breach",
@@ -888,10 +1120,11 @@
     "0aa55eb5",
     "b4ee3115",
     "ba242807",
+    "d17afca7",
     "eefa1f74",
     "f921b54b"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -1035,9 +1268,10 @@
    "source": "24/7 Wall St.",
    "src": [
     "12d7d60d",
-    "220a89d5"
+    "220a89d5",
+    "991e555d"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "outage",
@@ -1119,12 +1353,13 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5",
    "source": "The Motley Fool",
    "src": [
+    "12d7d60d",
     "220a89d5",
     "9fda6320",
     "c9a4d6e0",
     "fb1422df"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1134,9 +1369,10 @@
    "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
    "source": "The Record",
    "src": [
-    "1f262265"
+    "1f262265",
+    "451aea1d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1392,9 +1628,10 @@
    "source": "POWDER Magazine",
    "src": [
     "43efdd66",
-    "cd1dc763"
+    "cd1dc763",
+    "dc060432"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
