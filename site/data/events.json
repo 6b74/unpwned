@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-01T12:49:09+00:00",
+ "updated": "2027-01-01T18:49:17+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,17 +50,17 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 46
+   "count": 36
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 39
+   "count": 40
   },
   {
    "name": "The Verge",
    "state": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "TechCrunch",
@@ -89,6 +89,122 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Zapier",
+   "date": "2027-01-01",
+   "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QZmJIdG9PNlZ4Y3d0Z2o4b3hVUG0xOWF0S1NEZnFSa0VwQTNQZzc1aWFnU0R2TkxxRW5uSUJoZXZZNklEX1lMckJ0d0pRQ09KY0I00gFYQVVfeXFMTTlyMHFRa3NueDEtOGdtNFBUZTlZNXZBTjQ2eFlEWEZQaHN3VjFhbldaNmRIQ3lnZ2stNGJiclJCYWdFQzZxdldscHotUWlaeVZLMWxINUhRcg?oc=5",
+   "source": "GBHackers News",
+   "src": [
+    "0daede0e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "Uber",
+   "date": "2027-01-01",
+   "title": "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWpEYkZpcGxLUWRCa05LS3l3V1JxM2NPbV9VcEJhRGR5TW5Hc0xjS3g1UTk3LW8yR2xzWVJ1SlJ1bk9KQzg0a1N5RUVhMG1tbVc5eWp2a09McXY5UHRTbzlENUx3NnFTWkFJaFJEUnk1OUdiWW5WaGl0WS1NaEM0SjNISkJLdTUwYkRDV3BXTkRReTRJSGp5VHp2REtJNTF2?oc=5",
+   "source": "TIKR.com",
+   "src": [
+    "9249a21c"
+   ],
+   "sources": 1,
+   "aliases": [
+    "uber eats"
+   ]
+  },
+  {
+   "type": "breach",
+   "org": "TriHealth",
+   "date": "2027-01-01",
+   "title": "TriHealth warns patients of data breach; unclear if personal information compromised",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+   "source": "WLWT",
+   "src": [
+    "403a7866",
+    "f42343e8"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "T. Rowe Price Stock",
+   "date": "2027-01-01",
+   "title": "T. Rowe Price Stock Is Down More Than 50% From Its 2021 High and Yields 5.5%. Is the Dividend Reason Enough to Buy?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl4MG1FTTBCd2M2YlN1TERoRHFhaHZwYUZ5LW9wRElRLWFCSGZKLVcwTkFzSXc2VnJlX25GUVhycHVvU1N6dVlyRXQ1SDlSS29ZT28yZGw1S0c5eDBqZzU1YWJhaDVFRnQ3dXZNV000QXBqSUFwQ1FJcjg5UDZ4bVRXSVR6VDBIMnhRb3pOMVNJX1RwZWl2VFM4andBQ25senJrWExRdGxYYXFTNmtXanBsMjFhenNGZWc?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "220a89d5",
+    "61c1a187",
+    "9fda6320"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Southern Farm Bureau Life Insurance",
+   "date": "2027-01-01",
+   "title": "Southern Farm Bureau Life Insurance restores some systems after cyber incident",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MMldzQTk0a1ZxRlZDRFhIRmJPcV9Oc1RkaVNyOFdNY3VaQlBmRjZoWmNQZ1hXd0FXZGdvcm1RT1RMMGE4Z2ltYklkemhWTS1qMHd6OWZZVzNYTXgzRUV1dEpVclMzc0tyVWd0Sk9MSzI2d3J6QWc?oc=5",
+   "source": "DysruptionHub",
+   "src": [
+    "e68aeba3"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Plaud",
+   "date": "2027-01-01",
+   "title": "Plaud says data breach compromised user recordings and AI transcripts",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNVZHhtWmkwOE5CSDVPaEVtem8xdXYtaTItSlFtcHRDZktoMi0yT1BBWjE2SUI3YnBUU3R1c3NON0hHdW4wVFRQRGxHOFlxUWY5dk56NkFkeTVMdkVFeXFka0tteUlHaHhVZHA5akwtOWNCcGp0QVl1U19YVDZmWnltZ1VzZ0dVMEVTSGRlNGVTeEpVN29jbHVqY3NsNEYzelJ4dzVOcw?oc=5",
+   "source": "9to5Google",
+   "src": [
+    "2ad01e77",
+    "8cc91c1b",
+    "c4cdae98"
+   ],
+   "sources": 3
+  },
+  {
+   "type": "breach",
+   "org": "Michelin",
+   "date": "2027-01-01",
+   "title": "Michelin Reports Cyber Incident Affecting Part of Its Systems",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXVFSUtoeGxwQ3lrZjFYeDk4ZXpweURKSVQwNF91WEZzQmpob2RVU1E4N3MyTXRxU0dvRW5YVTJCc2U1UWdCRjRTeXlYVER4andPVUFWd1k0YXo0Zmw2T1NFTnI0bFpRd05hNUduU3FDWk9qeldReUhkVl9jSzczZUJZT2Z5QjlYc1FTTUlHUmlkYmE3TzNlZXJ5VGpac0F2c2E0aUhDM1kteDhadFhSckxlTHRxcEIzNVlHVGFjNW8?oc=5",
+   "source": "TradingView",
+   "src": [
+    "5510cef5"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Kela",
+   "date": "2027-01-01",
+   "title": "Kela data breach compromises information of 8,000 employees",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5",
+   "source": "Helsinki Times",
+   "src": [
+    "56b3c761"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Foxit",
+   "date": "2027-01-01",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1adWo4SEp5bnBhYUlXcllBTTF6blF0WWZZdFhIV1N6cjIyWE03cW9sUENTdDNkeXVlM2VmYUJLQW5PSk5KR1oxWjV4R2xEYWYyZE5TS1R5UnBnU19MUGc3NC0xbzFCR0hmbF8wbTNLNU1QV1E2eGFZQlhzanFBX0E?oc=5",
+   "source": "The Hacker News",
+   "src": [
+    "cc9e7777"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Emperador LTL",
@@ -127,6 +243,42 @@
    "aliases": [
     "anthropic"
    ]
+  },
+  {
+   "type": "breach",
+   "org": "Chemist Warehouse",
+   "date": "2027-01-01",
+   "title": "Chemist Warehouse Breach Hits 4,300, Site Stays Offline",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNandJRzRCMzRhak9RZVhWRWNRUTJYczBkYjB2R01rWU9FY0JfOFEyaW52OXJhSDItc0pRaXozaWV3Y2FlbXBnTldFX0t0UDFEMVYtMmZoYWhWMEJ3a0YxMzVCLS1RRUlpYUpyaXdKYkpTTGY2OTRpVFlGRUJELURNRDJYNmVLcXA5dnlxa0JvdjBrUQ?oc=5",
+   "source": "shattered.io",
+   "src": [
+    "aadcce71"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Brutal",
+   "date": "2027-01-01",
+   "title": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVlJ6dnJaTEZScXI2Ylh0d281U2JRb1Z1ZG41Z2lkeUo2THVUdXp2S2RuQzBVd1RLQXRNcFZqY1VEN0Fob2pZNXpsRmJtc2U0ZFk1Q24zRnpYY2QtbjdXbVBjSlJWdDhtMy1wR2tMTFctcnFFWU05WFdObkJpZTlTLUQ4Y2tkMDN2b25fUzI3RmwxZw?oc=5",
+   "source": "Futurism",
+   "src": [
+    "1779ec38"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Boynton Beach",
+   "date": "2027-01-01",
+   "title": "Boynton Beach Restores Services After Outage, Says No Cybersecurity Breach",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVNXUDR2M3FTd2llM25QVlVtV0Q5WWJtUU5fVzYxS3RBX2xUWHFKYnFzZEkwSEpScmtUeThJM2pfRU93bFJHU1BfQnA4V1poLTZoelR6R0pkQmpUcFF4d0Y3MU1OYjl6SGpHeVdYT3pLR3lLRFpha3Nqd29MLTdYOVBNbUNtdzd6SzNzNzRydnhidVQ3Q2lEMDFaQXhOV3NYWHlYUzR0VTg3bGNSZlE?oc=5",
+   "source": "BocaNewsNow.com",
+   "src": [
+    "1f4ad0d6"
+   ],
+   "sources": 1
   },
   {
    "type": "outage",
@@ -259,9 +411,10 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUtXT3lzWG9mekJaRFlXR3lKcGFyTmw0UDJiQ0ZYdUFNZ0F0cE4yWjczNUMxU1VnTWJQVEwtbnhSZ0FiZndoSmZrZzNpdjA2djQ2ck5yc3hPTEdPM2dPYnRtVVF6dXhMUU1weGFISk9Wa0tYdlBpdDVwTkhtYXFyX0kzYjlGU2xCV1d6WjlxSDBtZXJ6dFpKR01NZzVnT1JxbHpXdmJGVVl4MjlNNXdqT1BQeFFZWkVqT3lrTzhOWExmZ20yUlFFWA?oc=5",
    "source": "WSLS",
    "src": [
+    "27e9de8e",
     "48a57606"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -737,9 +890,10 @@
    "source": "Investing.com",
    "src": [
     "43a4d05f",
-    "4c7c6c3d"
+    "4c7c6c3d",
+    "bf00052d"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1058,10 +1212,11 @@
     "89824acb",
     "b2390b77",
     "d829651e",
+    "e574b9ea",
     "f11d84aa",
     "f42343e8"
    ],
-   "sources": 13
+   "sources": 14
   },
   {
    "type": "outage",
@@ -2196,10 +2351,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -5454,10 +5609,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8924,10 +9079,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -8965,10 +9120,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -12141,10 +12296,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "facebook",
+    "instagram",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
