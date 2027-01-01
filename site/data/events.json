@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-01T06:51:47+00:00",
+ "updated": "2027-01-01T12:49:09+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 43
+   "count": 46
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 42
+   "count": 39
   },
   {
    "name": "The Verge",
@@ -90,6 +90,30 @@
  ],
  "events": [
   {
+   "type": "breach",
+   "org": "Emperador LTL",
+   "date": "2027-01-01",
+   "title": "Emperador LTL Cyberattack & 2027 Trucking Security Roadmap",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0VXd1U4RVVjbFFqWUQxcTNMZ1k2YVlzd0ZRNzdFd1FDcXRBMTdXRHVjZzlwSGtPNUV1NXlnT2I3d3FoSkhJZHM5TDFjU3BVNkVHelMzbWRZUzBBVk83U0VXNWdLMjJjVGtMNkJuRjNnRHNhUUVhNk8wck1hQm82NGtYQVJNUkJNa2xpdnVkZmlJOEo1ckZKcDNISHJ4WmtWakg4bFhYbUNYMm9NQklfd3U2TDR2bWwyM19iZnB2YlpIYUE?oc=5",
+   "source": "Commercial Carrier Journal",
+   "src": [
+    "369d2027"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "DCB Bank",
+   "date": "2027-01-01",
+   "title": "DCB Bank Reports Cybersecurity Incident Amid Bank Cyberattack Concerns, No Financial Impact on Customers",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQm5mZUxhWWN3VG5hMTBNUzZoYXMybDFwUk55ZzhfSENLRE0za0s2UThwSHFUQVJTTGI0NFhhYjViYmtFMzNKSEN2dUtvYzRCU2x1blY5V0lFNU9lbGZtTlcySDBZY25xRDV4dzcydW9FUTB6RF9OWlc5NzBWM2RySXJWNGdScHIzZ2h1M2x0VXFVbHdTRXFILXVpUi0ySEZNb2UzRUZmNEJPeU1tWUgxOS14TVZkdkRmdUZWN3B2Rm1PdlJXajRpdm5tZUtqb2hUVzQzbXhnTHM?oc=5",
+   "source": "Kotak Neo",
+   "src": [
+    "8ac4df1b"
+   ],
+   "sources": 1
+  },
+  {
    "type": "outage",
    "org": "Claude",
    "date": "2027-01-01",
@@ -103,6 +127,36 @@
    "aliases": [
     "anthropic"
    ]
+  },
+  {
+   "type": "outage",
+   "org": "Apple",
+   "date": "2027-01-01",
+   "title": "Apple's 2026 M5 MacBook Air is down to its Black Friday price — save $300 while you can",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02bWdyRnNWdHNLOFBJelQ0MVdydGtIX3o3S3VSQVlJQjktdDdmc3hmNWk3RkxRbHBJNnBiMXFxYTJmdG9IOXVJa2JoY1ZuclBCSzlGN0hzR2xiQmhkTWV6OENMVXJKaWpHYmdBUDd4UE0?oc=5",
+   "source": "Mashable",
+   "src": [
+    "f31a9ca3"
+   ],
+   "sources": 1,
+   "aliases": [
+    "apple music",
+    "app store",
+    "imessage",
+    "icloud"
+   ]
+  },
+  {
+   "type": "outage",
+   "org": "American Airlines",
+   "date": "2027-01-01",
+   "title": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "src": [
+    "2612f038"
+   ],
+   "sources": 1
   },
   {
    "type": "breach",
@@ -726,6 +780,18 @@
   },
   {
    "type": "breach",
+   "org": "Basecamp Owner",
+   "date": "2026-12-31",
+   "title": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG81VV9oQi15NTZ2NGNaTjFaZDNjQ1ZNbEc3RE5EczNUeS1MMlVvbE5mRWc0aTJWaDFWUXIwMjY5TV9kbUxqV0lFQWVjbjZOa0ZUQ25GZ0FPQU1ZcjBuenJQZUExODZDXzZyeEJ4VnFxWTVzY2NsVzdhVDVFaTM3anY0LWlGbkZzcjVEVUdkamxPWFBENVlRc1NWRElzRWdtVHhVQklDaGFKQk5Xc3BRbVJaZmpRVmlJdVc2N3RrcmRyaVZST2g3SQ?oc=5",
+   "source": "Gizmodo",
+   "src": [
+    "45980934"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "ARTEX",
    "date": "2026-12-31",
    "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
@@ -983,6 +1049,7 @@
    "src": [
     "0975c4d4",
     "0aa55eb5",
+    "0be451ca",
     "15f72dd2",
     "21b4eb89",
     "277985ac",
@@ -994,7 +1061,7 @@
     "f11d84aa",
     "f42343e8"
    ],
-   "sources": 12
+   "sources": 13
   },
   {
    "type": "outage",
@@ -2131,8 +2198,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -5389,8 +5456,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8859,8 +8926,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -8900,8 +8967,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -12076,8 +12143,8 @@
     "facebook messenger",
     "instagram",
     "messenger",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
