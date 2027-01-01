@@ -3,8 +3,13 @@
 brief; every false positive that prompted a rule change is kept here.
 Run: python3 pipeline/tests/test_events.py"""
 import os, sys
+from datetime import datetime, timezone
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import events as E
+
+# Pinned clock: the suite must not depend on the day it runs. It broke at 2027-01-01T00:00Z,
+# when backfill's year range grew from one year to two and the fixed expectations did not.
+E.NOW = datetime(2026, 12, 15, tzinfo=timezone.utc)
 
 WATCH = E.load_watch(os.path.join(os.path.dirname(__file__), "..", "watchlist.json"))
 
@@ -221,6 +226,21 @@ def run():
     if out or h[0]["state"] != "fail" or "2 of 2" not in h[0].get("why", ""):
         fails += 1
         print(f"FAIL backfill failure report: {h}")
+    # year rollover: one search per service per year up to the current one, failures counted alike
+    extra += 1
+    pinned, seen = E.NOW, []
+    E.NOW = datetime(2027, 1, 1, tzinfo=timezone.utc)
+    try:
+        def boom2(u):
+            seen.append(u)
+            raise OSError("nope")
+        _, h = E.backfill(small, "2026", "2020-01-01", pause=0, get=boom2)
+    finally:
+        E.NOW = pinned
+    if len(seen) != 4 or "4 of 4" not in h[0].get("why", "") \
+            or sum("2027-01-01" in u and "2028-01-01" in u for u in seen) != 2:
+        fails += 1
+        print(f"FAIL backfill rollover: {len(seen)} searches {h}")
     extra += 1
     try:
         E.backfill(small, "2026; rm -rf /", "2020-01-01", pause=0, get=lambda u: raw)
