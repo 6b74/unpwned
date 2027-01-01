@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-01T01:04:36+00:00",
+ "updated": "2027-01-01T06:51:47+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 41
+   "count": 43
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 41
+   "count": 42
   },
   {
    "name": "The Verge",
@@ -89,6 +89,21 @@
   }
  ],
  "events": [
+  {
+   "type": "outage",
+   "org": "Claude",
+   "date": "2027-01-01",
+   "title": "Claude is back up: Anthropic confirms outage over after 9 hours and 45 minutes",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
+   "source": "PC Guide",
+   "src": [
+    "5ea5272a"
+   ],
+   "sources": 1,
+   "aliases": [
+    "anthropic"
+   ]
+  },
   {
    "type": "breach",
    "org": "Zoho Corp",
@@ -256,6 +271,18 @@
   },
   {
    "type": "breach",
+   "org": "State Among Nearly 30",
+   "date": "2026-12-31",
+   "title": "State Among Nearly 30 Hit by Widespread Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzZMaGZ1cjlOYk1nNUEwdWlxMkJIVFE2N1Z6YmI4VkM5MlRoRTUydU5IZFRmVU1JLTNqM05Lc1FMR0JQaGszWThKZnd4ZDBQNDV0V3pKdk8ySlRxX0JKNGxtYXFCNVcwWldNbVFTLWsyTjJXZU93aXgtajlQZl9INkZQV3l4WTFXOGtOYThxNGU3MkU?oc=5",
+   "source": "CT Examiner",
+   "src": [
+    "a79df054"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "State Among More Than 30",
    "date": "2026-12-31",
    "title": "State Among More Than 30 Hit by Widespread Cyberattack",
@@ -360,9 +387,10 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMC1aY3BXVGhPd2E3MTJIb2IxSGpOd0hsUzNmRWd3X0tvbTJOQ2IwaU4wWlBNZDJDQi1CYVd0blhQUFdhakZHZ3hGanBObk9fMDU0cUV0SXBFd3JxYmJKTG43NW8xcmYxVEx1UmVPRUU3dWI2X3p2QkRTOE1OQ1RUMFN3WEc0VW82bjdxSUR3MHFma0dIRDJ2UXpTNnp0U2gwaTZXQmdlRHk3b3VnbDdVY0xHQ3Y1N00yRFFBNlpPaEZhbkF0eU4xOTAwQWFVaFpWVmNQR0xSNA?oc=5",
    "source": "Windows Forum",
    "src": [
-    "06b1e2bf"
+    "06b1e2bf",
+    "2612f038"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -479,9 +507,10 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWl9tNmVGUUs5ajA1bzJyUDhKNkxvdmRWX2o0V0oteUFMeU40djR0X2RBODRCV3psbUVjUzhuaDhEZldrb1NjSjNabTBmVWxfM1RMbVBOTmxobzVDUTFoTUlwYkxzWGcxYjBLcldiMXpITTRPSi1jdXlBUGNyNmlHVXVHMHo0cTBxVUhDaUJ1Rml2NTlxc0Myd1lMZTEzWkFHdmVjLXpvMS1COWdMb1QyTnF5cVlrQdIBuwFBVV95cUxPY2k3cjhjNHF1bDk5U184bUtJMFpDd04wakEzeVFMQl9pekstemJPZTZsWUFoWTE3WnVROHJlMkc1SE1wR1kxc2pWQTBETTdqdlRiUUNKeGxQbm1ndUJ3RzFWekVCRE9XUjRLQ0pWQ1FJR0JqYmpCZzAwQzhhMlR4UDZFNmtPTkt5S2sxdU9BU3hEMTk3QzNXeks2UEY2M2pCU0UyWVIwRlZ0YnhtTld5QXphdi1LcmV6ellB?oc=5",
    "source": "Firstpost",
    "src": [
+    "aadcce71",
     "c00805e5"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -757,9 +786,10 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFpKbENZcDBXSzY3UXNWRUR5X2dCaTA0RDZsX2c3Vi00cmFLUWsza1JxWUpnYnBGWVJLeXc0X2dVVlg3RlFCVGxtLWR4NFVxNHJQOG1OckZ6WVplZEpBMHRCSDdnbkhDRFVkejU1c3BPVTVnWUFac2NpNDhFRTU4WFhGZWN1U3JTX054WGg0bTgyb1V3TEUyVW5TWDJwU3hXV05xdUZB?oc=5",
    "source": "MLive.com",
    "src": [
+    "33a5f764",
     "94c49ead"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -951,6 +981,7 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkRjODBJNTFYMlhlMVRobmlMZHZ3bHl0T0JDOUQtZVhCREdzaDB5RUFoemtPVGlOSVppMnFjaHFuVU5paF9mMzFEWHdNazNJaE9CbWxoTXNlSDBDak10WUd6Y051MVJHWnh6Q3BNamx1a2VQcFVRNUw5THd3T0VQbzFaUDNKVHJoeks3d0tuSElUMTRJT3dMNGRJMmNCS01yRXI2M0lZbDVWOWxPSnZIcURfcS1hZ0pEUTk2bERPMnpMWHc2VWUtbzRaS3lrX1V6OUhWcTNR?oc=5",
    "source": "WMAR 2 News Baltimore",
    "src": [
+    "0975c4d4",
     "0aa55eb5",
     "15f72dd2",
     "21b4eb89",
@@ -963,7 +994,7 @@
     "f11d84aa",
     "f42343e8"
    ],
-   "sources": 11
+   "sources": 12
   },
   {
    "type": "outage",
@@ -2012,9 +2043,10 @@
     "082c2dd7",
     "0a926715",
     "7728240c",
+    "a733e798",
     "c69e8eea"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "outage",
@@ -2097,10 +2129,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -5355,10 +5387,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -8825,10 +8857,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ],
    "src": [
@@ -8866,10 +8898,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
@@ -12042,10 +12074,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
-    "facebook",
+    "messenger",
     "whatsapp",
+    "facebook",
     "threads"
    ]
   },
