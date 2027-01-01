@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2026-12-31T18:48:36+00:00",
+ "updated": "2027-01-01T01:04:36+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,7 +50,7 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 45
+   "count": 41
   },
   {
    "name": "Google News: data breaches",
@@ -160,6 +160,54 @@
   },
   {
    "type": "breach",
+   "org": "Wayne County Circuit Court",
+   "date": "2026-12-31",
+   "title": "Cyberattack on Wayne County Circuit Court will delay jury trials",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkVQckF4UzhPZHNFb1VLMmJsR1kzTU9DOHo3R0tVLWlMb0Frd19PQVV0Mk9TVFNRbWdRNXhJM2pJUlBmV0xxUHlBNlFQTWRiaUtRb1JpQnduVkRXamhTNEpsZmxFdnFQbWtfazMtMHNUU0RYdVZfeTc5OVAxZ08xbGc3NV9wX2pQZTN6T1pkOGlCZmc0bGpzMWhxOWFaQ1dMaG9tYW1EMFhpaUs5RWdmSG1rd0s1bXJwVzJsUDJWYU1ZMEFVX0w5dnFzYnIyQ014QzdfTUhSbw?oc=5",
+   "source": "The Detroit News",
+   "src": [
+    "5be7e113"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Virginia DSS",
+   "date": "2026-12-31",
+   "title": "Virginia DSS hit by cyberattack, some state aid will be delayed in January",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbm5ncVl2TEhPVExuWC00SzVLc040aDRBNGg3bGVrMjM2Tm5SUDNleVA2NnZKSm5tZENWTTRmdTRmOGl4RC03cHdHcG1JYk9oazU2RHc3c3kyenlWRmtOUm8td2lZZ19RZVFDNFhxY3BHSU80cFM0Z2g3am1JQWk1cVl2Z2gzM29DNXhyTnFubHPSAZYBQVVfeXFMTnE5Z0dXRU8zRVpTN3FKT1NTWlhSOUFzZlJRdU43d3JRRXppRWJkYVlUbHAtV21zdmFwRmI2ZXMzRGV6d1JycFhPYUlFT2thMFNIVG50Y0lXc2lCcVZFbWFVMFU0WUZ2OFpYbXQyWVozWGFMVS1kVDJQdm9nanpGWmVJal8xT0tpNm56UHQwZkM5MFEyeWNR?oc=5",
+   "source": "WRIC ABC 8News",
+   "src": [
+    "4dbc678d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Virginia",
+   "date": "2026-12-31",
+   "title": "TANF benefits delayed following cyberattack on Virginia Department of Social Services, Roanoke officials say",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUtXT3lzWG9mekJaRFlXR3lKcGFyTmw0UDJiQ0ZYdUFNZ0F0cE4yWjczNUMxU1VnTWJQVEwtbnhSZ0FiZndoSmZrZzNpdjA2djQ2ck5yc3hPTEdPM2dPYnRtVVF6dXhMUU1weGFISk9Wa0tYdlBpdDVwTkhtYXFyX0kzYjlGU2xCV1d6WjlxSDBtZXJ6dFpKR01NZzVnT1JxbHpXdmJGVVl4MjlNNXdqT1BQeFFZWkVqT3lrTzhOWExmZ20yUlFFWA?oc=5",
+   "source": "WSLS",
+   "src": [
+    "48a57606"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "VDSS",
+   "date": "2026-12-31",
+   "title": "VDSS says cyberattack hit multiple systems, TANF benefits delayed",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWjd2dTU0LS1sWHVsX2Z1S0czRWIxUjJYVHR1SUk1d2JGbFJ0OFAyR3BBekw0UjZ3UGF5Q2p1emRuSUNvYWhWMmxCMXR6b3prNHJFMFN0UDhDVEN5UW5GaEx2Mlg3VldpTHFLeDI0X1l2enAtcExJbC1PUTlkcUQ1ZmlZSFlzYUFNb25iZkJyOU00Z3BMck1PMGhxOEhLZnM?oc=5",
+   "source": "WSET",
+   "src": [
+    "c908914a"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "UA",
    "date": "2026-12-31",
    "title": "UA cyberattack continues to disrupt services as investigation continues",
@@ -217,6 +265,20 @@
     "a79df054"
    ],
    "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "SoFi Stock",
+   "date": "2026-12-31",
+   "title": "SoFi Stock Is Down More Than 50%. Here's the Price I'd Pay.",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDBaLVN2empfay1VLXlleFpjWWlyYUdSRWVRMjV3aGh3ckNaYzZ5R2ItLXpXVWNCaDl6eUQ1S090V0pZbExGRC16bFdXMEtWTFdsSnF5WHR0d0Njdy1xRDZmdV9FXzRaUTlNbmQ1T05ZWTl2SXRNZ0pzUWFFYS1XcHE3Z1I1SFJxYkVJYU9MZ0tkanl0XzVEM0hRTEZoQnpW?oc=5",
+   "source": "The Motley Fool",
+   "src": [
+    "61c1a187",
+    "9fda6320",
+    "c9a4d6e0"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -322,6 +384,18 @@
    "sources": 1
   },
   {
+   "type": "breach",
+   "org": "M.U.D",
+   "date": "2026-12-31",
+   "title": "M.U.D. says billing services restored after cyberattack on vendor",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORG5fN3ItNXpsOU5EdHllSmlCa194NERjbjlIc1JiNE5PMXE3eDhNRXhvUFdTeGVsUkZYeHdEWWxJd2RCZkh3RFpNdzlBQl9laTROR2YtTHV0WktIb3NEZFRHcUZVd0dzLS1rNWM2ejlEVGNRd1g4ai1kdnllbkdqNUN2R3JsbWo4VmNFX3JDRmNvV0JiME0w?oc=5",
+   "source": "WOWT",
+   "src": [
+    "429cfd58"
+   ],
+   "sources": 1
+  },
+  {
    "type": "outage",
    "org": "Lucid",
    "date": "2026-12-31",
@@ -329,11 +403,12 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmV0bGg2WFlTV1JuTmdkU193b1NYWEZjY0xKeE1RUTF6ai1yZE1jOXdYRk8tYlVqdFN1TTZ1d2x5MW83U1NISmtYcG9INFFJdjRoYkRLMldnUU02c2FkbVd0UmZsc2dKT0pKRzFhVHNXaFNQbFVnMFRuaGRwbG1TUDJsSnEyUQ?oc=5",
    "source": "Nasdaq",
    "src": [
+    "220a89d5",
     "61c1a187",
     "9fda6320",
     "c9a4d6e0"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -381,6 +456,18 @@
    "source": "immigration-analytics.com",
    "src": [
     "b3f10196"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Illinois",
+   "date": "2026-12-31",
+   "title": "Illinois says data breach may have exposed about 25 records",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVJ1OGJHbEVZUnlqZkVVRmVPVG1uai1uOU5iUnlhbVNiS3VYLTB3RDlpc2pXcUFNQ1NxWDFSaEpjLXRueFZHTTIzNnpXOTFYcWU1eFhMQVc4ZXBOYlRBb1F6WkR5ZnRDQ0tucWczcTRYMF9Xb3NnN0pqbnhxU2N5a0U0RXc1ZlJlTXoxYmt4MzVCbHdDV08tNFZn?oc=5",
+   "source": "WTHI-TV",
+   "src": [
+    "65843d60"
    ],
    "sources": 1
   },
@@ -495,15 +582,40 @@
   },
   {
    "type": "breach",
+   "org": "Equifax Australia",
+   "date": "2026-12-31",
+   "title": "Equifax Australia data breach linked to attempted A$1,000 loan fraud",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFBkT3VUN0FDaWt6QzBCN1oxYUthUVZUcVJQTUMtbERnb1lWRXEzUVlDZWpSNVpwSGM4WXlvSmcwWllnYm1ZRnVsR1VEWE8zZkltbjRwbnhBTHBkcFN0QTRXVGxNbTlIRkdvYklrdldqY1MycEJ4OEdKNHM5dXRUSVRKQ24zbDE5QURaUzdwQzVaM2UxUmVSUQ?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Delta",
+   "date": "2026-12-31",
+   "title": "Delta data breach leads to class action lawsuit over negligence claims",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOejdmakJLVTdVN2EyNFF3QjFQSDV6V2tfQWV4dWVUYVQ4eFhGc1JTQWc0OXpkZTl2MVgza08yZTNiSXczQTBfeW1aU1N1LUpmUWU1X0x3UmdxcXJtZUtpN0ZwTW9TUmpkdmZWOHE0Y1g2TUtJbUZwUHNocktSb0VfVS12SGt0c19Vd3BGVXA1YXpEZTZCSkFwbHJFbVNZZjJzOXRLRFZCaFFnVnN1R3MyNUFaYzI0dlVWZE1OUFZjTWNOQ3RtcDdIQm1qQWI?oc=5",
+   "source": "Top Class Actions",
+   "src": [
+    "c62732dd"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "CommSec",
    "date": "2026-12-31",
    "title": "CommSec Data Breach: Customer Passports and Selfies Stolen in the AU10TIX Hack",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a1pYTVEtdE1BbkJBQWIyTzhNYjlTZHBHLVRHZU9acWllUkZ3aXhzVnhhekt0bjhwbHpiS3hBelhHRFRGOG5LQm41c1N1VmItRlhIU1A0eE9CNXFhaHI3aEJkOWtMcnFMbkNZN2ZUNkdaamVqLW82QVZHOA?oc=5",
    "source": "FinanceFeeds",
    "src": [
-    "76a06cca"
+    "76a06cca",
+    "c27f601d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -548,15 +660,28 @@
   },
   {
    "type": "breach",
+   "org": "Baylor Scott and White Health",
+   "date": "2026-12-31",
+   "title": "Baylor Scott and White Health data breach affects almost 8 million Texans",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0hwd1FHWnNydEZ3SFA4akJoTloxVGVsZ09jWnJJRVNfQWdTelRwM0g2emljYVJIMzhtM2FzbUU0LTBRMmx3UTNXZFp1c2YxMDE0TUtQbmQ0MFE2S0RTZm1KVzFtU2I0cnN2NU1aMUVhVWdLNVR3Wm1BNDVLMWNyU0taM1JwZlNra3FtX2pqSXJXSzB1dVJ2RGF5ZHhoQmg0STF0VQ?oc=5",
+   "source": "KERA News Breakthroughs",
+   "src": [
+    "5638da03"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Baylor Scott and White",
    "date": "2026-12-31",
    "title": "Data Breach at Baylor Scott and White",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yWlFGYkt5WmI4YUpmM0REckZZRnduTXhtREpzV3N6Yi1IekpaSHZ6aGdzR2ROTEUteE05alkxeFMtcGhLbWZDOWI5RDZ1N1kzbkFSN2IzUzBuSWxJSlFBWldaWVBfc2h0WWt1bDU0Zjk1S1dQeG5VeW9R?oc=5",
    "source": "WBAP",
    "src": [
-    "2e68bc23"
+    "2e68bc23",
+    "5a2f4ac1"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -826,16 +951,19 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkRjODBJNTFYMlhlMVRobmlMZHZ3bHl0T0JDOUQtZVhCREdzaDB5RUFoemtPVGlOSVppMnFjaHFuVU5paF9mMzFEWHdNazNJaE9CbWxoTXNlSDBDak10WUd6Y051MVJHWnh6Q3BNamx1a2VQcFVRNUw5THd3T0VQbzFaUDNKVHJoeks3d0tuSElUMTRJT3dMNGRJMmNCS01yRXI2M0lZbDVWOWxPSnZIcURfcS1hZ0pEUTk2bERPMnpMWHc2VWUtbzRaS3lrX1V6OUhWcTNR?oc=5",
    "source": "WMAR 2 News Baltimore",
    "src": [
+    "0aa55eb5",
     "15f72dd2",
+    "21b4eb89",
     "277985ac",
     "2cf70f64",
     "5b502bfd",
     "89824acb",
     "b2390b77",
     "d829651e",
-    "f11d84aa"
+    "f11d84aa",
+    "f42343e8"
    ],
-   "sources": 8
+   "sources": 11
   },
   {
    "type": "outage",
@@ -931,10 +1059,11 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObzh5MmM5N0hNeERtRjB0QzdUWGtEbjhvRGxfV0JWLWtRWVhpM2V1N0pQY29MMmx1akhvU0YwV0V5UjJFTjNmNDNSYlRaYUVPMFFlVGx1QzNjQnF2N2t6UDNaSjJYSnM5dTZMV3oydHFMSjlOUEJ0cHJxal9PSmd0VnlMSENQSXVXOWhqTTFnRnpOcW14YVp2TFUtRTFfLVpfOGQ1Zk41QWcwYTlsV3g0cllDWEdJMGVuTng3S1pwQnRjSWJQUk5Cai11bnd3ZU15ZENOUTBwM2poNE0?oc=5",
    "source": "NonStop Local KHQ",
    "src": [
+    "0a25e5a8",
     "1d037592",
     "7383fd07"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1104,10 +1233,11 @@
    "src": [
     "185e850b",
     "5638da03",
+    "645acc58",
     "ad866ccd",
     "eefa1f74"
    ],
-   "sources": 4
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1118,13 +1248,16 @@
    "source": "Claim Depot",
    "src": [
     "0aa55eb5",
+    "564b6285",
     "b4ee3115",
+    "b63db4f6",
     "ba242807",
     "d17afca7",
     "eefa1f74",
+    "f42343e8",
     "f921b54b"
    ],
-   "sources": 6
+   "sources": 9
   },
   {
    "type": "breach",
@@ -1158,9 +1291,10 @@
    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "source": "BleepingComputer",
    "src": [
+    "90613cfe",
     "dc060432"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1963,10 +2097,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -1981,10 +2115,11 @@
     "43a4d05f",
     "4c7c6c3d",
     "5510cef5",
+    "90f1704e",
     "a2573de1",
     "b1166d62"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
@@ -2096,9 +2231,10 @@
     "44a08d1f",
     "69a4c4a8",
     "af134d08",
-    "cea17083"
+    "cea17083",
+    "e02c4f8b"
    ],
-   "sources": 4,
+   "sources": 5,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -5219,10 +5355,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -8689,10 +8825,10 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -8730,10 +8866,10 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -11906,10 +12042,10 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
-    "whatsapp",
+    "instagram",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
