@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-01T18:49:17+00:00",
+ "updated": "2027-01-02T00:51:46+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 36
+   "count": 29
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 40
+   "count": 41
   },
   {
    "name": "The Verge",
@@ -98,6 +98,18 @@
    "source": "GBHackers News",
    "src": [
     "0daede0e"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "University of Arizona Locks",
+   "date": "2027-01-01",
+   "title": "University of Arizona Locks Down Campus Systems After Christmas Eve Cyber Incident",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUU83VEVNSWg5bGsxaDU3NE0tVkVmOG1MeVFPYTJrejllZmg0QjlYdUYxUFhJa2VqYWpBNUNEX0NQNTFPbGhtZDBiUUxFUUZqekJpejJ5Q1lZbWFDaEIzSlYzU1NlREJ4Sm0xdWF5R1FEYkh4WHBudmVQeEgwMXdsTlRQSWtOT252WWRyRzlrTWdHMHh4VmZ6OWZCTmNBVXlsRjBfQjJBRFE0Y1dCdnRHWDFQRzV2dUpZX1h4OEt4R3RKelRYemVPb1FtdExJel96VmFsVnRGbExqU25LOWp3U2R0akNLczduYlN3TjVRYw?oc=5",
+   "source": "Eastern Arizona Courier",
+   "src": [
+    "3173c349"
    ],
    "sources": 1
   },
@@ -164,10 +176,13 @@
    "source": "9to5Google",
    "src": [
     "2ad01e77",
+    "5c16a372",
+    "5d34ec9d",
     "8cc91c1b",
-    "c4cdae98"
+    "c4cdae98",
+    "c939e5b8"
    ],
-   "sources": 3
+   "sources": 6
   },
   {
    "type": "breach",
@@ -190,6 +205,18 @@
    "source": "Helsinki Times",
    "src": [
     "56b3c761"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "outage",
+   "org": "JetBlue",
+   "date": "2027-01-01",
+   "title": "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVVvU1NsOVJGcS0zem92Q3F3RFM0ZjFLRHhJbnZ1LS1YcWtmdDhMNjNCMFBJd015YlByMEtkWWx3Q2JGaDQ5NlZlQ2JCWjZXSTJHbTFTVVB5dDNxcFcxMHVGcG4xVkIyakt4N1VEa2N5ZXg1a2xvS1Z6SjNOQldpcVpEeWxKUERr?oc=5",
+   "source": "TMZ",
+   "src": [
+    "ef20ee0e"
    ],
    "sources": 1
   },
@@ -237,9 +264,10 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb29fcF92ODBUdGJER3FRMjR0aHVPalFJWVgxYUw3MDZkSkpiWkVTbDBYOVQyNXVRYXlTMEdUZ2xJbFpYRWdUdnpxMldHZE5SektCY0NuMjFuNlhaWGNKS2QtWnNyY0p2clFXNnhPR3pOc202bGN3U1ZfX2ZvOGxlSTJiZ3ZDR1B0cGpWZmktNWQ?oc=5",
    "source": "PC Guide",
    "src": [
-    "5ea5272a"
+    "5ea5272a",
+    "d1ada787"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "anthropic"
    ]
@@ -252,7 +280,20 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNandJRzRCMzRhak9RZVhWRWNRUTJYczBkYjB2R01rWU9FY0JfOFEyaW52OXJhSDItc0pRaXozaWV3Y2FlbXBnTldFX0t0UDFEMVYtMmZoYWhWMEJ3a0YxMzVCLS1RRUlpYUpyaXdKYkpTTGY2OTRpVFlGRUJELURNRDJYNmVLcXA5dnlxa0JvdjBrUQ?oc=5",
    "source": "shattered.io",
    "src": [
-    "aadcce71"
+    "aadcce71",
+    "e50fd78d"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "breach",
+   "org": "Canada",
+   "date": "2027-01-01",
+   "title": "Canada’s cyberattack cash advice drives demand as 80% set money aside",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdmZpMzFpWnBZRUFMWnI3T1JncWlqUk94MjljS3lhY00temxnQTA2MmxldlN3b0N1VTdWV0ZTVF8wMjBycU5CTEFNaGJwU002Q2JfZXBJLU9XcVYwTjVkOF9EVmJqbkdyYndTSFNMSmprd1dkeTFvRk1tdXluem54UXVHWHJpdFdmMV9nSWtzczBUWkVxdS1hTUxn?oc=5",
+   "source": "Beinsure",
+   "src": [
+    "c27f601d"
    ],
    "sources": 1
   },
@@ -614,9 +655,10 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHBlLXdxSTQ0azNueFE1aUpUSXl5dEdfVV9ycEdjOUtta0JoaVg1Q2VpVzJtTkVNekFWbVVYeXNfUUwxY0daSXhRYWN4LTBDaHVBd0hvM0pMWW9mRklmM0ZnTEZldW9ZVVc5cGNreWI0QjVPaGx5XzV5VkdqX1RJT1drRXR3Q1JzWjhnRG5vUzRVMmFUQ0hrY0ZOUlZKaVJFLVoybVl1Z01qWXc?oc=5",
    "source": "Autoblog",
    "src": [
-    "049c2e16"
+    "049c2e16",
+    "93705372"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -1582,9 +1624,10 @@
    "source": "WSMV",
    "src": [
     "18499eb6",
-    "74a8e2c0"
+    "74a8e2c0",
+    "da75b4ab"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -2264,11 +2307,12 @@
    "src": [
     "082c2dd7",
     "0a926715",
+    "7489a41c",
     "7728240c",
     "a733e798",
     "c69e8eea"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "outage",
@@ -2351,8 +2395,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -2482,13 +2526,14 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVXJMcWlic0pOWFdqbDJjUFo0b3VNcVB6c1lpWkRVbTlpa1R0UG5uYTBoMkJNVlN4cWRCY1R6ZTl3VHF3SUtvX2UwX29JVTFWdkUzcFdoZzZYcGFTR0x5NVZIbVp1b3pJZ3F5TXAwMFhsZXlhTkpmVW9WTWJHMHdwckxDZmR2RWtEaU1Ya2RYWkV5SW5rZkd2RWZYSnpfV3NOQ3o2a2hfWkVGSlVt0gG0AUFVX3lxTFBOSENSZjdOVXdqbE8xVmpMb1BOcVVMZ3hYQzFqWU9BNHM3N29OWks2OGRXLUxDblh1dkxKeHZrdjZnN0FnUmFTUmlvS1BrUGNjdm5SU3VNOGh2SjhfeXhyODdzQ1lUbE1kZ2VfOVZ4eDRkQkdDWWhTcGZsZFh1aVB5NGNKVUE5eFo1MWdSOElvYVpYRHVDVjVNVUh2Y1hKTG9XenFReUZ4cmp4Z2NaTWRoYVVyZw?oc=5",
    "source": "NBC 6 South Florida",
    "src": [
+    "2bfc0698",
     "44a08d1f",
     "69a4c4a8",
     "af134d08",
     "cea17083",
     "e02c4f8b"
    ],
-   "sources": 5,
+   "sources": 6,
    "aliases": [
     "federal aviation administration",
     "air traffic control",
@@ -5609,8 +5654,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -9079,8 +9124,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -9120,8 +9165,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -12296,8 +12341,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "messenger",
     "instagram",
+    "messenger",
     "whatsapp",
     "facebook",
     "threads"
@@ -15745,36 +15790,6 @@
    "src": [
     "437b8e6b"
    ]
-  },
-  {
-   "type": "breach",
-   "org": "X",
-   "date": "2022-01-01",
-   "title": "Added to Have I Been Pwned: 6,682,453 accounts",
-   "url": "https://haveibeenpwned.com/PwnedWebsites#Twitter",
-   "source": "Have I Been Pwned",
-   "records": 6682453,
-   "sources": 1,
-   "src": [
-    "437b8e6b"
-   ],
-   "aliases": [
-    "twitter",
-    "x.com"
-   ]
-  },
-  {
-   "type": "breach",
-   "org": "Twitter",
-   "date": "2022-01-01",
-   "title": "Added to Have I Been Pwned: 6,682,453 accounts",
-   "url": "https://haveibeenpwned.com/PwnedWebsites#Twitter",
-   "source": "Have I Been Pwned",
-   "records": 6682453,
-   "src": [
-    "437b8e6b"
-   ],
-   "sources": 1
   }
  ]
 }
