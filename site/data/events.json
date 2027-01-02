@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-02T00:51:46+00:00",
+ "updated": "2027-01-02T06:49:07+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -50,12 +50,12 @@
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 29
+   "count": 34
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 41
+   "count": 35
   },
   {
    "name": "The Verge",
@@ -89,6 +89,18 @@
   }
  ],
  "events": [
+  {
+   "type": "breach",
+   "org": "Lithuania VIISP",
+   "date": "2027-01-02",
+   "title": "Lithuania VIISP Data Breach: Which Records Were Stolen?",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13akwyMERIUTVBd2NXMTJUNExiR3FVcEh0TkFaeWpRblQxT3ZMMG9oY0ZOTldyZjI2aFhSaFpyOEx1STFNTXQ1eXZWUWJIUDhXSUhVRjJtQko3T0FaZkpZbkt4ZEFHbjA?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
   {
    "type": "breach",
    "org": "Zapier",
@@ -137,9 +149,10 @@
    "source": "WLWT",
    "src": [
     "403a7866",
+    "d829651e",
     "f42343e8"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "outage",
@@ -216,9 +229,13 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVVvU1NsOVJGcS0zem92Q3F3RFM0ZjFLRHhJbnZ1LS1YcWtmdDhMNjNCMFBJd015YlByMEtkWWx3Q2JGaDQ5NlZlQ2JCWjZXSTJHbTFTVVB5dDNxcFcxMHVGcG4xVkIyakt4N1VEa2N5ZXg1a2xvS1Z6SjNOQldpcVpEeWxKUERr?oc=5",
    "source": "TMZ",
    "src": [
+    "2214aeaf",
+    "97def7f8",
+    "b71ecbcc",
+    "ee66c01e",
     "ef20ee0e"
    ],
-   "sources": 1
+   "sources": 5
   },
   {
    "type": "breach",
@@ -1699,9 +1716,10 @@
    "src": [
     "12d7d60d",
     "220a89d5",
+    "9249a21c",
     "991e555d"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "outage",
@@ -2322,11 +2340,12 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXlwOVVJVEMzRFNxWElzWlpJTW9Bb2RpdzVTMjBnanZDTVhMUFl0TDRTYlBVeGRwWnFLSlVwZTVzcm96eEs5bGVNdDJPSHExcUQ0UFYyQ0hfR215LXBpTFo4TU5CNldIMEpmSkR4WHo1LS04TmVxTHFUOWxXZlpnRE5DY1AwYWdfUnZxdXVELVdObU1tMzZkUm1OTGFzUmQ1?oc=5",
    "source": "Trefis",
    "src": [
+    "06adb5fd",
     "220a89d5",
     "9fda6320",
     "fb1422df"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -2395,8 +2414,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -5654,8 +5673,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -9124,8 +9143,8 @@
    "sources": 35,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -9165,8 +9184,8 @@
    "sources": 1,
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
@@ -12341,8 +12360,8 @@
    ],
    "aliases": [
     "facebook messenger",
-    "instagram",
     "messenger",
+    "instagram",
     "whatsapp",
     "facebook",
     "threads"
