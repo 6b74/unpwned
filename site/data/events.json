@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-02T12:49:15+00:00",
+ "updated": "2027-01-02T18:49:41+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -9,8 +9,8 @@
   },
   {
    "name": "GitHub",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 10
   },
   {
    "name": "Cloudflare",
@@ -19,13 +19,13 @@
   },
   {
    "name": "Discord",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 3
   },
   {
    "name": "Reddit",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 2
   },
   {
    "name": "DigitalOcean",
@@ -34,28 +34,28 @@
   },
   {
    "name": "Twilio",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Zoom",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Atlassian",
-   "state": "fail",
-   "why": "HTTPError: HTTP Error 405: Not Allowed"
+   "state": "ok",
+   "count": 0
   },
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 31
+   "count": 39
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 33
+   "count": 31
   },
   {
    "name": "The Verge",
@@ -103,6 +103,18 @@
   },
   {
    "type": "breach",
+   "org": "Volvo Car Korea",
+   "date": "2027-01-02",
+   "title": "Volvo Car Korea confirms cyberattack, investigates possible customer data leak",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGRIeklWSFQ5eF94RGRaR1pkeWxhVGxMNWxsMHVJX3N3d3phQW1WWE5CZEhGcUp4Vzc4Mk1RUXdfVWxhTlpmeVpQenVudmc2NTgxZkQzNUNUU0dYSzZ1Z3ZCTkxzR2JpNUE5dFB2Sl94c21OcHNHZEs5NHFkcjdlMA?oc=5",
+   "source": "CEO Magazyn",
+   "src": [
+    "40294bc4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Virginia EBT",
    "date": "2027-01-02",
    "title": "Virginia EBT Cyberattack: When to Reset Your SNAP PIN",
@@ -127,6 +139,18 @@
   },
   {
    "type": "breach",
+   "org": "Lithuania",
+   "date": "2027-01-02",
+   "title": "Lithuania data breach exposes information of 2.9 million users",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaTVjbkFCOWR2dTdHUU9kWlo4aDROSS1OUVdQNjB0ZlQtVDFKSktWbUdkeHZtWFJXX0hVbUp4QS1XTlFSamZrRmZZM3B4SE1DZm1Eem9yVjJHcC1LR2E5N2VRWWdFTUpHdFIzSm5McEJTc0lPd3F4TVZDajBBbmtydTN0VnVyUnNsTnc?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "src": [
+    "bd30efe9"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Italian Utility A2A",
    "date": "2027-01-02",
    "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
@@ -136,6 +160,33 @@
     "93b2fea5"
    ],
    "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Foodpanda Hong Kong",
+   "date": "2027-01-02",
+   "title": "Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkw1el9FVnRmM1N6VEtxTTBsNXN5QzJES1VnSnMzZjN3anBuSHA3d2Q0czAwOU1pMlZDMVZlM1lEUzJWMVhzNzY3bFVOeVpDbXM0U3Nmdi1jR2dUMUtEdVlrd2xwNVBrd0JaZVdPcVRZWm0xbTRWbFIwR0lkV0lPMnhaaVpDNGFtSk5GMFYtVkR4eUFDNjFFM0pJWVBGTl9yamtiWjVQWXdub0s5UHpBU1pnY1oyMGRIM2VKM2c3QlV4dTBpUU400gHHAUFVX3lxTE8wT3EzdHhVaUlNNk45VE1vTWhHaTl1Zjh4QXBIRFB1UnhQaENQWEJ6SzJiS1Nab2I1ZHNrMjF0a0M3eTdrWU82bl9YWFdwYy1PeW5Gd3hkemRJaGp2QVZGS3FGdjZqNl8tTjc2cVZiRVlnMTlDaVZIaE9UTkZRU0hFUy1KYmcxbi1wbnhDT0JIbnpMUFJZNE9zWUNHWmxWSmQ2cFRJdVJyT0o2b0Z1M29kVEk2enROM0VTTFEtc2RIT0phdkRDN3M?oc=5",
+   "source": "South China Morning Post",
+   "src": [
+    "3b36f87d",
+    "90f1704e"
+   ],
+   "sources": 2
+  },
+  {
+   "type": "outage",
+   "org": "CoreWeave",
+   "date": "2027-01-02",
+   "title": "CoreWeave Is Down 70% From Its High. Is the Worst Over?",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BaFhuVHRISUdxdE02RnFfbWU4QnhnSXRjbUdpbkIxUkVYenJTZl80YXFKd1RleDhKbTRZN0NGdldZWVVsamhPdlRKTFdQSGFvOGowSFlpd3pVUWZQUjNvYm56cFNoUDIxYUZIOTkyMGJyOVZSY3htcw?oc=5",
+   "source": "Nasdaq",
+   "src": [
+    "3a2ab68a",
+    "61c1a187",
+    "9fda6320"
+   ],
+   "sources": 3
   },
   {
    "type": "breach",
@@ -169,9 +220,10 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWpEYkZpcGxLUWRCa05LS3l3V1JxM2NPbV9VcEJhRGR5TW5Hc0xjS3g1UTk3LW8yR2xzWVJ1SlJ1bk9KQzg0a1N5RUVhMG1tbVc5eWp2a09McXY5UHRTbzlENUx3NnFTWkFJaFJEUnk1OUdiWW5WaGl0WS1NaEM0SjNISkJLdTUwYkRDV3BXTkRReTRJSGp5VHp2REtJNTF2?oc=5",
    "source": "TIKR.com",
    "src": [
+    "12d7d60d",
     "9249a21c"
    ],
-   "sources": 1,
+   "sources": 2,
    "aliases": [
     "uber eats"
    ]
@@ -185,10 +237,11 @@
    "source": "WLWT",
    "src": [
     "403a7866",
+    "6895bb26",
     "d829651e",
     "f42343e8"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "outage",
@@ -269,6 +322,8 @@
    "source": "TMZ",
    "src": [
     "2214aeaf",
+    "4195244e",
+    "45f93275",
     "7fd9c437",
     "97def7f8",
     "b71ecbcc",
@@ -278,7 +333,7 @@
     "f13d7e3f",
     "f93ae578"
    ],
-   "sources": 9
+   "sources": 11
   },
   {
    "type": "breach",
@@ -1877,9 +1932,10 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmtJbDM1bHYxYkNRUmVEVE9fSTJ3eTRMSURlNmVBMmdtYkZObHpTdTBDYzUxakpjVGtiOUdkemR6ZnBUcnZBZ3I3RGhZcVNoRnp0YUlDSjVvQWZtRC1ldlRMRXllQmN0SXpEaFlMTXFqRUlhSi1xWThodHdsYy1fY3YwZjZrUS1y?oc=5",
    "source": "The Food Institute",
    "src": [
-    "b147a2bb"
+    "b147a2bb",
+    "bf00052d"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -2123,10 +2179,11 @@
    "source": "POWDER Magazine",
    "src": [
     "43efdd66",
+    "c5c367ec",
     "cd1dc763",
     "dc060432"
    ],
-   "sources": 3
+   "sources": 4
   },
   {
    "type": "breach",
@@ -2463,8 +2520,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -5722,8 +5779,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -9192,8 +9249,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ],
    "src": [
@@ -9233,8 +9290,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
@@ -12409,8 +12466,8 @@
     "facebook messenger",
     "messenger",
     "instagram",
-    "whatsapp",
     "facebook",
+    "whatsapp",
     "threads"
    ]
   },
