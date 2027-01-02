@@ -1,6 +1,6 @@
 {
  "_v": 1,
- "updated": "2027-01-02T06:49:07+00:00",
+ "updated": "2027-01-02T12:49:15+00:00",
  "health": [
   {
    "name": "TONK INTEL brief",
@@ -9,8 +9,8 @@
   },
   {
    "name": "GitHub",
-   "state": "ok",
-   "count": 10
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Cloudflare",
@@ -19,13 +19,13 @@
   },
   {
    "name": "Discord",
-   "state": "ok",
-   "count": 3
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Reddit",
-   "state": "ok",
-   "count": 2
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "DigitalOcean",
@@ -34,28 +34,28 @@
   },
   {
    "name": "Twilio",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Zoom",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Atlassian",
-   "state": "ok",
-   "count": 0
+   "state": "fail",
+   "why": "HTTPError: HTTP Error 405: Not Allowed"
   },
   {
    "name": "Google News: outages",
    "state": "ok",
-   "count": 34
+   "count": 31
   },
   {
    "name": "Google News: data breaches",
    "state": "ok",
-   "count": 35
+   "count": 33
   },
   {
    "name": "The Verge",
@@ -91,6 +91,30 @@
  "events": [
   {
    "type": "breach",
+   "org": "Zendesk",
+   "date": "2027-01-02",
+   "title": "Zendesk hacked: the customer service giant hit by an AI-assisted cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmlCX1pPSHBpUEJnb3ItR3dKQ3Z0X1pibjB3eHI5RjFwb24walI0ZTRZX0p4R1NaTVNlb0JhYW51UGw3MTdtY3dyR0hPWjFwRS1lWGVMNG82bS1SRFQ4OGxhOWluaVVPNEhRU0ZFd3duWW1UQXlZUVN3R2tlN19jNkpTb2tUYTVyQWYtSHpkR1RIVWEzTlVuTUhLREhteWlTRXdkdGMxYVRFQjR1cVY4?oc=5",
+   "source": "FrenchBreaches",
+   "src": [
+    "72f7f1d4"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Virginia EBT",
+   "date": "2027-01-02",
+   "title": "Virginia EBT Cyberattack: When to Reset Your SNAP PIN",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53NGpkMktPNG1seDIyZDVqVUpvN1c5cnZKZWZESjZOVlRCdXlwcUhsLTAxX1BYc2NWbml2UVp5U2JKQV9jOC10aHRaQXBNSmJURkpzTjhWYldtWTJpQWJJYUFKZw?oc=5",
+   "source": "Gridinsoft",
+   "src": [
+    "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
    "org": "Lithuania VIISP",
    "date": "2027-01-02",
    "title": "Lithuania VIISP Data Breach: Which Records Were Stolen?",
@@ -98,6 +122,18 @@
    "source": "Gridinsoft",
    "src": [
     "33dbf29b"
+   ],
+   "sources": 1
+  },
+  {
+   "type": "breach",
+   "org": "Italian Utility A2A",
+   "date": "2027-01-02",
+   "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS2JwOE1MWThOTDFwUmZvbFhsNU1JbFlaWHBvYjZuNXF0a0xJZDg1SXdydjUxaHM5QnRsOHhBdThVbGlMd21pR0hLenlmejFkUWZLNlhuQXJUa0JCQzJRVUE3aHFhaWwtaVh6bGVfVVRYZjROSlhyZWFRbFJJZVNyS1Q1QkRtb0dXTFQ4U3hVMklvckJYc09qOFlRTnIza1ZIWUYzelpfcUwwU04xMWdDeWpWSFl0bzRYY0dTSjJxc0xTM0lmUnJBeEV6ZzBMakxBS2FYSXNkeTg2ZjJIaUpqVHlkVzJVYjYxU01GN9IB8gFBVV95cUxOV3dwRDA0RmJlUDNURV9BR3hDZnNQSEJWU002NDRpUldVYTRNVnU1TWZtbF9GaDdyeENHak1iWVF2dXFEMW9Tc2VBWGZSRWVTREI2OUk3UHZmV3dUOXVsdVlQeHduNUNwU0VaWXAyWUF0WTF4c0xpM0Y2SFhFUlFiaHdVM2t4V1gtaWxxZHV0M212a2gwcFJlWmNJYnFYRnN3ajBzNkFRWkstdWZxSU9xVG9zak1pak00aVppNGVzZXV2ZU5kX0o3ckJpX0JTbXhPbmJKWjh4czQ4cmphSjRYOGpVT0dBUDVyVldwSTIzV2FaUQ?oc=5",
+   "source": "Security Affairs",
+   "src": [
+    "93b2fea5"
    ],
    "sources": 1
   },
@@ -191,11 +227,13 @@
     "2ad01e77",
     "5c16a372",
     "5d34ec9d",
+    "6b2f4dfa",
     "8cc91c1b",
+    "bdf38f0e",
     "c4cdae98",
     "c939e5b8"
    ],
-   "sources": 6
+   "sources": 8
   },
   {
    "type": "breach",
@@ -205,9 +243,10 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXVFSUtoeGxwQ3lrZjFYeDk4ZXpweURKSVQwNF91WEZzQmpob2RVU1E4N3MyTXRxU0dvRW5YVTJCc2U1UWdCRjRTeXlYVER4andPVUFWd1k0YXo0Zmw2T1NFTnI0bFpRd05hNUduU3FDWk9qeldReUhkVl9jSzczZUJZT2Z5QjlYc1FTTUlHUmlkYmE3TzNlZXJ5VGpac0F2c2E0aUhDM1kteDhadFhSckxlTHRxcEIzNVlHVGFjNW8?oc=5",
    "source": "TradingView",
    "src": [
+    "5276b80b",
     "5510cef5"
    ],
-   "sources": 1
+   "sources": 2
   },
   {
    "type": "breach",
@@ -230,12 +269,16 @@
    "source": "TMZ",
    "src": [
     "2214aeaf",
+    "7fd9c437",
     "97def7f8",
     "b71ecbcc",
+    "b9bd9dde",
     "ee66c01e",
-    "ef20ee0e"
+    "ef20ee0e",
+    "f13d7e3f",
+    "f93ae578"
    ],
-   "sources": 5
+   "sources": 9
   },
   {
    "type": "breach",
@@ -470,9 +513,10 @@
    "source": "WSLS",
    "src": [
     "27e9de8e",
-    "48a57606"
+    "48a57606",
+    "bf00052d"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -653,9 +697,10 @@
    "source": "Windows Forum",
    "src": [
     "06b1e2bf",
-    "2612f038"
+    "2612f038",
+    "e25356d7"
    ],
-   "sources": 2,
+   "sources": 3,
    "aliases": [
     "microsoft teams",
     "microsoft 365",
@@ -673,9 +718,10 @@
    "source": "Autoblog",
    "src": [
     "049c2e16",
+    "75d1e1ed",
     "93705372"
    ],
-   "sources": 2
+   "sources": 3
   },
   {
    "type": "breach",
@@ -1803,11 +1849,12 @@
    "src": [
     "12d7d60d",
     "220a89d5",
+    "61c1a187",
     "9fda6320",
     "c9a4d6e0",
     "fb1422df"
    ],
-   "sources": 5
+   "sources": 6
   },
   {
    "type": "breach",
